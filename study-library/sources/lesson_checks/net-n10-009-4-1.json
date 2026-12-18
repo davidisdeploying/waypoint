@@ -1,0 +1,293 @@
+{
+  "id": "net-n10-009-4-1-v2",
+  "lesson_id": "net-n10-009-4-1",
+  "title": "Distinguish identities, permissions and risk — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "4.1 Distinguish identities, permissions and risk",
+      "prompt": "After verifying a user identity, checking whether that user may change firewall rules is what?",
+      "options": [
+        "Authentication only",
+        "Authorization",
+        "Cable certification",
+        "Address translation"
+      ],
+      "correct": 1,
+      "explanation": "Authorization determines what an authenticated identity is allowed to do.",
+      "source_references": {
+        "objective": "4.1",
+        "video_ids": [
+          "51W4Fhds7DQ",
+          "enyRd-8m8SI",
+          "qIQQKCv6P_s",
+          "5KjXu7SvU6E",
+          "DsOzQLX5cg4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "4.1 Distinguish identities, permissions and risk",
+      "prompt": "A support account receives only the permissions needed for its assigned task. Which principle is being applied?",
+      "options": [
+        "Implicit trust",
+        "Least privilege",
+        "Maximum access by default",
+        "Security through a shared password"
+      ],
+      "correct": 1,
+      "explanation": "Least privilege limits access to what the task requires.",
+      "source_references": {
+        "objective": "4.1",
+        "video_ids": [
+          "51W4Fhds7DQ",
+          "enyRd-8m8SI",
+          "qIQQKCv6P_s",
+          "5KjXu7SvU6E",
+          "DsOzQLX5cg4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "4.1 Distinguish identities, permissions and risk",
+      "prompt": "A shipping clerk can view shipment records but cannot administer the database server. Which principle does this best illustrate?",
+      "options": [
+        "Least privilege",
+        "Assigning every employee unrestricted administrator access",
+        "Granting access based only on physical presence in the office",
+        "Keeping permissions after the employee no longer needs them"
+      ],
+      "correct": 0,
+      "explanation": "Least privilege grants only the access needed for a role. Being an employee does not imply a need for server-administration rights.",
+      "source_references": {
+        "objective": "4.1",
+        "video_ids": [
+          "51W4Fhds7DQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec15",
+            "heading": "Identity and Access Management (IAM)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "4.1 Distinguish identities, permissions and risk",
+      "prompt": "Several new payroll employees need the same approved permissions. Which access model reduces one-off permission assignments?",
+      "options": [
+        "Copying unrelated per-user exceptions without a shared role",
+        "Role-based access control",
+        "Assigning everyone the same administrator account",
+        "Discretionary grants with no connection to job responsibilities"
+      ],
+      "correct": 1,
+      "explanation": "A role collects permissions needed for a job and can be assigned to relevant users. It is more manageable than unrelated per-user grants or universal administrator access.",
+      "source_references": {
+        "objective": "4.1",
+        "video_ids": [
+          "51W4Fhds7DQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec6",
+            "heading": "Role-Based Access Control"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "4.1 Distinguish identities, permissions and risk",
+      "prompt": "A team is deciding where sensitive customer information may be stored. Which approach best supports compliance planning?",
+      "options": [
+        "Assume every country has identical data-location rules",
+        "Use the nearest storage service without checking requirements",
+        "Identify the applicable privacy, residency and contractual requirements for that data",
+        "Treat an Internet connection as proof that all storage locations are approved"
+      ],
+      "correct": 2,
+      "explanation": "Compliance depends on the actual data, organization and applicable obligations. A blanket location assumption or a convenient endpoint does not establish compliance.",
+      "source_references": {
+        "objective": "4.1",
+        "video_ids": [
+          "5KjXu7SvU6E"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec18",
+            "heading": "Auditing and Regulatory Compliance"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "4.1 Distinguish identities, permissions and risk",
+      "prompt": "A login requires a password and a code generated by a separately enrolled authenticator device. Why is this stronger than asking for two passwords?",
+      "options": [
+        "Both inputs are examples of the same knowledge factor",
+        "The device code replaces the need for any identity verification",
+        "Two secret passwords necessarily provide two different factor categories",
+        "It combines knowledge with possession"
+      ],
+      "correct": 3,
+      "explanation": "MFA combines different factor categories. Two passwords are both knowledge factors and do not create that category separation.",
+      "source_references": {
+        "objective": "4.1",
+        "video_ids": [
+          "enyRd-8m8SI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec17",
+            "heading": "Multifactor Authentication Factors"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "4.1 Distinguish identities, permissions and risk",
+      "prompt": "A user proves identity, receives permission to open one system, and has the session recorded. Which AAA function describes the permission decision?",
+      "options": [
+        "Authorization",
+        "Authentication",
+        "Accounting",
+        "Address assignment"
+      ],
+      "correct": 0,
+      "explanation": "Authorization determines permitted actions after identity verification. Authentication proves identity and accounting records activity.",
+      "source_references": {
+        "objective": "4.1",
+        "video_ids": [
+          "enyRd-8m8SI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec10",
+            "heading": "RADIUS and TACACS+"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "4.1 Distinguish identities, permissions and risk",
+      "prompt": "A user signs in with an identity provider and a service accepts its signed identity assertion. Which standard best matches this federation pattern?",
+      "options": [
+        "RADIUS directly carrying a web identity assertion in SAML format",
+        "SAML",
+        "ARP resolving a local hardware address",
+        "SNMP polling device counters"
+      ],
+      "correct": 1,
+      "explanation": "SAML carries identity assertions between an identity provider and a service provider. The other protocols concern local addressing, loop prevention or monitoring.",
+      "source_references": {
+        "objective": "4.1",
+        "video_ids": [
+          "enyRd-8m8SI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec16",
+            "heading": "Security Assertion Markup Language (SAML)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "4.1 Distinguish identities, permissions and risk",
+      "prompt": "An unpatched software flaw exists, but there is no evidence that anyone used it. Which term identifies the flaw itself?",
+      "options": [
+        "A confirmed exploitation event",
+        "A completed data breach",
+        "Vulnerability",
+        "A security control mitigating the flaw"
+      ],
+      "correct": 2,
+      "explanation": "A vulnerability is a weakness that could be exploited. Its existence alone does not prove that a breach occurred.",
+      "source_references": {
+        "objective": "4.1",
+        "video_ids": [
+          "qIQQKCv6P_s"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec20",
+            "heading": "Risk Management"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "4.1 Distinguish identities, permissions and risk",
+      "prompt": "An organization puts guest phones in a network segment that cannot initiate connections to internal database servers. What is the main security effect?",
+      "options": [
+        "It proves every guest endpoint is trustworthy",
+        "It provides full-disk encryption on guest devices",
+        "It permits all traffic because the network has separate names",
+        "It limits communication across a trust boundary"
+      ],
+      "correct": 3,
+      "explanation": "Segmentation constrains allowed communication. It does not prove device cleanliness or replace all other controls.",
+      "source_references": {
+        "objective": "4.1",
+        "video_ids": [
+          "DsOzQLX5cg4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec1",
+            "heading": "Network Segmentation"
+          }
+        ]
+      }
+    }
+  ]
+}

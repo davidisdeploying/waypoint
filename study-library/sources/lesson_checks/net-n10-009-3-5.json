@@ -1,0 +1,287 @@
+{
+  "id": "net-n10-009-3-5-v2",
+  "lesson_id": "net-n10-009-3-5",
+  "title": "Choose appropriate remote-management paths — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "3.5 Choose appropriate remote-management paths",
+      "prompt": "With a split-tunnel VPN, what typically happens to traffic outside the configured private-network routes?",
+      "options": [
+        "It must cross the corporate VPN anyway",
+        "It can use the client local internet connection",
+        "It is converted into ARP broadcasts",
+        "It is always dropped"
+      ],
+      "correct": 1,
+      "explanation": "Split tunneling sends selected routes through the VPN while other traffic can follow local paths.",
+      "source_references": {
+        "objective": "3.5",
+        "video_ids": [
+          "tm7i0zEitPQ",
+          "QbEDRTjcom4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0031"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "3.5 Choose appropriate remote-management paths",
+      "prompt": "The production management network has failed. Which option provides an independent recovery path?",
+      "options": [
+        "The same broken in-band link",
+        "An out-of-band console connection",
+        "An unrelated public DNS alias",
+        "A longer browser timeout"
+      ],
+      "correct": 1,
+      "explanation": "Out-of-band access provides a management path independent of the production network path.",
+      "source_references": {
+        "objective": "3.5",
+        "video_ids": [
+          "tm7i0zEitPQ",
+          "QbEDRTjcom4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0031"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "3.5 Choose appropriate remote-management paths",
+      "prompt": "Two offices need their private subnets connected securely across the Internet without installing a VPN client on every desktop. Which model fits?",
+      "options": [
+        "Site-to-site VPN between gateways",
+        "A separate client-to-site connection from every user",
+        "A public DNS alias only",
+        "A local serial console cable"
+      ],
+      "correct": 0,
+      "explanation": "Site-to-site VPNs join networks through their gateways. Client-to-site VPNs normally connect individual remote devices.",
+      "source_references": {
+        "objective": "3.5",
+        "video_ids": [
+          "tm7i0zEitPQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec20",
+            "heading": "Site-to-Site VPN"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "3.5 Choose appropriate remote-management paths",
+      "prompt": "A remote worker’s corporate traffic enters a VPN, while ordinary public browsing leaves through the local Internet connection. What is configured?",
+      "options": [
+        "A full-tunnel policy carrying all public traffic to headquarters",
+        "Split tunneling",
+        "A clientless session providing only a specific corporate service",
+        "A site-to-site link between office gateways only"
+      ],
+      "correct": 1,
+      "explanation": "Split tunneling sends selected routes through the VPN and other traffic outside it. Full tunneling carries all routed traffic through the tunnel.",
+      "source_references": {
+        "objective": "3.5",
+        "video_ids": [
+          "tm7i0zEitPQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec21",
+            "heading": "Client-to-Site VPN"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "3.5 Choose appropriate remote-management paths",
+      "prompt": "An administrator requires a remote laptop’s public web traffic to pass through the corporate gateway as well as internal traffic. Which routing model fits?",
+      "options": [
+        "Split tunneling that sends public browsing directly to the Internet",
+        "A local hosts-file entry for the corporate site only",
+        "Full-tunnel VPN",
+        "A remote desktop session without a VPN routing policy"
+      ],
+      "correct": 2,
+      "explanation": "A full tunnel routes the remote client’s traffic through the VPN gateway. A hosts-file entry changes a name mapping rather than the overall traffic path.",
+      "source_references": {
+        "objective": "3.5",
+        "video_ids": [
+          "tm7i0zEitPQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec21",
+            "heading": "Client-to-Site VPN"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "3.5 Choose appropriate remote-management paths",
+      "prompt": "A technician needs an encrypted shell to a network appliance instead of a cleartext terminal session. Which service fits?",
+      "options": [
+        "Telnet",
+        "TFTP",
+        "SNMPv1",
+        "SSH"
+      ],
+      "correct": 3,
+      "explanation": "SSH encrypts the remote shell connection. Telnet lacks that protection; TFTP and SNMP serve other roles.",
+      "source_references": {
+        "objective": "3.5",
+        "video_ids": [
+          "QbEDRTjcom4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec22",
+            "heading": "Connection Methods"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "3.5 Choose appropriate remote-management paths",
+      "prompt": "Administrators authenticate to one hardened management server, then reach internal devices from there. What is that intermediary?",
+      "options": [
+        "A jump host",
+        "A VPN client that only encrypts the originating laptop’s traffic",
+        "A DHCP relay forwarding local broadcasts",
+        "A passive monitoring collector that never accepts management sessions"
+      ],
+      "correct": 0,
+      "explanation": "A jump host provides a controlled intermediate administration point. It does not replace every managed device or become an addressing service.",
+      "source_references": {
+        "objective": "3.5",
+        "video_ids": [
+          "QbEDRTjcom4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec23",
+            "heading": "Jump Box"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "3.5 Choose appropriate remote-management paths",
+      "prompt": "A router’s normal data network is misconfigured and SSH no longer reaches it. Which path is most useful if already provisioned?",
+      "options": [
+        "Another in-band SSH session through the same failed route",
+        "An independent out-of-band console connection",
+        "A DNS alias that still resolves through the broken data path",
+        "A new ordinary user connection on the same affected subnet"
+      ],
+      "correct": 1,
+      "explanation": "An independent console or management path can remain usable when the primary data path fails. Reusing the same broken path does not remove its dependency.",
+      "source_references": {
+        "objective": "3.5",
+        "video_ids": [
+          "QbEDRTjcom4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec24",
+            "heading": "In-Band Versus Out-of-Band Management"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "3.5 Choose appropriate remote-management paths",
+      "prompt": "A support task requires viewing and controlling a Windows desktop rather than only typing shell commands. Which protocol is designed for that role?",
+      "options": [
+        "SSH terminal access only",
+        "SNMP counter polling",
+        "RDP",
+        "Syslog event forwarding"
+      ],
+      "correct": 2,
+      "explanation": "Remote Desktop Protocol provides graphical remote control. NTP, ARP and syslog address clock, neighbor and logging functions.",
+      "source_references": {
+        "objective": "3.5",
+        "video_ids": [
+          "QbEDRTjcom4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec22",
+            "heading": "Connection Methods"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "3.5 Choose appropriate remote-management paths",
+      "prompt": "Management traffic uses the same network path as ordinary user packets. Which term describes that dependency?",
+      "options": [
+        "Out-of-band management",
+        "Direct console management on an independent serial path",
+        "An isolated management network with a separate access path",
+        "In-band management"
+      ],
+      "correct": 3,
+      "explanation": "In-band management shares the normal data infrastructure. Out-of-band management uses a separate path intended to reduce that dependency.",
+      "source_references": {
+        "objective": "3.5",
+        "video_ids": [
+          "QbEDRTjcom4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec24",
+            "heading": "In-Band Versus Out-of-Band Management"
+          }
+        ]
+      }
+    }
+  ]
+}

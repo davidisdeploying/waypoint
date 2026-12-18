@@ -1,0 +1,287 @@
+{
+  "id": "net-n10-009-4-3-v2",
+  "lesson_id": "net-n10-009-4-3",
+  "title": "Apply focused network security controls — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "4.3 Apply focused network security controls",
+      "prompt": "An allowlist policy permits only approved services. What should happen to other unmatched traffic?",
+      "options": [
+        "It is allowed automatically",
+        "It is denied by the default policy",
+        "It changes the subnet mask",
+        "It becomes authenticated automatically"
+      ],
+      "correct": 1,
+      "explanation": "An allowlist relies on denying traffic that has not been explicitly permitted.",
+      "source_references": {
+        "objective": "4.3",
+        "video_ids": [
+          "TZUh1qF6ypI",
+          "ORRcLSS9_Ps"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0033"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "4.3 Apply focused network security controls",
+      "prompt": "What problem does 802.1X address in an access network?",
+      "options": [
+        "Authenticating access before granting network connectivity",
+        "Providing an unlimited UPS runtime",
+        "Replacing every firewall rule",
+        "Compressing all packet captures"
+      ],
+      "correct": 0,
+      "explanation": "802.1X provides port-based network access authentication; it does not replace all other security controls.",
+      "source_references": {
+        "objective": "4.3",
+        "video_ids": [
+          "TZUh1qF6ypI",
+          "ORRcLSS9_Ps"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0033"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "4.3 Apply focused network security controls",
+      "prompt": "An organization wants users or devices to authenticate before an access port admits them to the network. Which control is designed for port-based access authentication?",
+      "options": [
+        "802.1X",
+        "A MAC allowlist with no authentication exchange",
+        "An ACL that permits traffic by source subnet only",
+        "An open access port with a descriptive label"
+      ],
+      "correct": 0,
+      "explanation": "802.1X provides port-based network access control. DNS, routing and packet-size changes do not authenticate an attaching endpoint.",
+      "source_references": {
+        "objective": "4.3",
+        "video_ids": [
+          "TZUh1qF6ypI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec3",
+            "heading": "802.1X"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "4.3 Apply focused network security controls",
+      "prompt": "Why should a list of allowed MAC addresses not be treated as strong proof of device identity?",
+      "options": [
+        "MAC filtering automatically verifies a user’s password",
+        "MAC addresses can be observed and spoofed",
+        "MAC addresses are never transmitted on local networks",
+        "A MAC address is always encrypted by Ethernet"
+      ],
+      "correct": 1,
+      "explanation": "MAC filtering checks an address value, not an unforgeable identity. An attacker may observe and change that value.",
+      "source_references": {
+        "objective": "4.3",
+        "video_ids": [
+          "TZUh1qF6ypI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec6",
+            "heading": "MAC Filtering"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "4.3 Apply focused network security controls",
+      "prompt": "A centrally stored SSH private key is no longer authorized for a service. Which key-management task directly addresses continued use?",
+      "options": [
+        "Relabel the key in inventory without withdrawing its access",
+        "Keep the old authorization active and only update its comment",
+        "Revoke or remove the affected authorization and manage replacement credentials",
+        "Copy the same unauthorized key to an additional management server"
+      ],
+      "correct": 2,
+      "explanation": "Key lifecycle management includes revocation and controlled replacement. Physical labels and cache times do not withdraw a key’s authorization.",
+      "source_references": {
+        "objective": "4.3",
+        "video_ids": [
+          "TZUh1qF6ypI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec28",
+            "heading": "Key Management"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "4.3 Apply focused network security controls",
+      "prompt": "A conference-room jack is not needed for current operations. Which hardening action reduces exposure at that jack?",
+      "options": [
+        "Leave it active and rely only on its room label",
+        "Allow automatic trunk negotiation for convenient future access",
+        "Permit all source MAC addresses without monitoring",
+        "Disable the unused switch interface under the organization’s port process"
+      ],
+      "correct": 3,
+      "explanation": "Disabling an unused interface removes an unnecessary access path. Dynamic trunking or published credentials increase exposure.",
+      "source_references": {
+        "objective": "4.3",
+        "video_ids": [
+          "TZUh1qF6ypI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec3",
+            "heading": "802.1X"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "4.3 Apply focused network security controls",
+      "prompt": "An ACL evaluates rules top to bottom. A broad deny appears before a narrow permit needed by one application. Why does the later permit not help?",
+      "options": [
+        "The earlier matching rule already decides the traffic’s result",
+        "The ACL automatically prefers the narrowest rule regardless of order",
+        "Every rule must match before a deny is applied",
+        "A later permit automatically overrides every earlier deny"
+      ],
+      "correct": 0,
+      "explanation": "In a first-match rule set, ordering matters: an earlier broad match can prevent a later specific permit from being reached.",
+      "source_references": {
+        "objective": "4.3",
+        "video_ids": [
+          "ORRcLSS9_Ps"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec32",
+            "heading": "Incorrect ACL Settings"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "4.3 Apply focused network security controls",
+      "prompt": "No rule explicitly permits a new application, and traffic is blocked at the end of the policy. Which behavior is illustrated?",
+      "options": [
+        "A routing loop",
+        "Implicit deny",
+        "A DHCP scope exclusion",
+        "Automatic permission for unmatched traffic"
+      ],
+      "correct": 1,
+      "explanation": "An implicit deny rejects traffic that matches no allowing rule. It is a policy outcome, not a routing or VPN load-sharing behavior.",
+      "source_references": {
+        "objective": "4.3",
+        "video_ids": [
+          "ORRcLSS9_Ps"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec31",
+            "heading": "Working with Zones"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "4.3 Apply focused network security controls",
+      "prompt": "A public web server must accept Internet requests while the internal user network remains separated. Which placement best supports that design?",
+      "options": [
+        "The internal workstation VLAN with unrestricted public access",
+        "The management VLAN with direct access to all internal devices",
+        "A screened subnet with controlled rules between zones",
+        "The same trusted zone as the database with no separating rule"
+      ],
+      "correct": 2,
+      "explanation": "A screened subnet provides a separate zone for public-facing services. It still needs policy; an unrestricted internal VLAN removes the intended boundary.",
+      "source_references": {
+        "objective": "4.3",
+        "video_ids": [
+          "ORRcLSS9_Ps"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec2",
+            "heading": "Screened Subnet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "4.3 Apply focused network security controls",
+      "prompt": "A rule should allow only a specified server to receive HTTPS from an approved subnet. Which criteria need to be constrained?",
+      "options": [
+        "Only a broad destination zone with every service permitted",
+        "Only the server hostname without constraining the matching network flow",
+        "Only a source description with no destination or service selection",
+        "Relevant source, destination, protocol and service port"
+      ],
+      "correct": 3,
+      "explanation": "Traffic policy identifies communicating endpoints and the permitted service. Inventory details are useful records but do not select that network flow.",
+      "source_references": {
+        "objective": "4.3",
+        "video_ids": [
+          "ORRcLSS9_Ps"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec31",
+            "heading": "Working with Zones"
+          }
+        ]
+      }
+    }
+  ]
+}

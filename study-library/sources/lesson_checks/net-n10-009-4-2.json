@@ -1,0 +1,297 @@
+{
+  "id": "net-n10-009-4-2-v2",
+  "lesson_id": "net-n10-009-4-2",
+  "title": "Recognize how common attacks affect network behavior — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "4.2 Recognize how common attacks affect network behavior",
+      "prompt": "What can a forged ARP association change on a local IPv4 network?",
+      "options": [
+        "The mapping a host uses between an IP address and a MAC address",
+        "The length of every subnet mask on the internet",
+        "The domain registration expiry date",
+        "The physical length of a fiber"
+      ],
+      "correct": 0,
+      "explanation": "ARP poisoning can introduce a false IP-to-MAC mapping and redirect local traffic.",
+      "source_references": {
+        "objective": "4.2",
+        "video_ids": [
+          "x8dIr6JYkjA",
+          "hcaGiWteVTM",
+          "ttLNYwt-aq0",
+          "2QijB5GtNE4",
+          "6AcRzyPuOL8",
+          "sF0uBtavItI",
+          "rnfViZdGfmA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0033"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "4.2 Recognize how common attacks affect network behavior",
+      "prompt": "What is a characteristic aim of a denial-of-service attack?",
+      "options": [
+        "Improve service availability",
+        "Exhaust resources or otherwise prevent legitimate access",
+        "Issue valid employee badges",
+        "Replace all TCP traffic with encrypted backups"
+      ],
+      "correct": 1,
+      "explanation": "A denial-of-service attack attempts to disrupt availability for legitimate users.",
+      "source_references": {
+        "objective": "4.2",
+        "video_ids": [
+          "x8dIr6JYkjA",
+          "hcaGiWteVTM",
+          "ttLNYwt-aq0",
+          "2QijB5GtNE4",
+          "6AcRzyPuOL8",
+          "sF0uBtavItI",
+          "rnfViZdGfmA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0033"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "4.2 Recognize how common attacks affect network behavior",
+      "prompt": "A public service is overwhelmed by requests from many compromised systems at once. Which attack pattern best fits?",
+      "options": [
+        "Distributed denial of service",
+        "A single local address conflict affecting one host",
+        "A normal service restart inside an approved maintenance window",
+        "A routine load test that stays within agreed limits"
+      ],
+      "correct": 0,
+      "explanation": "Many attacking sources characterize DDoS. The defining effect here is exhaustion that prevents legitimate service use.",
+      "source_references": {
+        "objective": "4.2",
+        "video_ids": [
+          "x8dIr6JYkjA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec23",
+            "heading": "Denial-of-Service and Distributed Denial-of-Service Attacks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "4.2 Recognize how common attacks affect network behavior",
+      "prompt": "Small requests with a forged victim source address cause larger replies from third-party servers to hit the victim. Which pattern is this?",
+      "options": [
+        "A direct attack in which every reply returns only to its true requester",
+        "Reflective amplification",
+        "A normal recursive DNS lookup with no forged source or amplification",
+        "A configuration backup pushed from a trusted management station"
+      ],
+      "correct": 1,
+      "explanation": "The servers reflect replies to the forged source, and larger responses amplify traffic. This differs from a legitimate reservation or replication operation.",
+      "source_references": {
+        "objective": "4.2",
+        "video_ids": [
+          "x8dIr6JYkjA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev4sec6",
+            "heading": "Distributed Reflective DoS"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "4.2 Recognize how common attacks affect network behavior",
+      "prompt": "An unused access-facing switch port negotiates a trunk with an unauthorized device. Which change directly reduces this VLAN-hopping exposure?",
+      "options": [
+        "Leave dynamic trunk negotiation enabled on all user-facing ports",
+        "Replace VLAN tags with a longer DHCP lease",
+        "Disable unneeded trunk negotiation and explicitly configure the port role",
+        "Keep the port dynamic and only document the expected VLAN"
+      ],
+      "correct": 2,
+      "explanation": "Explicit access-port configuration avoids treating an endpoint as a peer trunk. Addressing and DNS changes do not close that negotiation path.",
+      "source_references": {
+        "objective": "4.2",
+        "video_ids": [
+          "hcaGiWteVTM"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec25",
+            "heading": "VLAN Hopping"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "4.2 Recognize how common attacks affect network behavior",
+      "prompt": "A switch receives frames containing thousands of changing source MAC addresses from one user port. Which resource is the likely target?",
+      "options": [
+        "The DHCP address lease database",
+        "The routing protocol’s prefix table",
+        "The DNS resolver’s cached name records",
+        "The switch’s MAC-address table"
+      ],
+      "correct": 3,
+      "explanation": "MAC flooding stresses source-address learning and the finite forwarding table. This can increase unknown-destination flooding rather than modify DNS or storage metadata.",
+      "source_references": {
+        "objective": "4.2",
+        "video_ids": [
+          "ttLNYwt-aq0"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec11",
+            "heading": "MAC Flooding"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "4.2 Recognize how common attacks affect network behavior",
+      "prompt": "A workstation’s gateway IP is suddenly associated with an unfamiliar hardware address after unsolicited ARP messages. Which issue is most consistent?",
+      "options": [
+        "ARP poisoning",
+        "An authorized DHCP renewal with no neighbor-cache change",
+        "An expired certificate on a remote web server",
+        "A changed DNS alias with no local IP-to-MAC alteration"
+      ],
+      "correct": 0,
+      "explanation": "False ARP information can change the cached IP-to-MAC mapping and redirect local traffic. Certificate and radio settings do not directly rewrite that binding.",
+      "source_references": {
+        "objective": "4.2",
+        "video_ids": [
+          "2QijB5GtNE4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec20",
+            "heading": "ARP Poisoning"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "4.2 Recognize how common attacks affect network behavior",
+      "prompt": "Clients begin receiving a different default gateway from an unauthorized server on an access port. Which switch feature can help restrict that service?",
+      "options": [
+        "Allow DHCP server responses on every access port",
+        "DHCP snooping with correctly designated trusted ports",
+        "Trust all ports without identifying legitimate server paths",
+        "Rely only on a longer client lease after accepting the rogue configuration"
+      ],
+      "correct": 1,
+      "explanation": "DHCP snooping distinguishes trusted server-facing paths from untrusted client ports. It can reject unauthorized server replies rather than merely changing cache durations.",
+      "source_references": {
+        "objective": "4.2",
+        "video_ids": [
+          "6AcRzyPuOL8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec13",
+            "heading": "Rogue DHCP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "4.2 Recognize how common attacks affect network behavior",
+      "prompt": "An email uses a familiar company logo but its sign-in link leads to an unexpected domain. What is the safest interpretation?",
+      "options": [
+        "The familiar logo makes independent verification unnecessary",
+        "A secure connection to any destination proves that the message is genuine",
+        "It may be phishing despite the familiar branding",
+        "The sender display name alone establishes the source"
+      ],
+      "correct": 2,
+      "explanation": "Branding can be copied. Verify the destination and request through a trusted channel; encryption alone does not establish that a message came from the claimed sender.",
+      "source_references": {
+        "objective": "4.2",
+        "video_ids": [
+          "sF0uBtavItI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec16",
+            "heading": "Phishing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "4.2 Recognize how common attacks affect network behavior",
+      "prompt": "Many documents become unreadable and a message demands payment for a decryption key. Which malware category best describes this behavior?",
+      "options": [
+        "A legitimate encryption task that does not demand payment",
+        "An inventory scan collecting only device versions",
+        "A normal application update with no data-denial behavior",
+        "Ransomware"
+      ],
+      "correct": 3,
+      "explanation": "Ransomware commonly encrypts data and demands payment. The behavior describes malicious data denial rather than an ordinary management record.",
+      "source_references": {
+        "objective": "4.2",
+        "video_ids": [
+          "rnfViZdGfmA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec17",
+            "heading": "Ransomware"
+          }
+        ]
+      }
+    }
+  ]
+}

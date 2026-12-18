@@ -1,0 +1,13 @@
+{
+  "name": "waypoint-companion-extension",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node tests/manifest-check.js"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "6.2.8",
+    "jsdom": "26.1.0"
+  }
+}

@@ -1,0 +1,397 @@
+{
+  "id": "bsaiio-202701",
+  "name": "B.S. AI Infrastructure and Operations",
+  "institution": "Western Governors University",
+  "programCode": "BSAIIO",
+  "catalogVersion": "202701",
+  "totalCourses": 40,
+  "totalCu": 125,
+  "programUrl": "https://www.wgu.edu/online-it-degrees/ai-infrastructure-and-operations-bachelors-program.html",
+  "guideUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/BSAIIO.pdf",
+  "transferUrl": "https://partners.wgu.edu/general-transfer-guideline-bachelor-dynamic?collegeCode=IT&programId=266",
+  "sourceVerification": {
+    "method": "Official WGU program page, guide PDF, and rendered transfer guideline tables",
+    "date": "2026-11-10",
+    "transfer_capture_sha256": "91d3218ea333638d9f12d661b6ae65b6d8cce3deb0ffd186b834babde799de5a",
+    "guide_sha256": "f130b4ca957ff6d5034fe9c64c84ea36db501078cdab7d4a0cbe8f04d8a0a32e"
+  },
+  "certifications": [
+    {
+      "id": "aws-clf-c02",
+      "order": 1,
+      "kind": "AWS",
+      "name": "AWS Certified Cloud Practitioner",
+      "code": "CLF-C02",
+      "courseCode": "D282",
+      "courseName": "Cloud Foundations",
+      "cu": 3,
+      "includedInDegree": true,
+      "source": "https://partners.wgu.edu/general-transfer-guideline-bachelor-dynamic?collegeCode=IT&programId=266"
+    },
+    {
+      "id": "netplus",
+      "order": 2,
+      "kind": "CompTIA",
+      "name": "Network+",
+      "code": "Network+",
+      "courseCode": "D325",
+      "courseName": "Networks",
+      "cu": 4,
+      "includedInDegree": true,
+      "source": "https://partners.wgu.edu/general-transfer-guideline-bachelor-dynamic?collegeCode=IT&programId=266"
+    },
+    {
+      "id": "secplus",
+      "order": 3,
+      "kind": "CompTIA",
+      "name": "Security+",
+      "code": "Security+",
+      "courseCode": "D329",
+      "courseName": "Network and Security - Applications",
+      "cu": 4,
+      "includedInDegree": true,
+      "source": "https://partners.wgu.edu/general-transfer-guideline-bachelor-dynamic?collegeCode=IT&programId=266"
+    },
+    {
+      "id": "aws-aif-c01",
+      "order": 4,
+      "kind": "AWS",
+      "name": "AWS Certified AI Practitioner",
+      "code": "AIF-C01",
+      "courseCode": "E172",
+      "courseName": "Cloud AI Systems and Security",
+      "cu": 3,
+      "includedInDegree": true,
+      "source": "https://partners.wgu.edu/general-transfer-guideline-bachelor-dynamic?collegeCode=IT&programId=266"
+    },
+    {
+      "id": "aws-soa-c03",
+      "order": 5,
+      "kind": "AWS",
+      "name": "AWS Certified CloudOps Engineer – Associate",
+      "code": "SOA-C03",
+      "courseCode": "D341",
+      "courseName": "Cloud Deployment and Operations",
+      "cu": 3,
+      "includedInDegree": true,
+      "source": "https://partners.wgu.edu/general-transfer-guideline-bachelor-dynamic?collegeCode=IT&programId=266"
+    },
+    {
+      "id": "ms-sc-300",
+      "order": 6,
+      "kind": "Microsoft",
+      "name": "Identity and Access Administrator Associate",
+      "code": "SC-300",
+      "courseCode": "E025",
+      "courseName": "Cloud and Network Security Models",
+      "cu": 4,
+      "includedInDegree": false,
+      "source": "https://partners.wgu.edu/general-transfer-guideline-bachelor-dynamic?collegeCode=IT&programId=266"
+    },
+    {
+      "id": "ms-az-700",
+      "order": 7,
+      "kind": "Microsoft",
+      "name": "Azure Network Engineer Associate",
+      "code": "AZ-700",
+      "courseCode": "D415",
+      "courseName": "Software Defined Networking",
+      "cu": 3,
+      "includedInDegree": false,
+      "source": "https://partners.wgu.edu/general-transfer-guideline-bachelor-dynamic?collegeCode=IT&programId=266"
+    }
+  ],
+  "otherProgramCertifications": [
+    {
+      "name": "LPI Linux Essentials",
+      "note": "Included in the degree. Prior Linux coursework may satisfy the course through the official transfer evaluation; a course waiver does not award a Linux certification."
+    },
+    {
+      "name": "NVIDIA Certified Associate: AI Infrastructure and Operations",
+      "code": "NCA-AIIO",
+      "note": "Optional certification listed by WGU; not one of the seven transfer candidates."
+    }
+  ],
+  "courses": [
+    {
+      "code": "E004",
+      "name": "Introduction to IT",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D333",
+      "name": "Ethics in Technology",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D270",
+      "name": "Composition: Successful Self-Expression",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D339",
+      "name": "Technical Communication",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D281",
+      "name": "Linux Foundations",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "C458",
+      "name": "Health, Fitness, and Wellness",
+      "cu": 4,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D267",
+      "name": "US History: Stories of American Democracy",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D315",
+      "name": "Network and Security - Foundations",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D325",
+      "name": "Networks",
+      "cu": 4,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D412",
+      "name": "Network Analytics and Troubleshooting",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D415",
+      "name": "Software Defined Networking",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "C955",
+      "name": "Applied Probability and Statistics",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D197",
+      "name": "Version Control",
+      "cu": 1,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E010",
+      "name": "Foundations of Programming (Python)",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E204",
+      "name": "Introduction to AI Coding Assistants",
+      "cu": 2,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D522",
+      "name": "Python for IT Automation",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E027",
+      "name": "Virtualization and IaaS",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D282",
+      "name": "Cloud Foundations",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E172",
+      "name": "Cloud AI Systems and Security",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E205",
+      "name": "Introduction to AI on Hyperscalers",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "C957",
+      "name": "Applied Algebra",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E206",
+      "name": "Foundations of AI Infrastructure",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E207",
+      "name": "Applied Cloud Architecture",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D341",
+      "name": "Cloud Deployment and Operations",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E208",
+      "name": "Sustainable AI",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E025",
+      "name": "Cloud and Network Security Models",
+      "cu": 4,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D329",
+      "name": "Network and Security - Applications",
+      "cu": 4,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E028",
+      "name": "Hybrid Cloud Infrastructure and Orchestration",
+      "cu": 4,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E209",
+      "name": "Containerization",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E210",
+      "name": "Continuous Integration and Continuous Deployment",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "C165",
+      "name": "Integrated Physical Sciences",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D459",
+      "name": "Introduction to Systems Thinking and Applications",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E211",
+      "name": "AI Workloads and Orchestration",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E212",
+      "name": "ML DevSecOps",
+      "cu": 4,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "D246",
+      "name": "Influential Communication through Visual Design and Storytelling",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E213",
+      "name": "Content Delivery Networks and Global Infrastructure",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "C963",
+      "name": "American Politics and the US Constitution",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E214",
+      "name": "Cloud Cost Management and FinOps",
+      "cu": 4,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E215",
+      "name": "High-Performance Computing",
+      "cu": 3,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    },
+    {
+      "code": "E216",
+      "name": "AI Infrastructure and Operations Capstone",
+      "cu": 4,
+      "status": "todo",
+      "note": "Official BSAIIO course. New program transfer evaluation pending."
+    }
+  ]
+}

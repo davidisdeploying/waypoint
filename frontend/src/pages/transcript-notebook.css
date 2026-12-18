@@ -1,0 +1,29 @@
+.transcript-notebook { min-width: 0; }
+.notebook-actions { display:flex; gap:1.25rem; align-items:center; flex-wrap:wrap; margin-top:1.5rem; }
+.notebook-lesson-list { display:grid; gap:.75rem; margin-top:1rem; }
+.notebook-lesson-list a { display:block; border:1px solid currentColor; padding:1rem; border-radius:.5rem; text-decoration:none; }
+.notebook-lesson-list a.selected { border-width:3px; }
+.notebook-lesson-list span { display:block; font-size:.85rem; margin-top:.5rem; }
+.notebook-source { white-space:pre-wrap; line-height:1.85; overflow-wrap:anywhere; }
+.notebook-figure { margin:2rem 0; scroll-margin-top:9rem; border:1px solid #8886; border-radius:.6rem; overflow:hidden; }
+.notebook-figure img { width:100%; height:auto; display:block; background:#eee; }
+.notebook-figure figcaption { padding:1rem; font-size:.9rem; overflow-wrap:anywhere; }
+.notebook-diagram-index { display:flex; flex-wrap:wrap; gap:.6rem 1.2rem; margin-bottom:1.5rem; }
+.notebook-question { padding:1.5rem 0; border-top:1px solid #8886; }
+.notebook-question label { display:grid; gap:.5rem; }
+.notebook-question textarea { width:100%; box-sizing:border-box; font:inherit; padding:.75rem; }
+.notebook-question button { margin:.75rem 0; }
+.transcript-notebook dd { margin:.4rem 0 1.3rem; line-height:1.65; }
+.transcript-notebook details { margin:.9rem 0; }
+.transcript-notebook summary { cursor:pointer; }
+@media(max-width:600px) { .notebook-figure figcaption {padding:.75rem;} .notebook-actions {align-items:stretch;flex-direction:column;} }
+
+.notebook-tabs {display:flex;gap:.4rem;border-bottom:1px solid #8884;padding-bottom:.7rem;margin:1.5rem 0;flex-wrap:wrap;}
+.notebook-tabs button {font:inherit;padding:.65rem 1rem;border:1px solid #8884;border-radius:2rem;background:transparent;color:inherit;cursor:pointer;}
+.notebook-tabs button.selected {background:#78c9bd22;border-color:#78c9bd;}
+.notebook-source-files {padding:1.2rem;border:1px solid #8884;border-radius:.7rem;}
+.notebook-source-files a {overflow-wrap:anywhere;}
+
+.transcript-notebook .metric-grid.compact { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 760px) { .transcript-notebook .metric-grid.compact { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 380px) { .transcript-notebook .metric-grid.compact { grid-template-columns: 1fr; } }

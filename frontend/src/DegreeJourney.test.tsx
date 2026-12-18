@@ -1,0 +1,72 @@
+import {cleanup,render,screen} from "@testing-library/react";
+import {QueryClient,QueryClientProvider} from "@tanstack/react-query";
+import {afterEach,describe,expect,it,vi} from "vitest";
+import {DegreeJourney,type DegreePlan} from "./DegreeJourney";
+import {studyGet} from "./api";
+import type {WaypointStateEnvelope} from "./types";
+import roadmap from "../../study-library/sources/education/bsaiio-certification-plan-20261116.json";
+import catalog from "../../study-library/sources/education/bsaiio-202701.json";
+vi.mock("./api",()=>({studyGet:vi.fn()}));
+afterEach(cleanup);
+describe("BSAIIO journey",()=>{
+  it("shows the seven-cert plan and conditional 17/53 scenario with an evidence timeline",async()=>{
+    vi.mocked(studyGet).mockResolvedValue({updates:[{id:"s1",study_date:"2026-11-10",featured_diagrams:[{asset_id:"a1",title:"Scaling",alt_text:"Scaling preview",caption:"Add instances",url:"/api/v2/study/learning-timeline/media/a1"}],timing:{observed_start_local:"2026-11-10T18:00:05",observed_end_local:"2026-11-10T18:17:24",observed_seconds:1039,timezone:"America/Chicago",reported:{start_local:"2026-11-10T18:00:00",end_local:"2026-11-10T18:17:00",active_seconds:1020,basis:"user_report",approximate:true}},title:"First AWS study",summary:"Studied cloud benefits.",topics:["Scaling"],completed_lessons:2,diagram_count:11,understanding:"not_assessed",active_duration_seconds:null,observation_note:"Active duration unknown.",lesson_titles:[]}],total_lessons_completed:2,understanding:"not_assessed"});
+    const plan={...catalog,evaluationStatus:"pending_official_evaluation",awardedCu:null,studyPlan:{startDate:"2026-11-10",hoursPerWeek:5,days:"Monday–Friday",minutesPerStudyDay:60},transferScenario:{baselineCourses:16,baselineCu:48,baselineRemainingCourses:24,baselineRemainingCu:77,afterSevenRemainingCourses:17,afterSevenRemainingCu:53,basis:"Prior discussion; official evaluation pending.",caveat:"No double counting.",certificationOrder:catalog.certifications.map(c=>c.id)}} as DegreePlan;
+    const certs=catalog.certifications.map(c=>({...c,status:c.id==="aws-clf-c02"?"studying":"todo",clears:c.courseName,price:0,exam:"",pass:"",started:"",wlo:0,whi:0,estHoursLow:0,estHoursHigh:0,actualHours:null}));
+    const envelope={schema_version:1,revision:1,updated_at:"",migration_id:null,state:{degreePlan:plan,certs,courses:catalog.courses,meta:{name:"David",startDate:"2026-11-10",wguStartDate:""},log:[],studyEndpoint:"",studySummary:null,studySummaryReceivedAt:null}} as WaypointStateEnvelope;
+    render(<QueryClientProvider client={new QueryClient({defaultOptions:{queries:{retry:false}}})}><DegreeJourney envelope={envelope} renderStatus={c=><span>{c.status}</span>}/></QueryClientProvider>);
+    expect(await screen.findByText("First AWS study")).toBeInTheDocument();
+    expect(screen.getByText("About 17 min")).toBeInTheDocument();
+    expect(screen.getByText("Nov 10, 2026, 6:00 PM")).not.toBeVisible();
+    expect(screen.getByText("Nov 10, 2026, 6:17 PM")).not.toBeVisible();
+    expect(screen.getByAltText("Scaling preview")).toHaveAttribute("src","/api/v2/study/learning-timeline/media/a1");
+    expect(screen.getByText("How 24 could become 17")).toBeInTheDocument();
+    expect(screen.getByText(/53 CU · conditional estimate/)).toBeInTheDocument();
+    expect(screen.getByText(/not awarded WGU credit/)).toBeInTheDocument();
+    expect(screen.queryByText(/50 awarded/)).not.toBeInTheDocument();
+    expect(screen.getAllByText(/SC-300/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/AZ-700/).length).toBeGreaterThan(0);
+    expect(studyGet).toHaveBeenCalledWith("learning-timeline");
+    expect(studyGet).not.toHaveBeenCalledWith("transcript-notebook");
+  });
+  it("uses official awards and does not count Cloud Foundations twice",async()=>{
+    vi.mocked(studyGet).mockResolvedValue({updates:[],total_lessons_completed:2,understanding:"not_assessed"});
+    const met=new Set(["D270","D339","D246","D267","C963","D333","D459","C957","C955","C458","C165","E004","D315","E204","E010","D281","D282"]);
+    const plan={...catalog,evaluationStatus:"official_evaluation",awardedCu:51,evaluation:{date:"2026-11-11",awardedCourses:17,remainingCourses:23,remainingCu:74,percentComplete:40.8},studyPlan:{startDate:"2026-11-10",hoursPerWeek:5,days:"Monday–Friday",minutesPerStudyDay:60},certifications:catalog.certifications.map(c=>({...c,courseAlreadySatisfied:met.has(c.courseCode)})),transferScenario:{baselineCourses:17,baselineCu:51,baselineRemainingCourses:23,baselineRemainingCu:74,afterSevenRemainingCourses:17,afterSevenRemainingCu:53,afterPlannedRemainingCourses:20,afterPlannedRemainingCu:63,basis:"Official evaluation",caveat:"Cloud Foundations is already satisfied.",certificationOrder:roadmap.priorityOrder}} as DegreePlan;
+    plan.certificationStudyPlan=roadmap;
+    const certs=catalog.certifications.map(c=>({...c,status:c.id==="aws-clf-c02"?"paused":"todo",clears:c.courseName,price:0,exam:"",pass:"",started:"",wlo:0,whi:0,estHoursLow:0,estHoursHigh:0,actualHours:null}));
+    const envelope={schema_version:1,revision:16,updated_at:"",migration_id:null,state:{degreePlan:plan,certs,courses:catalog.courses.map(c=>({...c,transferStatus:met.has(c.code)?"met":"not_met"})),meta:{name:"David",startDate:"2026-11-10",wguStartDate:""},log:[],studyEndpoint:"",studySummary:null,studySummaryReceivedAt:null}} as WaypointStateEnvelope;
+    const view=render(<QueryClientProvider client={new QueryClient({defaultOptions:{queries:{retry:false}}})}><DegreeJourney envelope={envelope} renderStatus={c=><span>{c.status}</span>}/></QueryClientProvider>);
+    expect(screen.getByText("51")).toBeInTheDocument();expect(screen.getByText(/40.8% of the degree/)).toBeInTheDocument();expect(screen.getByText("74 CU · official evaluation")).toBeInTheDocument();
+    expect(screen.getByText("How 23 could become 20")).toBeInTheDocument();expect(screen.getByText(/Already satisfied · 0 additional transfer CU/)).toBeInTheDocument();
+    expect(screen.getByText("Recommended next credit goal")).toBeInTheDocument();
+    expect(screen.getByText("July 1, 2027 · proposed start")).toBeInTheDocument();expect(screen.getByText("$18,500 target · $23,125 cushion")).toBeInTheDocument();expect(screen.getByText("3 future transfers · conditional")).toBeInTheDocument();expect(screen.queryByText("How 23 could become 17")).not.toBeInTheDocument();expect(screen.getByText("20 courses / 63 CU")).toBeInTheDocument();
+    expect(view.container.querySelector(".degree-cert h3")?.textContent).toBe("Network+");
+    expect(screen.getByText(/Saved study focus: No active certification/)).toBeInTheDocument();
+    expect(view.container.querySelectorAll("tbody tr")).toHaveLength(4);
+    expect(screen.getAllByText("Satisfied by official transfer credit")).toHaveLength(17);
+    expect(view.container.querySelectorAll(".degree-course-grid article")).toHaveLength(40);expect(screen.getByText("125 competency units")).toBeInTheDocument();
+    view.rerender(<QueryClientProvider client={new QueryClient({defaultOptions:{queries:{retry:false}}})}><DegreeJourney envelope={envelope} renderStatus={c=><span>{c.status}</span>} showLearningTimeline={false}/></QueryClientProvider>);
+    expect(screen.queryByRole("heading",{name:"Study sessions"})).not.toBeInTheDocument();expect(screen.getByText("51")).toBeInTheDocument();
+    expect(screen.queryByText("Evaluation pending")).not.toBeInTheDocument();expect(screen.queryByText("Get the new evaluation")).not.toBeInTheDocument();
+  });
+
+  it("leads with the current personal Cloud goal without inventing an academic course mapping",()=>{
+    const plan={...catalog,certifications:catalog.certifications.filter(c=>roadmap.priorityOrder.includes(c.id)),certificationStudyPlan:roadmap,evaluationStatus:"official_evaluation",awardedCu:51,evaluation:{date:"2026-11-11",awardedCourses:17,remainingCourses:23,remainingCu:74,percentComplete:40.8},studyPlan:{startDate:"2026-11-10",hoursPerWeek:5,days:"Monday–Friday",minutesPerStudyDay:60},transferScenario:{baselineCourses:17,baselineCu:51,baselineRemainingCourses:23,baselineRemainingCu:74,afterSevenRemainingCourses:17,afterSevenRemainingCu:53,afterPlannedRemainingCourses:20,afterPlannedRemainingCu:63,basis:"Official evaluation",caveat:"No additional Cloud Foundations credit.",certificationOrder:roadmap.priorityOrder}} as DegreePlan;
+    const template={kind:"AWS",code:"CLF-C02",id:"aws-clf-c02",name:"AWS Certified Cloud Practitioner",status:"studying",clears:"Cloud Foundations is already covered by the official transfer evaluation.",price:0,cu:0,exam:"",pass:"",started:"2026-11-10",order:0,wlo:0,whi:0,estHoursLow:0,estHoursHigh:0,actualHours:null};
+    const certs=[...plan.certifications.map(c=>({...template,...c,status:"paused"})),template];
+    const envelope={schema_version:1,revision:1,updated_at:"",migration_id:null,state:{degreePlan:plan,certs,courses:catalog.courses,meta:{name:"David",startDate:"2026-11-10",wguStartDate:""},log:[],studyEndpoint:"",studySummary:null,studySummaryReceivedAt:null}} as WaypointStateEnvelope;
+    const original=JSON.stringify(envelope);
+    const view=render(<DegreeJourney envelope={envelope} renderStatus={c=><span>{c.status}</span>} showLearningTimeline={false}/>);
+    const focus=view.container.querySelector(".degree-current")!;
+    expect(focus.querySelector(".degree-live-label")?.textContent).toContain("Studying now");
+    expect(focus.querySelector("h2")?.textContent).toBe("AWS Certified Cloud Practitioner");
+    expect(focus.textContent).toContain("Recommended next credit goal");expect(focus.textContent).toContain("Network+");
+    expect(view.container.querySelector(".degree-cert h3")?.textContent).toBe("AWS Certified Cloud Practitioner");
+    expect(screen.getByText("Personal study goal · 0 additional transfer CU")).toBeInTheDocument();
+    expect(screen.getByText(template.clears)).toBeInTheDocument();
+    expect(screen.getByText("How 23 could become 20")).toBeInTheDocument();expect(screen.getByText("51")).toBeInTheDocument();
+    expect(view.container.querySelectorAll("tbody tr")).toHaveLength(4);expect(JSON.stringify(envelope)).toBe(original);
+  });
+
+});

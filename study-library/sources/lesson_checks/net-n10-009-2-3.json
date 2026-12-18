@@ -1,0 +1,291 @@
+{
+  "id": "net-n10-009-2-3-v2",
+  "lesson_id": "net-n10-009-2-3",
+  "title": "Make deliberate wireless design choices — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "2.3 Make deliberate wireless design choices",
+      "prompt": "Which item identifies a particular access-point radio interface rather than just the network name?",
+      "options": [
+        "SSID",
+        "BSSID",
+        "DNS suffix",
+        "Default gateway"
+      ],
+      "correct": 1,
+      "explanation": "The BSSID identifies a basic service set, commonly using the AP radio MAC address.",
+      "source_references": {
+        "objective": "2.3",
+        "video_ids": [
+          "_VwpcLiBkAQ",
+          "YEDutqG4C4U",
+          "8ExS_LYAe-M",
+          "YNcobcHXnnY"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0025"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "2.3 Make deliberate wireless design choices",
+      "prompt": "In a US 2.4 GHz deployment using 20 MHz channels, which common channel set minimizes overlap?",
+      "options": [
+        "1, 2 and 3",
+        "1, 6 and 11",
+        "4, 5 and 6",
+        "All channels at maximum width"
+      ],
+      "correct": 1,
+      "explanation": "Channels 1, 6 and 11 are a common non-overlapping planning set for this deployment.",
+      "source_references": {
+        "objective": "2.3",
+        "video_ids": [
+          "_VwpcLiBkAQ",
+          "YEDutqG4C4U",
+          "8ExS_LYAe-M",
+          "YNcobcHXnnY"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0025"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "2.3 Make deliberate wireless design choices",
+      "prompt": "A planner increases Wi-Worker1 channel width in a crowded area. What tradeoff should be considered?",
+      "options": [
+        "A wider channel consumes more of the available spectrum",
+        "It always increases channel reuse in a fixed spectrum allocation",
+        "It automatically eliminates neighboring-channel interference",
+        "Every client’s distance limit necessarily doubles"
+      ],
+      "correct": 0,
+      "explanation": "Channel bonding/width can raise potential throughput but consumes spectrum and can reduce channel reuse. It is not an automatic cure for interference.",
+      "source_references": {
+        "objective": "2.3",
+        "video_ids": [
+          "_VwpcLiBkAQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0025"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch06.xhtml",
+            "anchor": "ch06lev2sec3",
+            "heading": "Channel Bonding"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "2.3 Make deliberate wireless design choices",
+      "prompt": "An access point is moved to a different country. Why must its regulatory domain be configured correctly?",
+      "options": [
+        "SSID names must all become unique worldwide",
+        "Allowed frequencies, channels and power rules can differ",
+        "A BSSID changes from a MAC address into a country code",
+        "The Wi-Worker1 generation alone authorizes every channel everywhere"
+      ],
+      "correct": 1,
+      "explanation": "Radio regulations vary by location, so permitted channels and operating conditions must match that domain. IP and MAC address sizes do not vary with geography.",
+      "source_references": {
+        "objective": "2.3",
+        "video_ids": [
+          "_VwpcLiBkAQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0025"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch06.xhtml",
+            "anchor": "ch06lev2sec1",
+            "heading": "Wireless Channels and Frequencies"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "2.3 Make deliberate wireless design choices",
+      "prompt": "A user walks between two managed access points providing the same extended wireless network. What is the intended benefit of the shared ESSID design described in the video?",
+      "options": [
+        "Every access point must use the same radio MAC address",
+        "The client must manually create a new IP subnet at every step",
+        "Roaming between access points without selecting a different network name at each location",
+        "The shared name alone removes every authentication and security requirement"
+      ],
+      "correct": 2,
+      "explanation": "An extended service set presents one network name across multiple access points to support roaming. The APs still have individual identities and security configuration.",
+      "source_references": {
+        "objective": "2.3",
+        "video_ids": [
+          "YEDutqG4C4U"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0025"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch06.xhtml",
+            "anchor": "ch06lev2sec6",
+            "heading": "Establishing Communications Between Wireless Devices"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "2.3 Make deliberate wireless design choices",
+      "prompt": "A wireless bridge should concentrate its signal toward one remote building. Which antenna approach is appropriate?",
+      "options": [
+        "Omnidirectional coverage centered equally around the antenna",
+        "A lower-gain omnidirectional antenna solely to narrow the beam",
+        "A change to the SSID without changing radio coverage",
+        "Directional"
+      ],
+      "correct": 3,
+      "explanation": "A directional antenna focuses energy toward a target area. Omnidirectional coverage spreads around the antenna rather than concentrating on that remote direction.",
+      "source_references": {
+        "objective": "2.3",
+        "video_ids": [
+          "YEDutqG4C4U"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0025"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch06.xhtml",
+            "anchor": "ch06lev3sec2",
+            "heading": "Antenna Coverage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "2.3 Make deliberate wireless design choices",
+      "prompt": "A large enterprise wants centralized access-point configuration rather than configuring each autonomous unit separately. Which design fits?",
+      "options": [
+        "Compatible lightweight APs managed by a wireless LAN controller",
+        "Independently managed autonomous APs without a controller",
+        "A guest captive portal without an AP management system",
+        "A single shared SSID by itself without centralized configuration"
+      ],
+      "correct": 0,
+      "explanation": "A controller-managed lightweight deployment centralizes compatible AP management. A passive patch panel or test instrument cannot perform those configuration functions.",
+      "source_references": {
+        "objective": "2.3",
+        "video_ids": [
+          "YEDutqG4C4U"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec10",
+            "heading": "Wireless LAN Controller"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "2.3 Make deliberate wireless design choices",
+      "prompt": "Two nearby devices communicate wirelessly without an access point. Which mode best describes that arrangement?",
+      "options": [
+        "Infrastructure mode through an AP",
+        "Ad hoc",
+        "A controller-based extended service set",
+        "A wireless mesh of access points"
+      ],
+      "correct": 1,
+      "explanation": "Ad hoc mode provides direct device-to-device wireless communication. Infrastructure mode instead uses an access point.",
+      "source_references": {
+        "objective": "2.3",
+        "video_ids": [
+          "8ExS_LYAe-M"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0025"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch06.xhtml",
+            "anchor": "ch06lev2sec5",
+            "heading": "Network Types"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "2.3 Make deliberate wireless design choices",
+      "prompt": "Guests should reach the Internet but should not directly communicate with other wireless guests. Which feature addresses that requirement?",
+      "options": [
+        "A common SSID without isolation rules",
+        "A captive portal that only displays terms of use",
+        "Wireless client isolation",
+        "Channel bonding without traffic restrictions"
+      ],
+      "correct": 2,
+      "explanation": "Client isolation restricts direct communication among wireless clients. An SSID change or radio-width setting alone does not create that traffic restriction.",
+      "source_references": {
+        "objective": "2.3",
+        "video_ids": [
+          "8ExS_LYAe-M"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev3sec27",
+            "heading": "Isolation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "2.3 Make deliberate wireless design choices",
+      "prompt": "A legacy access point offers WEP, while the replacement and all clients support WPA3. Which choice best matches the course’s security guidance?",
+      "options": [
+        "Keep WEP because changing the SSID makes its encryption equivalent",
+        "Disable encryption and rely only on a hidden SSID",
+        "Retain original WPA even though all devices support the newer method",
+        "Use WPA3 rather than retaining WEP"
+      ],
+      "correct": 3,
+      "explanation": "WEP is obsolete and insecure. The course recommends the strongest mutually supported security method rather than treating the generations as equivalent.",
+      "source_references": {
+        "objective": "2.3",
+        "video_ids": [
+          "YNcobcHXnnY"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0025"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch06.xhtml",
+            "anchor": "ch06lev2sec8",
+            "heading": "Configuring the Wireless Connection"
+          }
+        ]
+      }
+    }
+  ]
+}

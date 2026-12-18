@@ -1,0 +1,295 @@
+{
+  "id": "net-n10-009-3-4-v2",
+  "lesson_id": "net-n10-009-3-4",
+  "title": "Trace address assignment, naming and time services — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "3.4 Trace address assignment, naming and time services",
+      "prompt": "Which sequence describes a typical initial IPv4 DHCP exchange?",
+      "options": [
+        "Discover, Offer, Request, Acknowledge",
+        "Request, Reboot, Route, Respond",
+        "Acknowledge, Discover, Offer, Request",
+        "Ping, SYN, ACK, FIN"
+      ],
+      "correct": 0,
+      "explanation": "DORA describes the common initial DHCP discovery and lease negotiation sequence.",
+      "source_references": {
+        "objective": "3.4",
+        "video_ids": [
+          "b7fiXM3vO18",
+          "Zu70w3YTtpg",
+          "A6WVj82by3Y",
+          "S4s3vgm4h84",
+          "qAyVND44jaE",
+          "9MwHexC3Fkc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0019"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "3.4 Trace address assignment, naming and time services",
+      "prompt": "Which DNS record type identifies mail exchangers for a domain?",
+      "options": [
+        "AAAA",
+        "PTR",
+        "MX",
+        "CNAME only"
+      ],
+      "correct": 2,
+      "explanation": "MX records identify mail exchangers. AAAA records hold IPv6 addresses and PTR records support reverse lookup.",
+      "source_references": {
+        "objective": "3.4",
+        "video_ids": [
+          "b7fiXM3vO18",
+          "Zu70w3YTtpg",
+          "A6WVj82by3Y",
+          "S4s3vgm4h84",
+          "qAyVND44jaE",
+          "9MwHexC3Fkc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0019"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "3.4 Trace address assignment, naming and time services",
+      "prompt": "A new client has sent DHCP Discover and received an Offer. Which client message normally follows when accepting an offered address?",
+      "options": [
+        "DHCP Request",
+        "DHCP Discover again as the normal acceptance message",
+        "DHCP Acknowledge sent by the client",
+        "A lease-release message before any assignment"
+      ],
+      "correct": 0,
+      "explanation": "The client requests one offered configuration; the server then acknowledges it. DNS and ARP exchanges are separate from DORA.",
+      "source_references": {
+        "objective": "3.4",
+        "video_ids": [
+          "b7fiXM3vO18"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec28",
+            "heading": "The DHCP Process"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "3.4 Trace address assignment, naming and time services",
+      "prompt": "A new subnet has no local DHCP server, but a centralized server should serve it. What router function forwards the client exchange?",
+      "options": [
+        "A DHCP reservation configured only on the client",
+        "DHCP relay or IP helper",
+        "A DNS forwarder without relay configuration",
+        "A normal router that drops the client broadcast with no helper"
+      ],
+      "correct": 1,
+      "explanation": "Initial client broadcasts stay local; a configured DHCP relay forwards the exchange to a server across a routed boundary.",
+      "source_references": {
+        "objective": "3.4",
+        "video_ids": [
+          "b7fiXM3vO18"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec30",
+            "heading": "DHCP Relays and IP Helpers"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "3.4 Trace address assignment, naming and time services",
+      "prompt": "A printer should keep receiving the same address through DHCP, managed centrally. Which setting is the best match?",
+      "options": [
+        "A static host configuration copied manually to the printer",
+        "A dynamic pool with no reservation for the printer",
+        "A reservation for that client",
+        "A DNS CNAME that changes the client’s DHCP assignment"
+      ],
+      "correct": 2,
+      "explanation": "A reservation binds a client identity to a consistent DHCP address. The client can still obtain settings from the server instead of being manually configured.",
+      "source_references": {
+        "objective": "3.4",
+        "video_ids": [
+          "Zu70w3YTtpg"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec27",
+            "heading": "Dynamic Host Configuration Protocol"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "3.4 Trace address assignment, naming and time services",
+      "prompt": "A client has a valid DHCP lease and remains connected. Why does it attempt renewal before the lease expires?",
+      "options": [
+        "To discard its still-valid address on every renewal attempt",
+        "To obtain a different subnet on every connection",
+        "To stop using DHCP options once it has an address",
+        "To extend its valid assignment while it can still use the current lease"
+      ],
+      "correct": 3,
+      "explanation": "Renewal maintains a valid lease before expiry. It does not remove the need for addressing or change unicast into multicast.",
+      "source_references": {
+        "objective": "3.4",
+        "video_ids": [
+          "Zu70w3YTtpg"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev3sec2",
+            "heading": "Dynamic Addressing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "3.4 Trace address assignment, naming and time services",
+      "prompt": "An IPv6 host forms its own address using information advertised by a router. Which mechanism is being used?",
+      "options": [
+        "SLAAC",
+        "Stateful DHCPv6 assignment",
+        "IPv4 DORA",
+        "An IPv4 APIPA-only address"
+      ],
+      "correct": 0,
+      "explanation": "Stateless Address Autoconfiguration uses an advertised prefix and host-generated address information. It is distinct from IPv4 DHCP DORA.",
+      "source_references": {
+        "objective": "3.4",
+        "video_ids": [
+          "A6WVj82by3Y"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev3sec21",
+            "heading": "Neighbor Discovery"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "3.4 Trace address assignment, naming and time services",
+      "prompt": "A record changed at the authoritative server, but a client still receives the previous address from a caching resolver. Which setting most directly explains the temporary persistence?",
+      "options": [
+        "The client’s DHCP lease duration",
+        "The cached record’s TTL",
+        "The authoritative server’s physical link speed",
+        "The switch MAC table aging interval"
+      ],
+      "correct": 1,
+      "explanation": "A resolver can reuse a cached answer while its TTL remains valid. Physical-link and power settings do not set DNS cache lifetime.",
+      "source_references": {
+        "objective": "3.4",
+        "video_ids": [
+          "S4s3vgm4h84"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec35",
+            "heading": "DNS in a Practical Implementation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "3.4 Trace address assignment, naming and time services",
+      "prompt": "A service name should resolve directly to an IPv6 host address. Which record type supplies that address?",
+      "options": [
+        "MX",
+        "PTR",
+        "AAAA",
+        "CNAME"
+      ],
+      "correct": 2,
+      "explanation": "AAAA records hold IPv6 addresses. MX identifies mail exchange, PTR supports reverse names and TXT stores text information.",
+      "source_references": {
+        "objective": "3.4",
+        "video_ids": [
+          "qAyVND44jaE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec34",
+            "heading": "DNS Records"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "3.4 Trace address assignment, naming and time services",
+      "prompt": "Event logs from two devices cannot be correlated because their clocks disagree by several minutes. Which service most directly addresses the cause?",
+      "options": [
+        "Increasing DNS cache retention",
+        "Extending DHCP address leases",
+        "Changing the interface polling interval without correcting the clocks",
+        "NTP synchronization to an appropriate time source"
+      ],
+      "correct": 3,
+      "explanation": "NTP aligns clocks so timestamps can be compared. Address reservations and switching priorities do not correct time.",
+      "source_references": {
+        "objective": "3.4",
+        "video_ids": [
+          "9MwHexC3Fkc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec28",
+            "heading": "NTP Issues/Incorrect Time"
+          }
+        ]
+      }
+    }
+  ]
+}

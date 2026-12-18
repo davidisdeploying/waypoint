@@ -1,0 +1,1349 @@
+{
+  "version": 2,
+  "units": [
+    {
+      "id": "intro",
+      "summary": "Begin with the course and book orientation, then use the official objectives to keep the two resources connected.",
+      "steps": [
+        {
+          "id": "k7IOn3TiUc8",
+          "videoId": "k7IOn3TiUc8",
+          "title": "How to Pass Your N10-009 Network+ Exam",
+          "connection": "The video explains the objective-led course; the book introduction shows how its Exam Alerts and readiness checks support that same route.",
+          "keyIdeas": [
+            "The official objectives organize the topics to study.",
+            "A video, a focused reading and a knowledge check provide different views of a topic.",
+            "A practice result identifies review needs; it does not award a certification."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0013",
+              "sourceMember": "OEBPS/pref07.xhtml",
+              "anchor": "pref07lev1sec1",
+              "heading": "About Network+ Exam Cram"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0013",
+              "sourceMember": "OEBPS/pref07.xhtml",
+              "anchor": "pref07lev1sec5",
+              "heading": "Assessing Exam Readiness"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.1",
+      "summary": "Follow one communication from physical signals through frames, IP packets and transport to the application, using OSI as a shared reference.",
+      "steps": [
+        {
+          "id": "AYgXr1dynKU",
+          "videoId": "AYgXr1dynKU",
+          "title": "Understanding the OSI Model",
+          "connection": "Start with the book’s seven-layer diagram and layer-by-layer explanation, then connect the video’s packet walkthrough to encapsulation, TCP/IP and the layers used by real network devices.",
+          "keyIdeas": [
+            "OSI is a reference model, not a requirement to use an OSI protocol suite.",
+            "MAC forwarding belongs to Layer 2; IP routing belongs to Layer 3.",
+            "TCP and UDP ports describe Layer 4 transport conversations.",
+            "Encapsulation adds information as data moves down the stack; receiving reverses that process."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec1",
+              "heading": "The OSI Seven-Layer Model"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec4",
+              "heading": "Data Encapsulation/Decapsulation and OSI"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec2",
+              "heading": "Comparing OSI to the Four-Layer TCP/IP Model"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec3",
+              "heading": "Identifying the OSI Layers at Which Various Network Components Operate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "summary": "Distinguish the devices that forward, filter, proxy and store traffic from the functions that protect access, prioritize traffic and limit packet lifetime.",
+      "steps": [
+        {
+          "id": "iqjj4ZSPV08",
+          "videoId": "iqjj4ZSPV08",
+          "title": "Networking Devices",
+          "connection": "The video tours network appliances; these device sections clarify how traffic filtering, intermediary requests and storage access differ.",
+          "keyIdeas": [
+            "Routers forward between IP networks; switches normally forward using MAC addresses.",
+            "A firewall enforces traffic policy; an IPS can actively block detected threats.",
+            "A proxy acts on a client’s behalf rather than merely extending a cable.",
+            "NAS provides file access while a SAN provides block-oriented storage access."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec3",
+              "heading": "Firewall"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec6",
+              "heading": "Proxy Server"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec8",
+              "heading": "Storage-Area Networks"
+            }
+          ]
+        },
+        {
+          "id": "9uDpWfMbAdQ",
+          "videoId": "9uDpWfMbAdQ",
+          "title": "Networking Functions",
+          "connection": "The functions in the video become concrete in the book’s CDN, QoS and TTL sections: distance, traffic priority and packet lifetime solve different problems.",
+          "keyIdeas": [
+            "A CDN places copies of content nearer users.",
+            "A VPN protects a connection across an untrusted network.",
+            "QoS prioritizes selected traffic when resources are contested.",
+            "IP TTL limits hops; a DNS TTL describes cache lifetime."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec11",
+              "heading": "Applications/Content Delivery Network"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec13",
+              "heading": "Quality of Service"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec14",
+              "heading": "Time To Live (TTL)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "summary": "Connect virtual network components and gateways to the different management responsibilities of SaaS, PaaS and IaaS.",
+      "steps": [
+        {
+          "id": "HzF7sg6Nx0c",
+          "videoId": "HzF7sg6Nx0c",
+          "title": "Designing the Cloud",
+          "connection": "Compare the video’s virtual network diagram with the book’s VPC and gateway descriptions to see how cloud networks keep familiar routing and isolation functions.",
+          "keyIdeas": [
+            "Network functions can run as software rather than dedicated appliances.",
+            "A VPC defines a logically isolated cloud network.",
+            "Cloud gateways connect virtual networks or provide paths to outside networks.",
+            "Security policies still apply when the underlying network is virtual."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0027",
+              "sourceMember": "OEBPS/ch07.xhtml",
+              "anchor": "ch07lev2sec12",
+              "heading": "Network Functions Virtualization (NFV)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0027",
+              "sourceMember": "OEBPS/ch07.xhtml",
+              "anchor": "ch07lev2sec14",
+              "heading": "Virtual Private Cloud (VPC)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0027",
+              "sourceMember": "OEBPS/ch07.xhtml",
+              "anchor": "ch07lev2sec15",
+              "heading": "Cloud Gateways"
+            }
+          ]
+        },
+        {
+          "id": "wI2x6eGF1Yg",
+          "videoId": "wI2x6eGF1Yg",
+          "title": "Cloud Models",
+          "connection": "The video’s responsibility matrix is easier to read after separating the book’s three service models by what the customer manages.",
+          "keyIdeas": [
+            "SaaS supplies an application for the customer to use.",
+            "PaaS supplies an application platform while the customer develops the application.",
+            "IaaS supplies infrastructure while the customer manages more of the software stack."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0027",
+              "sourceMember": "OEBPS/ch07.xhtml",
+              "anchor": "ch07lev2sec2",
+              "heading": "Software as a Service"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0027",
+              "sourceMember": "OEBPS/ch07.xhtml",
+              "anchor": "ch07lev2sec3",
+              "heading": "Platform as a Service"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0027",
+              "sourceMember": "OEBPS/ch07.xhtml",
+              "anchor": "ch07lev2sec4",
+              "heading": "Infrastructure as a Service"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "summary": "Separate IP delivery from TCP and UDP behavior, recognize service ports, and compare control protocols, tunnels and traffic delivery patterns.",
+      "steps": [
+        {
+          "id": "ueth6WvFVMU",
+          "videoId": "ueth6WvFVMU",
+          "title": "Introduction to IP",
+          "connection": "Pair the video’s nested packet example with the book’s TCP and UDP sections to distinguish IP delivery from transport behavior.",
+          "keyIdeas": [
+            "TCP and UDP transport application data inside IP packets.",
+            "TCP provides acknowledgments and recovery for missing data.",
+            "UDP itself does not guarantee delivery or retransmit missing data.",
+            "An IP address and port help identify an application endpoint."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec4",
+              "heading": "Data Encapsulation/Decapsulation and OSI"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec7",
+              "heading": "Transmission Control Protocol"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec8",
+              "heading": "User Datagram Protocol"
+            }
+          ]
+        },
+        {
+          "id": "jX1pobYmZdE",
+          "videoId": "jX1pobYmZdE",
+          "title": "Common Ports",
+          "connection": "After the video introduces service ports, use the secure administration and web sections to tie port numbers to the service they identify.",
+          "keyIdeas": [
+            "SSH commonly uses TCP 22 for secure remote administration.",
+            "HTTPS commonly uses TCP 443 for protected web traffic.",
+            "DNS commonly uses port 53; a port number identifies a service convention, not proof of security.",
+            "Client connections commonly use temporary source ports."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec14",
+              "heading": "Secure Shell (SSH)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec17",
+              "heading": "Domain Name System (DNS)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec24",
+              "heading": "Hypertext Transfer Protocol Secure (HTTPS)"
+            }
+          ]
+        },
+        {
+          "id": "5BahWbszVAY",
+          "videoId": "5BahWbszVAY",
+          "title": "Other Useful Protocols",
+          "connection": "The book’s ICMP, GRE and IPsec sections explain why the video also covers protocols that are not simply another TCP service port.",
+          "keyIdeas": [
+            "ICMP carries network control and diagnostic messages.",
+            "GRE encapsulates traffic to create a tunnel.",
+            "A tunnel does not automatically provide encryption.",
+            "IPsec provides IP-layer security capabilities."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec9",
+              "heading": "Internet Control Message Protocol"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec10",
+              "heading": "IPsec"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec11",
+              "heading": "Generic Routing Encapsulation"
+            }
+          ]
+        },
+        {
+          "id": "9Vx-awO6qfc",
+          "videoId": "9Vx-awO6qfc",
+          "title": "Network Communication",
+          "connection": "Match the video’s delivery patterns to the book’s traffic-type descriptions instead of treating every destination as one host.",
+          "keyIdeas": [
+            "Unicast targets one receiver.",
+            "Broadcast targets the local broadcast domain.",
+            "Multicast delivers to members of a selected group.",
+            "Anycast allows a shared address to reach a suitable one of several receivers."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev3sec17",
+              "heading": "Unicast"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev3sec18",
+              "heading": "Multicast"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev3sec19",
+              "heading": "Anycast"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "summary": "Choose media by access needs, Ethernet standard, distance and installation requirements, then match the transceiver and connectors to the link.",
+      "steps": [
+        {
+          "id": "NeTwL-040ds",
+          "videoId": "NeTwL-040ds",
+          "title": "Wireless Networking",
+          "connection": "The video compares Wi-Worker1, cellular and satellite links; the access sections show why range, mobility and line of sight affect the choice.",
+          "keyIdeas": [
+            "Wi-Worker1 uses IEEE 802.11 standards.",
+            "Cellular connectivity supports mobile and remote access.",
+            "Satellite can reach locations without terrestrial service.",
+            "Satellite links have line-of-sight and propagation-delay considerations."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec4",
+              "heading": "Wired Versus Wireless"
+            }
+          ]
+        },
+        {
+          "id": "BxpRuARS56g",
+          "videoId": "BxpRuARS56g",
+          "title": "Ethernet Standards",
+          "connection": "Read the Ethernet standards section alongside the video’s names to separate link speed, media and supported distance.",
+          "keyIdeas": [
+            "Ethernet standards are part of IEEE 802.3.",
+            "1000BASE-T describes gigabit Ethernet over twisted-pair copper.",
+            "Fiber Ethernet variants use different optics and distance limits.",
+            "A standard’s supported media and distance matter as well as its speed."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec11",
+              "heading": "Ethernet Copper and Fiber Standards"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec13",
+              "heading": "Throughput, Speed, and Distance"
+            }
+          ]
+        },
+        {
+          "id": "qLsNZSaj35E",
+          "videoId": "qLsNZSaj35E",
+          "title": "Optical Fiber",
+          "connection": "The video’s fiber cross-section explains the book’s distinction between single-mode and multimode cable and the reach each supports.",
+          "keyIdeas": [
+            "Fiber carries light instead of an electrical data signal.",
+            "Single-mode and multimode fiber have different core characteristics.",
+            "The optic, fiber type and distance must be compatible."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev3sec6",
+              "heading": "Fiber-Optic Cables"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev3sec19",
+              "heading": "1000BASE-LX and 1000BASE-SX"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev3sec20",
+              "heading": "10GBASE-LR and 10GBASE-SR"
+            }
+          ]
+        },
+        {
+          "id": "zoefzxHIfPc",
+          "videoId": "zoefzxHIfPc",
+          "title": "Copper Cabling",
+          "connection": "The video’s cable examples connect the book’s twisted-pair, direct-attach and plenum discussions to installation decisions.",
+          "keyIdeas": [
+            "Twisting pairs helps reduce interference and crosstalk.",
+            "Cable category must support the intended Ethernet standard.",
+            "Direct-attach copper is useful for short equipment connections.",
+            "Plenum rating concerns the cable jacket’s behavior in air-handling spaces."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev3sec3",
+              "heading": "Twisted-Pair Cabling (Copper)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev3sec5",
+              "heading": "Direct Attach Copper"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev3sec7",
+              "heading": "Plenum Versus PVC Cables"
+            }
+          ]
+        },
+        {
+          "id": "0aMmwkiuT0o",
+          "videoId": "0aMmwkiuT0o",
+          "title": "Network Transceivers",
+          "connection": "The transceiver section reinforces the video’s modular-port examples: a port can accept different media only when its module and link requirements agree.",
+          "keyIdeas": [
+            "A transceiver combines transmit and receive functions.",
+            "Pluggable modules let compatible ports support different media.",
+            "SFP, SFP+ and QSFP families differ in capabilities and form factor.",
+            "Select a module for the required speed, medium and reach."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev3sec13",
+              "heading": "Transceivers"
+            }
+          ]
+        },
+        {
+          "id": "PNoqhs5QvFw",
+          "videoId": "PNoqhs5QvFw",
+          "title": "Fiber Connectors",
+          "connection": "Use the book’s fiber connector illustrations to distinguish the video’s SC, LC, ST and multifiber examples by physical form.",
+          "keyIdeas": [
+            "SC uses a push-pull style connection.",
+            "LC is a smaller fiber connector often used with compact optics.",
+            "ST uses a bayonet-style attachment.",
+            "Multifiber connectors carry several fibers in one connector body."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev3sec12",
+              "heading": "Fiber Connectors"
+            }
+          ]
+        },
+        {
+          "id": "Ca6rzoQm15w",
+          "videoId": "Ca6rzoQm15w",
+          "title": "Copper Connectors",
+          "connection": "The copper connector sections match the video’s examples of telephone, Ethernet and coax connections so similar-looking plugs do not become interchangeable.",
+          "keyIdeas": [
+            "RJ-11 is commonly associated with telephone or DSL cabling.",
+            "RJ-45 is commonly used for twisted-pair Ethernet.",
+            "F-type and BNC connectors are used with coaxial cable."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev3sec9",
+              "heading": "RJ-11 Connectors"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev3sec10",
+              "heading": "RJ-45 Connectors"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev3sec11",
+              "heading": "F-Type Connectors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.6",
+      "summary": "Compare connection topologies, campus hierarchy and data-center traffic direction so the design’s paths and roles make sense together.",
+      "steps": [
+        {
+          "id": "3ARTjvpZCoQ",
+          "videoId": "3ARTjvpZCoQ",
+          "title": "Network Topologies",
+          "connection": "Compare the video’s alternate paths with the book’s star, mesh and spine-and-leaf diagrams to understand topology rather than just memorize shapes.",
+          "keyIdeas": [
+            "A star concentrates connections at a central device.",
+            "A mesh supplies multiple paths between participating devices.",
+            "Spine-and-leaf connects leaves to spines for predictable data-center paths.",
+            "A topology choice affects resilience, cabling and cost."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0017",
+              "sourceMember": "OEBPS/ch02.xhtml",
+              "anchor": "ch02lev2sec1",
+              "heading": "Star/Hub and Spoke"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0017",
+              "sourceMember": "OEBPS/ch02.xhtml",
+              "anchor": "ch02lev2sec2",
+              "heading": "Mesh Topology"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0017",
+              "sourceMember": "OEBPS/ch02.xhtml",
+              "anchor": "ch02lev2sec5",
+              "heading": "Spine and Leaf"
+            }
+          ]
+        },
+        {
+          "id": "vVEL1LokboE",
+          "videoId": "vVEL1LokboE",
+          "title": "Network Architectures",
+          "connection": "The video’s hierarchy and traffic directions correspond to the book’s three-tier, collapsed-core and traffic-flow sections.",
+          "keyIdeas": [
+            "Access connects endpoints; distribution aggregates access networks; core links major parts of the network.",
+            "A collapsed core combines core and distribution roles.",
+            "East-west traffic stays between data-center resources.",
+            "North-south traffic enters or leaves the data center."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0017",
+              "sourceMember": "OEBPS/ch02.xhtml",
+              "anchor": "ch02lev2sec6",
+              "heading": "Three-Tier Hierarchical Model"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0017",
+              "sourceMember": "OEBPS/ch02.xhtml",
+              "anchor": "ch02lev2sec7",
+              "heading": "Collapsed Core"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0017",
+              "sourceMember": "OEBPS/ch02.xhtml",
+              "anchor": "ch02lev2sec8",
+              "heading": "Traffic Flows"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.7",
+      "summary": "Build from binary and IPv4 address roles to masks, CIDR prefixes and subnet boundaries, then compare two calculation shortcuts.",
+      "steps": [
+        {
+          "id": "94dcHJfEAIo",
+          "videoId": "94dcHJfEAIo",
+          "title": "Binary Math",
+          "connection": "Use the video’s binary place values as preparation for the book’s IPv4 and subnetting examples; the book applies the arithmetic rather than teaching this exact shortcut.",
+          "keyIdeas": [
+            "A bit has two possible values.",
+            "An eight-bit octet represents decimal 0 through 255.",
+            "The set bits contribute their place values to the decimal total.",
+            "Each additional bit doubles the number of possible combinations."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec1",
+              "heading": "An Overview of IPv4"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec4",
+              "heading": "Subnetting"
+            }
+          ]
+        },
+        {
+          "id": "JNNcyZ_VE2A",
+          "videoId": "JNNcyZ_VE2A",
+          "title": "IPv4 Addressing",
+          "connection": "The video distinguishes address roles; the book explains private ranges and why an automatically assigned link-local address is not a normal routed Internet address.",
+          "keyIdeas": [
+            "An IPv4 address is 32 bits, conventionally written as four decimal octets.",
+            "The subnet mask separates network bits from host bits.",
+            "RFC 1918 private addresses are reused inside private networks.",
+            "APIPA uses the IPv4 link-local range when automatic configuration cannot obtain a lease."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec1",
+              "heading": "An Overview of IPv4"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec5",
+              "heading": "Identifying the Differences Between IPv4 Public and Private Networks"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev3sec4",
+              "heading": "Automatic Private IP Addressing"
+            }
+          ]
+        },
+        {
+          "id": "XVIOtj-Z9m0",
+          "videoId": "XVIOtj-Z9m0",
+          "title": "Classful Subnetting",
+          "connection": "The book’s address classes provide historical context for the video’s examples; modern subnet decisions still require the actual prefix.",
+          "keyIdeas": [
+            "Historical Class A, B and C defaults are /8, /16 and /24.",
+            "A network address has all host bits set to zero.",
+            "A conventional subnet broadcast has all host bits set to one.",
+            "The actual configured mask takes precedence over an assumed class default."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec2",
+              "heading": "IP Address Classes"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec3",
+              "heading": "Subnet Mask Assignment"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec6",
+              "heading": "Classless Interdomain Routing"
+            }
+          ]
+        },
+        {
+          "id": "p5NJ5Jt6oJo",
+          "videoId": "p5NJ5Jt6oJo",
+          "title": "IPv4 Subnet Masks",
+          "connection": "Pair the video’s count of leading mask bits with the book’s CIDR and subnetting descriptions to read the same network in two notations.",
+          "keyIdeas": [
+            "CIDR slash notation counts the network prefix bits.",
+            "A /24 mask is 255.255.255.0.",
+            "Longer prefixes leave fewer host bits.",
+            "Valid conventional masks contain contiguous network bits followed by host bits."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec3",
+              "heading": "Subnet Mask Assignment"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec4",
+              "heading": "Subnetting"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec6",
+              "heading": "Classless Interdomain Routing"
+            }
+          ]
+        },
+        {
+          "id": "cYQOMifDlKI",
+          "videoId": "cYQOMifDlKI",
+          "title": "Calculating IPv4 Subnets and Hosts",
+          "connection": "The video calculates subnet sizes explicitly; the book explains why borrowing host bits creates more, smaller networks.",
+          "keyIdeas": [
+            "An ordinary IPv4 subnet with h host bits contains 2^h addresses.",
+            "For conventional multiaccess subnets, usable hosts normally exclude network and broadcast addresses.",
+            "More network bits reduce the number of addresses per subnet."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec4",
+              "heading": "Subnetting"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec6",
+              "heading": "Classless Interdomain Routing"
+            }
+          ]
+        },
+        {
+          "id": "P1ROXMLjL04",
+          "videoId": "P1ROXMLjL04",
+          "title": "Magic Number Subnetting",
+          "connection": "The magic-number method is the video’s shortcut; the book’s subnetting section supplies the underlying rule that the shortcut must preserve.",
+          "keyIdeas": [
+            "The increment in the changing octet can be found as 256 minus that mask octet.",
+            "Subnet boundaries fall on multiples of that increment.",
+            "The broadcast address is immediately before the next subnet boundary.",
+            "For a conventional subnet, usable addresses lie between the network and broadcast addresses."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec4",
+              "heading": "Subnetting"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec6",
+              "heading": "Classless Interdomain Routing"
+            }
+          ]
+        },
+        {
+          "id": "I3LBYMXBhus",
+          "videoId": "I3LBYMXBhus",
+          "title": "Seven Second Subnetting",
+          "connection": "The video offers a table-driven alternative to the same calculations in the book; both must produce the same subnet boundaries and host range.",
+          "keyIdeas": [
+            "A subnetting chart relates prefix length, mask and block size.",
+            "The containing block identifies the subnet for an address.",
+            "A faster method changes the calculation process, not the subnet definition.",
+            "Check network, broadcast and usable-host results together."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec4",
+              "heading": "Subnetting"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec6",
+              "heading": "Classless Interdomain Routing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.8",
+      "summary": "Connect software-defined control, overlays, verified access and reproducible configuration to the IPv6 addressing needed for evolving networks.",
+      "steps": [
+        {
+          "id": "A6tPNGEfOzc",
+          "videoId": "A6tPNGEfOzc",
+          "title": "Software Defined Networking",
+          "connection": "The video separates forwarding from decision-making; the book’s small plane descriptions make those responsibilities easier to compare.",
+          "keyIdeas": [
+            "The infrastructure/data plane forwards traffic.",
+            "The control plane supplies forwarding decisions.",
+            "The management plane provides administration and configuration access.",
+            "SD-WAN applies software-defined policy to wide-area connectivity."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev3sec10",
+              "heading": "Control Layer"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev3sec11",
+              "heading": "Infrastructure Layer"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev3sec12",
+              "heading": "Management Plane"
+            }
+          ]
+        },
+        {
+          "id": "eBhqN6d6lRU",
+          "videoId": "eBhqN6d6lRU",
+          "title": "Virtual Extensible LAN",
+          "connection": "The VXLAN reading explains the video’s overlay: Ethernet frames can cross an IP underlay without requiring one enormous physical Layer 2 network.",
+          "keyIdeas": [
+            "VXLAN carries an Ethernet frame across an IP network.",
+            "Tunnel endpoints encapsulate and decapsulate overlay traffic.",
+            "A VNI identifies the virtual network.",
+            "The logical overlay and physical underlay have different responsibilities."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec16",
+              "heading": "Virtual Extensible Local-Area Network (VXLAN)"
+            }
+          ]
+        },
+        {
+          "id": "jlMwWL4yalM",
+          "videoId": "jlMwWL4yalM",
+          "title": "Zero Trust",
+          "connection": "Connect the video’s adaptive access decisions to the book’s zero-trust and SASE sections instead of assuming a device is trusted because it is inside the building.",
+          "keyIdeas": [
+            "Zero trust avoids implicit trust based solely on network location.",
+            "Authentication and authorization are separate decisions.",
+            "Least privilege limits access to what a role needs.",
+            "SASE brings networking and security services together for distributed access."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec17",
+              "heading": "Zero Trust Architecture (ZTA)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec18",
+              "heading": "Secure Access Secure Edge (SASE)/Security Service Edge (SSE)"
+            }
+          ]
+        },
+        {
+          "id": "n6jIaKWixF4",
+          "videoId": "n6jIaKWixF4",
+          "title": "Infrastructure as Code",
+          "connection": "The IaC reading extends the video’s repeatable definitions and version-control examples into a consistent way to manage infrastructure changes.",
+          "keyIdeas": [
+            "Infrastructure definitions can be stored as code.",
+            "A shared definition can recreate a consistent environment.",
+            "Version control records changes and supports review.",
+            "Testing a branch before merging helps separate proposed changes from the main configuration."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec19",
+              "heading": "Infrastructure as Code (IaC)"
+            }
+          ]
+        },
+        {
+          "id": "CpLznUxkzg8",
+          "videoId": "CpLznUxkzg8",
+          "title": "IPv6 Addressing",
+          "connection": "The book’s address structure and migration discussion support the video’s compression and coexistence examples; compressed text still represents the same 128-bit address.",
+          "keyIdeas": [
+            "IPv6 uses 128-bit addresses written in hexadecimal groups.",
+            "Leading zeros can be omitted within a group.",
+            "A double colon compresses one run of zero groups and is used at most once in an address.",
+            "Dual stack runs IPv4 and IPv6 alongside each other."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev3sec15",
+              "heading": "Identifying IPv6 Addresses"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev3sec22",
+              "heading": "Compatibility Requirements"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.1",
+      "summary": "Read and compare routes, distinguish static from learned paths, then connect gateway redundancy and address translation to actual forwarding needs.",
+      "steps": [
+        {
+          "id": "23a6_qexTvs",
+          "videoId": "23a6_qexTvs",
+          "title": "Static Routing",
+          "connection": "The video builds next-hop entries by hand; the book’s routing-table, static-route and default-route sections show what those entries mean.",
+          "keyIdeas": [
+            "A router needs a matching route to forward a destination.",
+            "Static routes are configured by an administrator.",
+            "A default route is a fallback when no more-specific route matches.",
+            "A static route does not automatically discover topology changes."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec11",
+              "heading": "Routing Tables"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec12",
+              "heading": "Static Routing"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec13",
+              "heading": "Default Route"
+            }
+          ]
+        },
+        {
+          "id": "YRZxshxI1xs",
+          "videoId": "YRZxshxI1xs",
+          "title": "Dynamic Routing",
+          "connection": "The dynamic-routing reading explains the video’s exchanges between routers and why a changed topology takes time to converge.",
+          "keyIdeas": [
+            "Dynamic protocols exchange reachability information.",
+            "Convergence means routers have adapted to a topology change.",
+            "OSPF uses link-state information.",
+            "BGP exchanges routing information between autonomous systems."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec15",
+              "heading": "Dynamic Routing"
+            }
+          ]
+        },
+        {
+          "id": "hU9bbmFhKxk",
+          "videoId": "hU9bbmFhKxk",
+          "title": "Routing Technologies",
+          "connection": "The video’s route comparisons connect to the book’s selection rules and redundant gateway section: path choice and gateway availability solve separate problems.",
+          "keyIdeas": [
+            "Longest matching prefix identifies the most specific destination route.",
+            "For the same destination prefix, administrative distance compares route sources.",
+            "A protocol’s metric compares paths within that protocol.",
+            "First-hop redundancy can present a shared gateway address to hosts."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec16",
+              "heading": "Route Selection"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec18",
+              "heading": "First Hop Redundancy Protocol (FHRP)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec19",
+              "heading": "Virtual IP"
+            }
+          ]
+        },
+        {
+          "id": "UILwCNOC5EI",
+          "videoId": "UILwCNOC5EI",
+          "title": "Network Address Translation",
+          "connection": "The video’s rewritten packet addresses become clearer alongside the book’s separate NAT and PAT explanations.",
+          "keyIdeas": [
+            "NAT translates addresses between address spaces.",
+            "Return traffic needs a corresponding translation back to the private endpoint.",
+            "PAT uses port information to share a public address among multiple connections."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev3sec8",
+              "heading": "NAT"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev3sec9",
+              "heading": "PAT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "summary": "Separate Layer 2 domains with VLANs, carry them over trunks, configure healthy interfaces and preserve redundancy without forwarding loops.",
+      "steps": [
+        {
+          "id": "ATbzbST_OIw",
+          "videoId": "ATbzbST_OIw",
+          "title": "VLANs and Trunking",
+          "connection": "The video extends VLANs across switches; the book’s membership, trunking and voice-VLAN sections distinguish endpoint assignment from tagged inter-switch links.",
+          "keyIdeas": [
+            "VLANs split a switch into separate logical broadcast domains.",
+            "An access connection normally belongs to one data VLAN.",
+            "An 802.1Q trunk can carry multiple VLANs.",
+            "A native VLAN is normally untagged on its trunk."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev3sec10",
+              "heading": "VLAN Membership"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec24",
+              "heading": "Trunking"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec23",
+              "heading": "Voice VLAN"
+            }
+          ]
+        },
+        {
+          "id": "dno_MRp57UQ",
+          "videoId": "dno_MRp57UQ",
+          "title": "Interface Configurations",
+          "connection": "Pair the video’s speed, duplex and frame-size examples with the book’s interface and MTU sections before interpreting a link as healthy merely because it is up.",
+          "keyIdeas": [
+            "Speed and duplex settings must be compatible at both ends.",
+            "Full duplex permits simultaneous sending and receiving.",
+            "Link aggregation combines physical links into a logical connection.",
+            "Jumbo frames require compatible MTU support along the path."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec22",
+              "heading": "Interface Configuration and Switch Management"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec26",
+              "heading": "Maximum Transmission Unit (MTU)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec24",
+              "heading": "Duplexing Issues"
+            }
+          ]
+        },
+        {
+          "id": "Jm0BOz1Ur28",
+          "videoId": "Jm0BOz1Ur28",
+          "title": "Spanning Tree Protocol",
+          "connection": "The spanning-tree section explains why the video deliberately blocks one redundant path: redundancy must not create an active Layer 2 loop.",
+          "keyIdeas": [
+            "An Ethernet loop can cause a broadcast storm.",
+            "STP creates a loop-free active topology.",
+            "A blocked redundant port can become useful when the active path fails.",
+            "Rapid STP reduces convergence time compared with original STP."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec25",
+              "heading": "The Spanning Tree Protocol (STP)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "summary": "Relate wireless bands, channels, coverage, network identities and connection modes to secure client access and manageable deployments.",
+      "steps": [
+        {
+          "id": "_VwpcLiBkAQ",
+          "videoId": "_VwpcLiBkAQ",
+          "title": "Wireless Technologies",
+          "connection": "The video’s band and channel choices connect to the book’s channel-width and throughput tradeoffs; the fastest-sounding setting is not always the best shared-spectrum plan.",
+          "keyIdeas": [
+            "Wireless channels occupy portions of a frequency band.",
+            "Wider channels consume more spectrum.",
+            "Available frequencies and channels depend on the regulatory domain.",
+            "Transmit power and band choice affect coverage and interference."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0025",
+              "sourceMember": "OEBPS/ch06.xhtml",
+              "anchor": "ch06lev2sec1",
+              "heading": "Wireless Channels and Frequencies"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0025",
+              "sourceMember": "OEBPS/ch06.xhtml",
+              "anchor": "ch06lev2sec2",
+              "heading": "Speed, Distance, and Bandwidth"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0025",
+              "sourceMember": "OEBPS/ch06.xhtml",
+              "anchor": "ch06lev2sec3",
+              "heading": "Channel Bonding"
+            }
+          ]
+        },
+        {
+          "id": "YEDutqG4C4U",
+          "videoId": "YEDutqG4C4U",
+          "title": "Wireless Networking",
+          "connection": "The video combines names, antennas and controller roles; these short book passages distinguish access-point identity from the area its radio should serve.",
+          "keyIdeas": [
+            "SSID is a wireless network name; BSSID identifies a particular basic service set.",
+            "Directional antennas concentrate coverage toward a target area.",
+            "Omnidirectional antennas spread coverage around the antenna.",
+            "A wireless LAN controller centralizes management of compatible access points."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0025",
+              "sourceMember": "OEBPS/ch06.xhtml",
+              "anchor": "ch06lev2sec6",
+              "heading": "Establishing Communications Between Wireless Devices"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0025",
+              "sourceMember": "OEBPS/ch06.xhtml",
+              "anchor": "ch06lev3sec2",
+              "heading": "Antenna Coverage"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec10",
+              "heading": "Wireless LAN Controller"
+            }
+          ]
+        },
+        {
+          "id": "8ExS_LYAe-M",
+          "videoId": "8ExS_LYAe-M",
+          "title": "Network Types",
+          "connection": "Compare the video’s mesh, ad hoc, point-to-point and infrastructure examples with the book’s network-type descriptions to identify how the devices actually connect.",
+          "keyIdeas": [
+            "Infrastructure mode uses an access point.",
+            "Ad hoc communication connects devices without an access point.",
+            "A wireless mesh provides interconnections among participating access points.",
+            "Client isolation can prevent wireless clients from directly communicating with each other."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0025",
+              "sourceMember": "OEBPS/ch06.xhtml",
+              "anchor": "ch06lev2sec5",
+              "heading": "Network Types"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec27",
+              "heading": "Isolation"
+            }
+          ]
+        },
+        {
+          "id": "YNcobcHXnnY",
+          "videoId": "YNcobcHXnnY",
+          "title": "Wireless Encryption",
+          "connection": "The video’s WEP-to-WPA3 progression pairs with the book’s connection-security description; authentication and encryption are related but different requirements.",
+          "keyIdeas": [
+            "WEP is obsolete and insecure.",
+            "WPA2 commonly uses AES with CCMP.",
+            "WPA3 is the newer generation in this course’s comparison.",
+            "Use the strongest mutually supported security configuration for the client and access point."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0025",
+              "sourceMember": "OEBPS/ch06.xhtml",
+              "anchor": "ch06lev2sec8",
+              "heading": "Configuring the Wireless Connection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "summary": "Move from building distribution and rack layout to power continuity, cooling, humidity and facility protection.",
+      "steps": [
+        {
+          "id": "7NLsuBIvVVA",
+          "videoId": "7NLsuBIvVVA",
+          "title": "Installing Networks",
+          "connection": "The video moves from building-wide wiring to racks; the book’s MDF/IDF, rack-size and patch-panel sections connect those scales of installation.",
+          "keyIdeas": [
+            "The MDF is the main distribution point; IDFs serve other areas.",
+            "Patch panels terminate permanent runs so equipment connections can be changed without replacing those runs.",
+            "Rack units measure equipment height; 1U is 1.75 inches.",
+            "Hot and cold aisles organize exhaust and intake airflow."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec7",
+              "heading": "MDF and IDF Wiring Closets"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec8",
+              "heading": "Rack Size"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec4",
+              "heading": "Patch Panels"
+            }
+          ]
+        },
+        {
+          "id": "Ok0XpAzwCVQ",
+          "videoId": "Ok0XpAzwCVQ",
+          "title": "Power",
+          "connection": "The video separates electrical quantities and backup equipment; the book clarifies what a UPS protects and how power capacity constrains connected equipment.",
+          "keyIdeas": [
+            "A UPS can provide temporary power during an outage.",
+            "Power capacity and runtime both matter when selecting a UPS.",
+            "A PDU distributes power to equipment; distribution alone is not battery backup.",
+            "Electrical work and stored charge require proper safety procedures."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec2",
+              "heading": "Using Uninterruptible Power Supplies"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec3",
+              "heading": "Beyond the UPS"
+            }
+          ]
+        },
+        {
+          "id": "v7AIXZi7pyA",
+          "videoId": "v7AIXZi7pyA",
+          "title": "Environmental Factors",
+          "connection": "The environmental reading supports the video’s temperature, humidity and fire-protection discussion as operational constraints on otherwise working network hardware.",
+          "keyIdeas": [
+            "Excess heat can impair equipment reliability.",
+            "Very low humidity increases static-discharge risk.",
+            "Excess moisture can create condensation problems.",
+            "Environmental monitoring and appropriate fire suppression protect the facility."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec4",
+              "heading": "Environmental Factors"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

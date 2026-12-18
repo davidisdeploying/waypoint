@@ -1,0 +1,289 @@
+{
+  "id": "net-n10-009-3-2-v2",
+  "lesson_id": "net-n10-009-3-2",
+  "title": "Choose monitoring evidence for the question — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "3.2 Choose monitoring evidence for the question",
+      "prompt": "Which SNMP version supports authentication and privacy mechanisms absent from basic community-string designs?",
+      "options": [
+        "SNMPv1",
+        "SNMPv2c",
+        "SNMPv3",
+        "All versions are identical"
+      ],
+      "correct": 2,
+      "explanation": "SNMPv3 supports stronger authentication and privacy options when configured appropriately.",
+      "source_references": {
+        "objective": "3.2",
+        "video_ids": [
+          "We5MkaEJOs0",
+          "ieqSi5Aicxc",
+          "zIX_SzezCi0"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0029"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "3.2 Choose monitoring evidence for the question",
+      "prompt": "You need the contents of individual packets to investigate an application exchange. Which evidence is most appropriate?",
+      "options": [
+        "Only a flow summary",
+        "A packet capture",
+        "Only a rack diagram",
+        "Only the device purchase date"
+      ],
+      "correct": 1,
+      "explanation": "Packet captures can expose individual protocol exchanges; flow summaries primarily describe traffic metadata.",
+      "source_references": {
+        "objective": "3.2",
+        "video_ids": [
+          "We5MkaEJOs0",
+          "ieqSi5Aicxc",
+          "zIX_SzezCi0"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0029"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "3.2 Choose monitoring evidence for the question",
+      "prompt": "A monitoring console requests the value for one interface byte counter. What identifies that managed value in SNMP?",
+      "options": [
+        "An object identifier in the MIB",
+        "A community string identifying the polling schedule",
+        "A trap destination identifying the interface speed",
+        "A syslog facility code identifying the counter"
+      ],
+      "correct": 0,
+      "explanation": "An OID identifies a managed object described by the MIB. DNS records and forwarding policies identify different kinds of information.",
+      "source_references": {
+        "objective": "3.2",
+        "video_ids": [
+          "We5MkaEJOs0"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec21",
+            "heading": "Management Information Base (MIB)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "3.2 Choose monitoring evidence for the question",
+      "prompt": "A device sends an immediate management notification when its interface fails, without waiting for the next poll. Which mechanism fits?",
+      "options": [
+        "A scheduled SNMP poll initiated by the management station",
+        "An SNMP trap",
+        "A periodic full configuration backup",
+        "A new baseline generated without any notification"
+      ],
+      "correct": 1,
+      "explanation": "A trap is a device-originated notification. Periodic polling instead waits for the management station to ask for a value.",
+      "source_references": {
+        "objective": "3.2",
+        "video_ids": [
+          "We5MkaEJOs0"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec20",
+            "heading": "Traps"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "3.2 Choose monitoring evidence for the question",
+      "prompt": "A team wants authenticated, encrypted management exchanges instead of cleartext community strings. Which choice best matches?",
+      "options": [
+        "SNMPv2c with a longer community string",
+        "SNMPv1 restricted to its default public string",
+        "SNMPv3 configured with authentication and privacy",
+        "Telnet moved to a nonstandard port"
+      ],
+      "correct": 2,
+      "explanation": "SNMPv3 supports authentication and privacy when configured for them. Changing a community string or a Telnet port does not provide those protections.",
+      "source_references": {
+        "objective": "3.2",
+        "video_ids": [
+          "We5MkaEJOs0"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec22",
+            "heading": "Versions"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "3.2 Choose monitoring evidence for the question",
+      "prompt": "An administrator wants to identify the largest conversations by endpoints and traffic volume, without retaining complete payloads. Which evidence is best suited?",
+      "options": [
+        "Only a ping availability dashboard",
+        "Only an approved configuration baseline",
+        "Only an asset inventory of the switches",
+        "Flow records such as NetFlow"
+      ],
+      "correct": 3,
+      "explanation": "Flow records summarize conversations and volume. They answer the top-talker question without requiring complete packet payloads.",
+      "source_references": {
+        "objective": "3.2",
+        "video_ids": [
+          "ieqSi5Aicxc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec25",
+            "heading": "NetFlow Analyzer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "3.2 Choose monitoring evidence for the question",
+      "prompt": "Failed sign-ins are scattered across switches, servers and firewalls. Which monitoring arrangement most directly supports correlation?",
+      "options": [
+        "Centralized log aggregation with a common analysis console",
+        "Separate local logs reviewed with no shared timeline",
+        "A packet capture with no event or sign-in information",
+        "A device inventory with no authentication events"
+      ],
+      "correct": 0,
+      "explanation": "Central aggregation makes events from different systems available for cross-device analysis. Network capacity changes do not correlate authentication records.",
+      "source_references": {
+        "objective": "3.2",
+        "video_ids": [
+          "ieqSi5Aicxc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec32",
+            "heading": "Log Aggregation and Log Management"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "3.2 Choose monitoring evidence for the question",
+      "prompt": "A packet analyzer must see traffic traversing a switch while normal communication continues. Which configuration supplies a copy?",
+      "options": [
+        "An ordinary endpoint port with no mirroring configured",
+        "A SPAN or mirrored destination port",
+        "An ACL that denies the original traffic before it is copied",
+        "A native-VLAN change on the analyzer without a traffic source"
+      ],
+      "correct": 1,
+      "explanation": "Port mirroring sends copies of selected traffic to an analyzer. The original traffic continues toward its destination; an unrelated access port does not automatically receive it.",
+      "source_references": {
+        "objective": "3.2",
+        "video_ids": [
+          "ieqSi5Aicxc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec34",
+            "heading": "Port Mirroring"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "3.2 Choose monitoring evidence for the question",
+      "prompt": "The network inventory is stale after several switches were installed. Which activity addresses the immediate information gap?",
+      "options": [
+        "Increasing the polling frequency for one already known router only",
+        "Changing a golden configuration without discovering new devices",
+        "Device discovery using neighbor information and authorized scans",
+        "Collecting only the application server’s disk-usage counter"
+      ],
+      "correct": 2,
+      "explanation": "Discovery identifies devices and their connections. Authentication, clock and trunk changes do not establish what equipment exists.",
+      "source_references": {
+        "objective": "3.2",
+        "video_ids": [
+          "zIX_SzezCi0"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec36",
+            "heading": "Network Discovery"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "3.2 Choose monitoring evidence for the question",
+      "prompt": "A green availability indicator shows that a server responds, yet users report slow database queries. What is the sound interpretation?",
+      "options": [
+        "Reachability proves that every application has acceptable response time",
+        "Availability monitoring is equivalent to a packet-by-packet trace",
+        "A responding server proves that database queries have no bottleneck",
+        "Reachability alone does not establish acceptable application performance"
+      ],
+      "correct": 3,
+      "explanation": "Availability is a limited metric. A responding host may still have load, application or latency problems that need other evidence.",
+      "source_references": {
+        "objective": "3.2",
+        "video_ids": [
+          "zIX_SzezCi0"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec38",
+            "heading": "Availability Monitoring"
+          }
+        ]
+      }
+    }
+  ]
+}

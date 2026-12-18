@@ -1,0 +1,1987 @@
+{
+  "id": "network-n10-009-personal",
+  "version": 1,
+  "title": "Your Network+ course",
+  "subtitle": "Professor Messer \u00d7 Exam Cram",
+  "description": "Watch, read, try and recall. A personal course built from the free N10-009 video lessons and your private Exam Cram book.",
+  "bookSlug": "network-n10-009-exam-cram-8e",
+  "bookSha256": "f93d7ffb7293262df571c76bc81c2a489e0c3fae555b7da36ecec147190636d7",
+  "createdAt": "2026-11-16",
+  "videoCount": 87,
+  "videoSeconds": 46477,
+  "unitCount": 26,
+  "objectiveCount": 25,
+  "weeklyHours": 5,
+  "planningHours": [
+    45,
+    65
+  ],
+  "units": [
+    {
+      "id": "intro",
+      "objective": "0.1",
+      "domain": 0,
+      "title": "Start your Network+ course",
+      "focus": "Set up a repeatable study loop",
+      "practice": "Choose a quiet study slot, open the official objectives, and write what success for this week would look like.",
+      "videos": [
+        {
+          "videoId": "k7IOn3TiUc8",
+          "title": "How to Pass Your N10-009 Network+ Exam",
+          "durationSeconds": 450,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/how-to-pass-your-n10-009-network-plus-exam/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=k7IOn3TiUc8",
+          "sha256": "d10c475c7997c3c6972507e3481d018914cbca245c772afdf1e666c2a80083a7"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0005",
+          "heading": "Introduction",
+          "chapter": "About the Network+ exam",
+          "sourceMember": "OEBPS/toc.xhtml",
+          "anchor": null,
+          "matchBasis": "Book introduction and course orientation"
+        }
+      ],
+      "diagrams": [],
+      "checklist": [
+        "Watched: How to Pass Your N10-009 Network+ Exam",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-intro",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "1.1",
+      "objective": "1.1",
+      "domain": 1,
+      "title": "Follow data through the OSI layers",
+      "focus": "Follow data through the OSI layers",
+      "practice": "Draw the seven layers. Trace a browser request through a switch and router, then explain which addresses each device uses.",
+      "videos": [
+        {
+          "videoId": "AYgXr1dynKU",
+          "title": "Understanding the OSI Model",
+          "durationSeconds": 831,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/understanding-the-osi-model-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=AYgXr1dynKU",
+          "sha256": "ab2bd4b5160098d012e302bf118c33c7bb62796f89298f51cabc1c45f28aefc7"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0015",
+          "heading": "The OSI Networking Model",
+          "chapter": "Chapter 1. Networking Models, Ports, Protocols, and Services",
+          "sourceMember": "OEBPS/ch01.xhtml",
+          "anchor": "ch01lev1sec1",
+          "matchBasis": "Explicit N10-009 objective 1.1 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0015/epub-assets/OEBPS/graphics/0837_01fig01.jpg",
+          "caption": "The OSI Networking Model \u2014 book illustration",
+          "alt": "The OSI Networking Model \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_01fig01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0015/epub-assets/OEBPS/graphics/01tab01.jpg",
+          "caption": "The OSI Networking Model \u2014 book illustration",
+          "alt": "The OSI Networking Model \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/01tab01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0015/epub-assets/OEBPS/graphics/0837_01fig02.jpg",
+          "caption": "The OSI Networking Model \u2014 book illustration",
+          "alt": "The OSI Networking Model \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_01fig02.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Understanding the OSI Model",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-1-1",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "1.2",
+      "objective": "1.2",
+      "domain": 1,
+      "title": "Choose the right network component",
+      "focus": "Choose the right network component",
+      "practice": "Sketch a small office network with an access point, switch, router, firewall and server. Explain one useful role for each.",
+      "videos": [
+        {
+          "videoId": "iqjj4ZSPV08",
+          "title": "Networking Devices",
+          "durationSeconds": 871,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/networking-devices-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=iqjj4ZSPV08",
+          "sha256": "84b81a8c8c47e2f2d2abd66100bf684849e11a72a3e84f76b6b509d70b419d54"
+        },
+        {
+          "videoId": "9uDpWfMbAdQ",
+          "title": "Networking Functions",
+          "durationSeconds": 805,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/networking-functions-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9uDpWfMbAdQ",
+          "sha256": "0940a65cd35c9db1f8ec8580a3a87e763af771d3b43791283b1e6cbf8a6e72a2"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0021",
+          "heading": "Common Networking Devices",
+          "chapter": "Chapter 4. Network Implementations",
+          "sourceMember": "OEBPS/ch04.xhtml",
+          "anchor": "ch04lev1sec1",
+          "matchBasis": "Explicit N10-009 objective 1.2 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0021/epub-assets/OEBPS/graphics/0837_04fig01.jpg",
+          "caption": "Common Networking Devices \u2014 book illustration",
+          "alt": "Common Networking Devices \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_04fig01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0021/epub-assets/OEBPS/graphics/0837_04fig02.jpg",
+          "caption": "Common Networking Devices \u2014 book illustration",
+          "alt": "Common Networking Devices \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_04fig02.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0021/epub-assets/OEBPS/graphics/04tab01.jpg",
+          "caption": "Common Networking Devices \u2014 book illustration",
+          "alt": "Common Networking Devices \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/04tab01.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Networking Devices",
+        "Watched: Networking Functions",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-1-2",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "1.3",
+      "objective": "1.3",
+      "domain": 1,
+      "title": "Recognize cloud service and connectivity choices",
+      "focus": "Recognize cloud service and connectivity choices",
+      "practice": "Classify a hosted email service, a managed application platform and a rented virtual machine. Sketch a VPC with controlled public access.",
+      "videos": [
+        {
+          "videoId": "HzF7sg6Nx0c",
+          "title": "Designing the Cloud",
+          "durationSeconds": 589,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/designing-the-cloud-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=HzF7sg6Nx0c",
+          "sha256": "b1da8227499a9576dfa6634b1415509ab5e4806b22c2ce96d5a2543eab5f35cc"
+        },
+        {
+          "videoId": "wI2x6eGF1Yg",
+          "title": "Cloud Models",
+          "durationSeconds": 323,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/cloud-models-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=wI2x6eGF1Yg",
+          "sha256": "efd824458de70192fb8de89e48ea2d9ec6362b58958de2f2d2e73cf5e401e3cb"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0027",
+          "heading": "Cloud Concepts",
+          "chapter": "Chapter 7. Cloud Computing Concepts and Options",
+          "sourceMember": "OEBPS/ch07.xhtml",
+          "anchor": "ch07lev1sec1",
+          "matchBasis": "Explicit N10-009 objective 1.3 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0027/epub-assets/OEBPS/graphics/0837_07fig01.jpg",
+          "caption": "Cloud Concepts \u2014 book illustration",
+          "alt": "Cloud Concepts \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_07fig01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0027/epub-assets/OEBPS/graphics/0837_07fig02.jpg",
+          "caption": "Cloud Concepts \u2014 book illustration",
+          "alt": "Cloud Concepts \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_07fig02.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0027/epub-assets/OEBPS/graphics/0837_07fig03.jpg",
+          "caption": "Cloud Concepts \u2014 book illustration",
+          "alt": "Cloud Concepts \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_07fig03.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Designing the Cloud",
+        "Watched: Cloud Models",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-1-3",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "1.4",
+      "objective": "1.4",
+      "domain": 1,
+      "title": "Explain ports, protocols and traffic types",
+      "focus": "Explain ports, protocols and traffic types",
+      "practice": "Create a small port table from memory. Compare a DNS query, a web connection and a real-time media stream.",
+      "videos": [
+        {
+          "videoId": "ueth6WvFVMU",
+          "title": "Introduction to IP",
+          "durationSeconds": 850,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/introduction-to-ip-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ueth6WvFVMU",
+          "sha256": "623ed24f3da8924682f5ecb505ac0c81f60d89182c57192c481f5ad51f801c14"
+        },
+        {
+          "videoId": "jX1pobYmZdE",
+          "title": "Common Ports",
+          "durationSeconds": 1222,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/common-ports-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jX1pobYmZdE",
+          "sha256": "44b708b28baed01435eec04a9116b5b098fb8caaf2d9846649e77fac05773a51"
+        },
+        {
+          "videoId": "5BahWbszVAY",
+          "title": "Other Useful Protocols",
+          "durationSeconds": 506,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/other-useful-protocols-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5BahWbszVAY",
+          "sha256": "e7b81cbd423acd134f12ce0eff14e6630d30e6d2c3328721625f76ec16b1ef24"
+        },
+        {
+          "videoId": "9Vx-awO6qfc",
+          "title": "Network Communication",
+          "durationSeconds": 235,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-communication-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9Vx-awO6qfc",
+          "sha256": "02c76f88c7f130777018735de339566f9a3f39ad09484c007d1a756f31c4b4f3"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0015",
+          "heading": "Ports, Protocols, Services, and Traffic Types",
+          "chapter": "Chapter 1. Networking Models, Ports, Protocols, and Services",
+          "sourceMember": "OEBPS/ch01.xhtml",
+          "anchor": "ch01lev1sec2",
+          "matchBasis": "Explicit N10-009 objective 1.4 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0015/epub-assets/OEBPS/graphics/0837_01fig03.jpg",
+          "caption": "Ports, Protocols, Services, and Traffic Types \u2014 book illustration",
+          "alt": "Ports, Protocols, Services, and Traffic Types \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_01fig03.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0015/epub-assets/OEBPS/graphics/0837_01fig04.jpg",
+          "caption": "Ports, Protocols, Services, and Traffic Types \u2014 book illustration",
+          "alt": "Ports, Protocols, Services, and Traffic Types \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_01fig04.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0015/epub-assets/OEBPS/graphics/01tab04.jpg",
+          "caption": "Ports, Protocols, Services, and Traffic Types \u2014 book illustration",
+          "alt": "Ports, Protocols, Services, and Traffic Types \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/01tab04.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Introduction to IP",
+        "Watched: Common Ports",
+        "Watched: Other Useful Protocols",
+        "Watched: Network Communication",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-1-4",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "1.5",
+      "objective": "1.5",
+      "domain": 1,
+      "title": "Select media, connectors and transceivers",
+      "focus": "Select media, connectors and transceivers",
+      "practice": "Compare a short copper run with a long fiber link. List the connector and transceiver checks needed before connecting them.",
+      "videos": [
+        {
+          "videoId": "NeTwL-040ds",
+          "title": "Wireless Networking",
+          "durationSeconds": 396,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-networking-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=NeTwL-040ds",
+          "sha256": "547ed1bd289cbe94efa93ca19afb42740177b361d1324597a5d0a2dbd4ccaf38"
+        },
+        {
+          "videoId": "BxpRuARS56g",
+          "title": "Ethernet Standards",
+          "durationSeconds": 244,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ethernet-standards-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=BxpRuARS56g",
+          "sha256": "9445d46ae00b7399c2bddf7411f6e3e335edb75bdbcc1a77189ff147d2f51329"
+        },
+        {
+          "videoId": "qLsNZSaj35E",
+          "title": "Optical Fiber",
+          "durationSeconds": 235,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/optical-fiber-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qLsNZSaj35E",
+          "sha256": "18f9c92895ac8c60c5219ac64cb175240ac4b6ec1dee0c964b9036c6b592dcce"
+        },
+        {
+          "videoId": "zoefzxHIfPc",
+          "title": "Copper Cabling",
+          "durationSeconds": 441,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/copper-cabling-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=zoefzxHIfPc",
+          "sha256": "158ab8b9a60246af377beb174979c2db51f14e1eab3186468b59481ed022db08"
+        },
+        {
+          "videoId": "0aMmwkiuT0o",
+          "title": "Network Transceivers",
+          "durationSeconds": 291,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-transceivers-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=0aMmwkiuT0o",
+          "sha256": "3cd58cf6ea6c8521dea0098bf6f033d39ddf6b44615340ae88b7434fa8fbd1f5"
+        },
+        {
+          "videoId": "PNoqhs5QvFw",
+          "title": "Fiber Connectors",
+          "durationSeconds": 236,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/fiber-connectors-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=PNoqhs5QvFw",
+          "sha256": "9ec62d34869c973188f86d296288f65dce649910ac2f81b756199279bffdddbc"
+        },
+        {
+          "videoId": "Ca6rzoQm15w",
+          "title": "Copper Connectors",
+          "durationSeconds": 211,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/copper-connectors-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Ca6rzoQm15w",
+          "sha256": "965d25db9cdb878512b862580f44129d7c072361a8c124f680fa440874cfb119"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0023",
+          "heading": "General Media Considerations",
+          "chapter": "Chapter 5. Cabling Solutions and Issues",
+          "sourceMember": "OEBPS/ch05.xhtml",
+          "anchor": "ch05lev1sec1",
+          "matchBasis": "Explicit N10-009 objective 1.5 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0023/epub-assets/OEBPS/graphics/0837_05fig01.jpg",
+          "caption": "General Media Considerations \u2014 book illustration",
+          "alt": "General Media Considerations \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_05fig01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0023/epub-assets/OEBPS/graphics/05tab01.jpg",
+          "caption": "General Media Considerations \u2014 book illustration",
+          "alt": "General Media Considerations \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/05tab01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0023/epub-assets/OEBPS/graphics/0837_05fig02.jpg",
+          "caption": "General Media Considerations \u2014 book illustration",
+          "alt": "General Media Considerations \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_05fig02.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Wireless Networking",
+        "Watched: Ethernet Standards",
+        "Watched: Optical Fiber",
+        "Watched: Copper Cabling",
+        "Watched: Network Transceivers",
+        "Watched: Fiber Connectors",
+        "Watched: Copper Connectors",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-1-5",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "1.6",
+      "objective": "1.6",
+      "domain": 1,
+      "title": "Read topology and architecture diagrams",
+      "focus": "Read topology and architecture diagrams",
+      "practice": "Draw star and spine-leaf designs. Label an example of east-west traffic and north-south traffic.",
+      "videos": [
+        {
+          "videoId": "3ARTjvpZCoQ",
+          "title": "Network Topologies",
+          "durationSeconds": 282,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-topologies-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3ARTjvpZCoQ",
+          "sha256": "c96361e8a6db4958b7b49f5b7a1022a5bcbbb5b5eff94fb289102b7aff89848a"
+        },
+        {
+          "videoId": "vVEL1LokboE",
+          "title": "Network Architectures",
+          "durationSeconds": 293,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-architectures-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vVEL1LokboE",
+          "sha256": "4523c943f4a8cb200abb389ca83053bfa6d41bc373cd02a0f175900a34c82f41"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0017",
+          "heading": "Network Topologies",
+          "chapter": "Chapter 2. Network Topologies, Architectures, and Types",
+          "sourceMember": "OEBPS/ch02.xhtml",
+          "anchor": "ch02lev1sec1",
+          "matchBasis": "Explicit N10-009 objective 1.6 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0017/epub-assets/OEBPS/graphics/0837_02fig01.jpg",
+          "caption": "Network Topologies \u2014 book illustration",
+          "alt": "Network Topologies \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_02fig01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0017/epub-assets/OEBPS/graphics/02tab01.jpg",
+          "caption": "Network Topologies \u2014 book illustration",
+          "alt": "Network Topologies \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/02tab01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0017/epub-assets/OEBPS/graphics/0837_02fig02.jpg",
+          "caption": "Network Topologies \u2014 book illustration",
+          "alt": "Network Topologies \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_02fig02.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Network Topologies",
+        "Watched: Network Architectures",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-1-6",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "1.7",
+      "objective": "1.7",
+      "domain": 1,
+      "title": "Work out IPv4 subnets rather than guessing",
+      "focus": "Work out IPv4 subnets rather than guessing",
+      "practice": "For 192.168.10.128/26, calculate the mask, network address, broadcast and usable host range. Explain each step.",
+      "videos": [
+        {
+          "videoId": "94dcHJfEAIo",
+          "title": "Binary Math",
+          "durationSeconds": 555,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/binary-math-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=94dcHJfEAIo",
+          "sha256": "0219ecddda9fdcc665308359ea6b6433fd29a30bf45e8c59402d3d25820822ff"
+        },
+        {
+          "videoId": "JNNcyZ_VE2A",
+          "title": "IPv4 Addressing",
+          "durationSeconds": 666,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ipv4-addressing-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=JNNcyZ_VE2A",
+          "sha256": "f4403bdd32524652fd852e1c2051a880a1823fe2d273aeaea75b48358bce3e20"
+        },
+        {
+          "videoId": "XVIOtj-Z9m0",
+          "title": "Classful Subnetting",
+          "durationSeconds": 658,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/classful-subnetting-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XVIOtj-Z9m0",
+          "sha256": "e060ce021e0667ace0a5197ffcb052790427da66b867c78f12bbe5d69a382a3c"
+        },
+        {
+          "videoId": "p5NJ5Jt6oJo",
+          "title": "IPv4 Subnet Masks",
+          "durationSeconds": 540,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ipv4-subnet-masks-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=p5NJ5Jt6oJo",
+          "sha256": "74dfaed477dad9e6d2b073abda73a99be5d3866cd654a7238c7306629c099619"
+        },
+        {
+          "videoId": "cYQOMifDlKI",
+          "title": "Calculating IPv4 Subnets and Hosts",
+          "durationSeconds": 586,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/calculating-ipv4-subnets-and-hosts-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=cYQOMifDlKI",
+          "sha256": "80b61a694ce7bf3a0ae3b1059ba6b0f88da1eeec1de1ed59c304baf9e193071b"
+        },
+        {
+          "videoId": "P1ROXMLjL04",
+          "title": "Magic Number Subnetting",
+          "durationSeconds": 1269,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/magic-number-subnetting-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=P1ROXMLjL04",
+          "sha256": "894adbea6b967f6a7d003b5d991cedc4f701916bf8287aa2b1568c106d58ef87"
+        },
+        {
+          "videoId": "I3LBYMXBhus",
+          "title": "Seven Second Subnetting",
+          "durationSeconds": 1023,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/seven-second-subnetting-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=I3LBYMXBhus",
+          "sha256": "0c75da86e7a4e12654bb3fb43e384d73b28ea0d98412cd87514e55b8b4c8d3a7"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0018",
+          "heading": "IPv4 Network Addressing",
+          "chapter": "Chapter 3. Network Addressing, Routing, and Switching",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev1sec1",
+          "matchBasis": "Explicit N10-009 objective 1.7 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0018/epub-assets/OEBPS/graphics/03tab01.jpg",
+          "caption": "IPv4 Network Addressing \u2014 book illustration",
+          "alt": "IPv4 Network Addressing \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/03tab01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0018/epub-assets/OEBPS/graphics/03tab02.jpg",
+          "caption": "IPv4 Network Addressing \u2014 book illustration",
+          "alt": "IPv4 Network Addressing \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/03tab02.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0018/epub-assets/OEBPS/graphics/03tab03.jpg",
+          "caption": "IPv4 Network Addressing \u2014 book illustration",
+          "alt": "IPv4 Network Addressing \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/03tab03.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Binary Math",
+        "Watched: IPv4 Addressing",
+        "Watched: Classful Subnetting",
+        "Watched: IPv4 Subnet Masks",
+        "Watched: Calculating IPv4 Subnets and Hosts",
+        "Watched: Magic Number Subnetting",
+        "Watched: Seven Second Subnetting",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-1-7",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "1.8",
+      "objective": "1.8",
+      "domain": 1,
+      "title": "Connect modern networking ideas to real use cases",
+      "focus": "Connect modern networking ideas to real use cases",
+      "practice": "Describe a repeatable network change as code. Explain why version control and a reviewable rollback help.",
+      "videos": [
+        {
+          "videoId": "A6tPNGEfOzc",
+          "title": "Software Defined Networking",
+          "durationSeconds": 416,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/software-defined-networking-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=A6tPNGEfOzc",
+          "sha256": "49b4b4176212a1cec78ca466d18be8f73fd304530346082ea3bffa9cedabd704"
+        },
+        {
+          "videoId": "eBhqN6d6lRU",
+          "title": "Virtual Extensible LAN",
+          "durationSeconds": 317,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/virtual-extensible-lan-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=eBhqN6d6lRU",
+          "sha256": "c74ec13b590b436c04125a040bcb58bd87400434ce5b4a48b45824ebb966fb49"
+        },
+        {
+          "videoId": "jlMwWL4yalM",
+          "title": "Zero Trust",
+          "durationSeconds": 401,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/zero-trust-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jlMwWL4yalM",
+          "sha256": "bf3a9f5df88c6f296dfb79392be7244d3d0172ea03cc548b3caf4a0f7fda9428"
+        },
+        {
+          "videoId": "n6jIaKWixF4",
+          "title": "Infrastructure as Code",
+          "durationSeconds": 500,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/infrastructure-as-code-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=n6jIaKWixF4",
+          "sha256": "7b69880ca7f52fbc256807c65493af9a0a8814ff84b0ffb467bf6ae769c5ff3b"
+        },
+        {
+          "videoId": "CpLznUxkzg8",
+          "title": "IPv6 Addressing",
+          "durationSeconds": 830,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ipv6-addressing-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=CpLznUxkzg8",
+          "sha256": "96e0b8a50542e6471961fc6c1487af896c53f9573736485aa57070a04a4e83d8"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0022",
+          "heading": "Networking Use Cases",
+          "chapter": "Chapter 4. Network Implementations",
+          "sourceMember": "OEBPS/ch04.xhtml",
+          "anchor": "ch04lev1sec2",
+          "matchBasis": "Explicit N10-009 objective 1.8 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0022/epub-assets/OEBPS/graphics/0837_04fig04.jpg",
+          "caption": "Networking Use Cases \u2014 book illustration",
+          "alt": "Networking Use Cases \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_04fig04.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0022/epub-assets/OEBPS/graphics/04tab04.jpg",
+          "caption": "Networking Use Cases \u2014 book illustration",
+          "alt": "Networking Use Cases \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/04tab04.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Software Defined Networking",
+        "Watched: Virtual Extensible LAN",
+        "Watched: Zero Trust",
+        "Watched: Infrastructure as Code",
+        "Watched: IPv6 Addressing",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-1-8",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "2.1",
+      "objective": "2.1",
+      "domain": 2,
+      "title": "Predict routing and translation behavior",
+      "focus": "Predict routing and translation behavior",
+      "practice": "Given overlapping routes, choose the most specific match. Explain how a home router lets several clients share one public IPv4 address.",
+      "videos": [
+        {
+          "videoId": "23a6_qexTvs",
+          "title": "Static Routing",
+          "durationSeconds": 441,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/static-routing-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=23a6_qexTvs",
+          "sha256": "6fef9299310a3b49ae47cbd1d96f715d5c485fa7a03bb885d0bd4f12422b16b6"
+        },
+        {
+          "videoId": "YRZxshxI1xs",
+          "title": "Dynamic Routing",
+          "durationSeconds": 552,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/dynamic-routing-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YRZxshxI1xs",
+          "sha256": "27735996ab628d1cd95576e988a5194d6f4a9f0d20ba02282ab373b1351f20c2"
+        },
+        {
+          "videoId": "hU9bbmFhKxk",
+          "title": "Routing Technologies",
+          "durationSeconds": 970,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/routing-technologies-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hU9bbmFhKxk",
+          "sha256": "ceef481829e122d5eae365a4c3bf4b1dbc188a5074b9a7cea21b472e50340d31"
+        },
+        {
+          "videoId": "UILwCNOC5EI",
+          "title": "Network Address Translation",
+          "durationSeconds": 422,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-address-translation-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=UILwCNOC5EI",
+          "sha256": "843dd6614ff154db20294394786a939e6d1104b934eae5740183a3c2f1f3d970"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0018",
+          "heading": "Routing and Switching Technologies",
+          "chapter": "Chapter 3. Network Addressing, Routing, and Switching",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev1sec2",
+          "matchBasis": "Explicit N10-009 objective 2.1 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0018/epub-assets/OEBPS/graphics/0837_03fig03.jpg",
+          "caption": "Routing and Switching Technologies \u2014 book illustration",
+          "alt": "Routing and Switching Technologies \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_03fig03.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0018/epub-assets/OEBPS/graphics/03tab06.jpg",
+          "caption": "Routing and Switching Technologies \u2014 book illustration",
+          "alt": "Routing and Switching Technologies \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/03tab06.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0018/epub-assets/OEBPS/graphics/0837_03fig04.jpg",
+          "caption": "Routing and Switching Technologies \u2014 book illustration",
+          "alt": "Routing and Switching Technologies \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_03fig04.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Static Routing",
+        "Watched: Dynamic Routing",
+        "Watched: Routing Technologies",
+        "Watched: Network Address Translation",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-2-1",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "2.2",
+      "objective": "2.2",
+      "domain": 2,
+      "title": "Explain switching, segmentation and loops",
+      "focus": "Explain switching, segmentation and loops",
+      "practice": "Draw two VLANs across a trunk. Explain why a redundant Layer 2 path needs loop prevention.",
+      "videos": [
+        {
+          "videoId": "ATbzbST_OIw",
+          "title": "VLANs and Trunking",
+          "durationSeconds": 749,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/vlans-and-trunking-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ATbzbST_OIw",
+          "sha256": "d3b9a84c67d565889051cda4dd700655aa705cbef8c2768cf621bcdf576d6e05"
+        },
+        {
+          "videoId": "dno_MRp57UQ",
+          "title": "Interface Configurations",
+          "durationSeconds": 400,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/interface-configurations-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=dno_MRp57UQ",
+          "sha256": "3561f99e42d546557bf40b2705139a65e315bb2c522c4acef92e038ad6bdf804"
+        },
+        {
+          "videoId": "Jm0BOz1Ur28",
+          "title": "Spanning Tree Protocol",
+          "durationSeconds": 366,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/spanning-tree-protocol-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Jm0BOz1Ur28",
+          "sha256": "8c7b79d0191fbb1d820e81e6498adf63559c18edcf5c8c8e801944c8dec3455e"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0018",
+          "heading": "Routing and Switching Technologies",
+          "chapter": "Chapter 3. Network Addressing, Routing, and Switching",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev1sec2",
+          "matchBasis": "Explicit N10-009 objective 2.2 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0018/epub-assets/OEBPS/graphics/0837_03fig03.jpg",
+          "caption": "Routing and Switching Technologies \u2014 book illustration",
+          "alt": "Routing and Switching Technologies \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_03fig03.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0018/epub-assets/OEBPS/graphics/03tab06.jpg",
+          "caption": "Routing and Switching Technologies \u2014 book illustration",
+          "alt": "Routing and Switching Technologies \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/03tab06.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0018/epub-assets/OEBPS/graphics/0837_03fig04.jpg",
+          "caption": "Routing and Switching Technologies \u2014 book illustration",
+          "alt": "Routing and Switching Technologies \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_03fig04.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: VLANs and Trunking",
+        "Watched: Interface Configurations",
+        "Watched: Spanning Tree Protocol",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-2-2",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "2.3",
+      "objective": "2.3",
+      "domain": 2,
+      "title": "Make deliberate wireless design choices",
+      "focus": "Make deliberate wireless design choices",
+      "practice": "Draw an access-point plan. Identify SSID, BSSID, authentication and channel choices, and explain a likely interference source.",
+      "videos": [
+        {
+          "videoId": "_VwpcLiBkAQ",
+          "title": "Wireless Technologies",
+          "durationSeconds": 514,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-technologies-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_VwpcLiBkAQ",
+          "sha256": "4cbfd1c13240b4253b5bc67664baff9edb911c9fa5b566ad0e317b939e7da6e1"
+        },
+        {
+          "videoId": "YEDutqG4C4U",
+          "title": "Wireless Networking",
+          "durationSeconds": 714,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-networking-n10-009-2/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YEDutqG4C4U",
+          "sha256": "d893430afa8f386e93ed8b46812f0f95465fb7491ea0b7e692725be6bd0f6a1c"
+        },
+        {
+          "videoId": "8ExS_LYAe-M",
+          "title": "Network Types",
+          "durationSeconds": 281,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-types-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=8ExS_LYAe-M",
+          "sha256": "b161c135164bc4fe63b52bfab4314d09c284fa52f8980a2863fbc8a770da943b"
+        },
+        {
+          "videoId": "YNcobcHXnnY",
+          "title": "Wireless Encryption",
+          "durationSeconds": 203,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-encryption-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YNcobcHXnnY",
+          "sha256": "910d41969899081c2caaf8a88a7a0d579aba0dfb9a8d31ac82d0fb5a37618484"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0025",
+          "heading": "Understanding Wireless Basics",
+          "chapter": "Chapter 6. Wireless Solutions",
+          "sourceMember": "OEBPS/ch06.xhtml",
+          "anchor": "ch06lev1sec1",
+          "matchBasis": "Explicit N10-009 objective 2.3 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0025/epub-assets/OEBPS/graphics/06tab01.jpg",
+          "caption": "Understanding Wireless Basics \u2014 book illustration",
+          "alt": "Understanding Wireless Basics \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/06tab01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0025/epub-assets/OEBPS/graphics/06tab02.jpg",
+          "caption": "Understanding Wireless Basics \u2014 book illustration",
+          "alt": "Understanding Wireless Basics \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/06tab02.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0025/epub-assets/OEBPS/graphics/06tab03.jpg",
+          "caption": "Understanding Wireless Basics \u2014 book illustration",
+          "alt": "Understanding Wireless Basics \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/06tab03.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Wireless Technologies",
+        "Watched: Wireless Networking",
+        "Watched: Network Types",
+        "Watched: Wireless Encryption",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-2-3",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "2.4",
+      "objective": "2.4",
+      "domain": 2,
+      "title": "Plan physical installations safely",
+      "focus": "Plan physical installations safely",
+      "practice": "Sketch a rack with switch, patch panel, PDU and UPS. Label airflow direction and what a power outage would affect.",
+      "videos": [
+        {
+          "videoId": "7NLsuBIvVVA",
+          "title": "Installing Networks",
+          "durationSeconds": 700,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/installing-networks-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7NLsuBIvVVA",
+          "sha256": "9263a9f9dee6600fc481a591898f31a9d2a3b1fc2eafde21d512a493c605db2c"
+        },
+        {
+          "videoId": "Ok0XpAzwCVQ",
+          "title": "Power",
+          "durationSeconds": 439,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/power-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Ok0XpAzwCVQ",
+          "sha256": "d58c5ff6f6fda6a5ef6d782bf71ec355b13db33c56ea4ef6358bd235cbab6947"
+        },
+        {
+          "videoId": "v7AIXZi7pyA",
+          "title": "Environmental Factors",
+          "durationSeconds": 209,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/environmental-factors-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=v7AIXZi7pyA",
+          "sha256": "1483c650deb734ea1a1036a33deb36920c7913d8302b34551bedc457f9513ae7"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0028",
+          "heading": "Physical Installation Factors",
+          "chapter": "Chapter 8. Network Operations",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev1sec1",
+          "matchBasis": "Explicit N10-009 objective 2.4 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0028/epub-assets/OEBPS/graphics/0837_08fig01.jpg",
+          "caption": "Physical Installation Factors \u2014 book illustration",
+          "alt": "Physical Installation Factors \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_08fig01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0028/epub-assets/OEBPS/graphics/0837_08fig02.jpg",
+          "caption": "Physical Installation Factors \u2014 book illustration",
+          "alt": "Physical Installation Factors \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_08fig02.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0028/epub-assets/OEBPS/graphics/0837_08fig03.jpg",
+          "caption": "Physical Installation Factors \u2014 book illustration",
+          "alt": "Physical Installation Factors \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_08fig03.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Installing Networks",
+        "Watched: Power",
+        "Watched: Environmental Factors",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-2-4",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "3.1",
+      "objective": "3.1",
+      "domain": 3,
+      "title": "Keep network changes understandable and recoverable",
+      "focus": "Keep network changes understandable and recoverable",
+      "practice": "Write a short change plan with a baseline, approval, test, rollback and documentation update.",
+      "videos": [
+        {
+          "videoId": "CEZyq-fBn3w",
+          "title": "Network Documentation",
+          "durationSeconds": 642,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-documentation-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=CEZyq-fBn3w",
+          "sha256": "88d1cf0b063ad65697be20b4ccf4ddee769f135efab45a911b69ed500f2b6737"
+        },
+        {
+          "videoId": "E8423-hdsHg",
+          "title": "Life Cycle Management",
+          "durationSeconds": 497,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/life-cycle-management-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=E8423-hdsHg",
+          "sha256": "ff954c53d3d8f559a1aa16f62ea4a7a79d205a2b09c23a2ef76ea219d35a046f"
+        },
+        {
+          "videoId": "cbHcjzlLjuc",
+          "title": "Configuration Management",
+          "durationSeconds": 319,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/configuration-management-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=cbHcjzlLjuc",
+          "sha256": "676100e85051cd3bf94259d93cba08a0bf2484e6d28d322b59cf7c8b5336a09a"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0028",
+          "heading": "Organizational Processes and Procedures",
+          "chapter": "Chapter 8. Network Operations",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev1sec2",
+          "matchBasis": "Explicit N10-009 objective 3.1 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0028/epub-assets/OEBPS/graphics/0837_08fig05.jpg",
+          "caption": "Organizational Processes and Procedures \u2014 book illustration",
+          "alt": "Organizational Processes and Procedures \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_08fig05.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0028/epub-assets/OEBPS/graphics/0837_08fig06.jpg",
+          "caption": "Organizational Processes and Procedures \u2014 book illustration",
+          "alt": "Organizational Processes and Procedures \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_08fig06.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0028/epub-assets/OEBPS/graphics/08tab01.jpg",
+          "caption": "Organizational Processes and Procedures \u2014 book illustration",
+          "alt": "Organizational Processes and Procedures \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/08tab01.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Network Documentation",
+        "Watched: Life Cycle Management",
+        "Watched: Configuration Management",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-3-1",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "3.2",
+      "objective": "3.2",
+      "domain": 3,
+      "title": "Choose monitoring evidence for the question",
+      "focus": "Choose monitoring evidence for the question",
+      "practice": "Explain what you would learn from interface counters, flow records, packet capture and centralized logs.",
+      "videos": [
+        {
+          "videoId": "We5MkaEJOs0",
+          "title": "SNMP",
+          "durationSeconds": 538,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/snmp-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=We5MkaEJOs0",
+          "sha256": "a93e62d8205578ee549517ff66d08b349438d057948a56bada693df5f96262bf"
+        },
+        {
+          "videoId": "ieqSi5Aicxc",
+          "title": "Logs and Monitoring",
+          "durationSeconds": 786,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/logs-and-monitoring-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ieqSi5Aicxc",
+          "sha256": "7d5c00c5c2d0e1b0e5bed179454b8b25360b45b7d36c4719670272912fa16107"
+        },
+        {
+          "videoId": "zIX_SzezCi0",
+          "title": "Network Solutions",
+          "durationSeconds": 417,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-solutions-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=zIX_SzezCi0",
+          "sha256": "102b84f4b14de4393372b43ac413fab918928a23da8a324f629b01a4159392f1"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0029",
+          "heading": "Monitoring Network Performance",
+          "chapter": "Chapter 8. Network Operations",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev1sec3",
+          "matchBasis": "Explicit N10-009 objective 3.2 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0029/epub-assets/OEBPS/graphics/placeholder.jpg",
+          "caption": "Monitoring Network Performance \u2014 book illustration",
+          "alt": "Monitoring Network Performance \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/placeholder.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0029/epub-assets/OEBPS/graphics/0837_08fig11.jpg",
+          "caption": "Monitoring Network Performance \u2014 book illustration",
+          "alt": "Monitoring Network Performance \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_08fig11.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0029/epub-assets/OEBPS/graphics/0837_08fig12.jpg",
+          "caption": "Monitoring Network Performance \u2014 book illustration",
+          "alt": "Monitoring Network Performance \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_08fig12.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: SNMP",
+        "Watched: Logs and Monitoring",
+        "Watched: Network Solutions",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-3-2",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "3.3",
+      "objective": "3.3",
+      "domain": 3,
+      "title": "Separate recovery time from acceptable data loss",
+      "focus": "Separate recovery time from acceptable data loss",
+      "practice": "Write an outage scenario with a four-hour recovery goal and a fifteen-minute data-loss tolerance. Identify RTO and RPO.",
+      "videos": [
+        {
+          "videoId": "NaXMohP4-vU",
+          "title": "Disaster Recovery",
+          "durationSeconds": 729,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/disaster-recovery-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=NaXMohP4-vU",
+          "sha256": "805beef54ab0e6edb0047b179e5beb9b8eec2ec2c8eecc4d4cdad695662452a5"
+        },
+        {
+          "videoId": "dsvNPjK0ihM",
+          "title": "Network Redundancy",
+          "durationSeconds": 246,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-redundancy-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=dsvNPjK0ihM",
+          "sha256": "572181597f2b3c57d412fd1aa70b0b48cb0cd8062cbfafba3abb946eed96922e"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0030",
+          "heading": "Disaster Recovery and High Availability",
+          "chapter": "Chapter 8. Network Operations",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev1sec4",
+          "matchBasis": "Explicit N10-009 objective 3.3 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0030/epub-assets/OEBPS/graphics/08tab02.jpg",
+          "caption": "Disaster Recovery and High Availability \u2014 book illustration",
+          "alt": "Disaster Recovery and High Availability \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/08tab02.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Disaster Recovery",
+        "Watched: Network Redundancy",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-3-3",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "3.4",
+      "objective": "3.4",
+      "domain": 3,
+      "title": "Trace address assignment, naming and time services",
+      "focus": "Trace address assignment, naming and time services",
+      "practice": "Trace DHCP discovery through address assignment. Then explain how a hostname becomes an address and which record types are involved.",
+      "videos": [
+        {
+          "videoId": "b7fiXM3vO18",
+          "title": "DHCP",
+          "durationSeconds": 531,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/dhcp-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=b7fiXM3vO18",
+          "sha256": "cada71dba6ec94b6e46b8305e3c5257d8918c60c32eee56558b60d62fbd9e814"
+        },
+        {
+          "videoId": "Zu70w3YTtpg",
+          "title": "Configuring DHCP",
+          "durationSeconds": 618,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/configuring-dhcp-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Zu70w3YTtpg",
+          "sha256": "43c7934cfb597a39c2476d13270db9deaf797c7dea5f775b24ce7aabaee10b11"
+        },
+        {
+          "videoId": "A6WVj82by3Y",
+          "title": "IPv6 and SLAAC",
+          "durationSeconds": 293,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ipv6-and-slaac-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=A6WVj82by3Y",
+          "sha256": "1038f54c07bab427713da5da326887e4455acb3906ae53a94723d9c89b6f26b6"
+        },
+        {
+          "videoId": "S4s3vgm4h84",
+          "title": "An Overview of DNS",
+          "durationSeconds": 1014,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/an-overview-of-dns-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=S4s3vgm4h84",
+          "sha256": "bf744fc6531401bf2b7ca469846ab07fdf043dd79d09625508b2fa540cbb6aa8"
+        },
+        {
+          "videoId": "qAyVND44jaE",
+          "title": "DNS Records",
+          "durationSeconds": 544,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/dns-records-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qAyVND44jaE",
+          "sha256": "8d3e7bf0a1fa2bca7e8f642df70f9ec03358a5cdd0bfb63b14ddd835315cbaca"
+        },
+        {
+          "videoId": "9MwHexC3Fkc",
+          "title": "Time Protocols",
+          "durationSeconds": 302,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/time-protocols-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9MwHexC3Fkc",
+          "sha256": "fc3b23c2b8f1017f222ed55e01689a7664d14e8621d612715f8853e446228ff5"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0019",
+          "heading": "Network Services",
+          "chapter": "Chapter 3. Network Addressing, Routing, and Switching",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev1sec3",
+          "matchBasis": "Explicit N10-009 objective 3.4 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0019/epub-assets/OEBPS/graphics/0837_03fig09.jpg",
+          "caption": "Network Services \u2014 book illustration",
+          "alt": "Network Services \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_03fig09.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0019/epub-assets/OEBPS/graphics/0837_03fig10.jpg",
+          "caption": "Network Services \u2014 book illustration",
+          "alt": "Network Services \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_03fig10.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0019/epub-assets/OEBPS/graphics/0837_03fig11.jpg",
+          "caption": "Network Services \u2014 book illustration",
+          "alt": "Network Services \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_03fig11.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: DHCP",
+        "Watched: Configuring DHCP",
+        "Watched: IPv6 and SLAAC",
+        "Watched: An Overview of DNS",
+        "Watched: DNS Records",
+        "Watched: Time Protocols",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-3-4",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "3.5",
+      "objective": "3.5",
+      "domain": 3,
+      "title": "Choose appropriate remote-management paths",
+      "focus": "Choose appropriate remote-management paths",
+      "practice": "Compare a full-tunnel VPN, split tunnel, SSH through a jump host and out-of-band console access.",
+      "videos": [
+        {
+          "videoId": "tm7i0zEitPQ",
+          "title": "VPNs",
+          "durationSeconds": 414,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/vpns-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=tm7i0zEitPQ",
+          "sha256": "1d29c1110905fb5620a7ce1196e2fe7d8f583d4c1ec72639d05094516e065500"
+        },
+        {
+          "videoId": "QbEDRTjcom4",
+          "title": "Remote Access",
+          "durationSeconds": 472,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/remote-access-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=QbEDRTjcom4",
+          "sha256": "a9ee5fa93fd5ece299d0e43ba78c25891d38e18b737617739c740e66bd186dd8"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0031",
+          "heading": "Network Access and Management Methods",
+          "chapter": "Chapter 8. Network Operations",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev1sec5",
+          "matchBasis": "Explicit N10-009 objective 3.5 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [],
+      "checklist": [
+        "Watched: VPNs",
+        "Watched: Remote Access",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-3-5",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "4.1",
+      "objective": "4.1",
+      "domain": 4,
+      "title": "Distinguish identities, permissions and risk",
+      "focus": "Distinguish identities, permissions and risk",
+      "practice": "Use one example to distinguish authentication from authorization. Explain the minimum permissions needed for a support task.",
+      "videos": [
+        {
+          "videoId": "51W4Fhds7DQ",
+          "title": "Security Concepts",
+          "durationSeconds": 786,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/security-concepts-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=51W4Fhds7DQ",
+          "sha256": "f4d182cda3b07ba008443c7fdb516adee5362a0fe9b6d2dba5146b7d124f5ea0"
+        },
+        {
+          "videoId": "enyRd-8m8SI",
+          "title": "Authentication",
+          "durationSeconds": 766,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/authentication-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=enyRd-8m8SI",
+          "sha256": "3c56b0d96008446fe8038abc332fb1be7d15716c092206d7be249ccabbe7c420"
+        },
+        {
+          "videoId": "qIQQKCv6P_s",
+          "title": "Security Technologies",
+          "durationSeconds": 435,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/security-technologies-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=qIQQKCv6P_s",
+          "sha256": "9bb0790e1f7c335d7a34f22b79e21f2dffde4c3b020fdeb3d7fdddecb4fc32b7"
+        },
+        {
+          "videoId": "5KjXu7SvU6E",
+          "title": "Regulatory Compliance",
+          "durationSeconds": 240,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/regulatory-compliance-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5KjXu7SvU6E",
+          "sha256": "c6265c4a20515417a87038ca6748c34cba1cc43ded1d487872d9fea175de42b1"
+        },
+        {
+          "videoId": "DsOzQLX5cg4",
+          "title": "Segmentation Enforcement",
+          "durationSeconds": 369,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/segmentation-enforcement-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=DsOzQLX5cg4",
+          "sha256": "c6045a27d4e854b81a6f0d3661cd3454ac806d231294b51bcb5ebc970772abfb"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0032",
+          "heading": "Common Security Concepts",
+          "chapter": "Chapter 9. Network Security",
+          "sourceMember": "OEBPS/ch09.xhtml",
+          "anchor": "ch09lev1sec1",
+          "matchBasis": "Explicit N10-009 objective 4.1 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0032/epub-assets/OEBPS/graphics/09tab01.jpg",
+          "caption": "Common Security Concepts \u2014 book illustration",
+          "alt": "Common Security Concepts \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/09tab01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0032/epub-assets/OEBPS/graphics/0837_09fig01.jpg",
+          "caption": "Common Security Concepts \u2014 book illustration",
+          "alt": "Common Security Concepts \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_09fig01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0032/epub-assets/OEBPS/graphics/0837_09fig02.jpg",
+          "caption": "Common Security Concepts \u2014 book illustration",
+          "alt": "Common Security Concepts \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/0837_09fig02.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Security Concepts",
+        "Watched: Authentication",
+        "Watched: Security Technologies",
+        "Watched: Regulatory Compliance",
+        "Watched: Segmentation Enforcement",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-4-1",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "4.2",
+      "objective": "4.2",
+      "domain": 4,
+      "title": "Recognize how common attacks affect network behavior",
+      "focus": "Recognize how common attacks affect network behavior",
+      "practice": "Describe an ARP poisoning scenario and how you would investigate it without attacking another system.",
+      "videos": [
+        {
+          "videoId": "x8dIr6JYkjA",
+          "title": "Denial of Service",
+          "durationSeconds": 418,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/denial-of-service-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=x8dIr6JYkjA",
+          "sha256": "1087c09da329a89bdbf5f9104913376e551cdde266b2243717a05709e1dc20c9"
+        },
+        {
+          "videoId": "hcaGiWteVTM",
+          "title": "VLAN Hopping",
+          "durationSeconds": 395,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/vlan-hopping-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hcaGiWteVTM",
+          "sha256": "80b7ea0a353aa117bd528b81dcaf83c6811da5510510c5b6e57de1528c7c7954"
+        },
+        {
+          "videoId": "ttLNYwt-aq0",
+          "title": "MAC Flooding",
+          "durationSeconds": 490,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/mac-flooding-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ttLNYwt-aq0",
+          "sha256": "f5896041549bd0ed779b583c0c43ee0e969cb54d00199f1f07307c66cfd701c8"
+        },
+        {
+          "videoId": "2QijB5GtNE4",
+          "title": "ARP and DNS Poisoning",
+          "durationSeconds": 448,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/arp-and-dns-poisoning-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2QijB5GtNE4",
+          "sha256": "eafe9223ad8c6666627b4d9cdbf2cc449fbf4bef702824209ddaa64878654809"
+        },
+        {
+          "videoId": "6AcRzyPuOL8",
+          "title": "Rogue Services",
+          "durationSeconds": 368,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/rogue-services-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6AcRzyPuOL8",
+          "sha256": "2cadabb92bf6dee85d4f1f933e4b8ff2c9a13d201e46cd212de11059138fe9ed"
+        },
+        {
+          "videoId": "sF0uBtavItI",
+          "title": "Social Engineering",
+          "durationSeconds": 656,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/social-engineering-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=sF0uBtavItI",
+          "sha256": "2aee868e47ab46146f54cae7f25afb5296baa9fdccb130a06f488f5f1fbc2b89"
+        },
+        {
+          "videoId": "rnfViZdGfmA",
+          "title": "Malware",
+          "durationSeconds": 401,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/malware-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rnfViZdGfmA",
+          "sha256": "22b6863ee27d4c3cf869df87ca9c29dd71d875e61ddf26cca8e20ca5b8bb3679"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0033",
+          "heading": "Common Networking Attacks",
+          "chapter": "Chapter 9. Network Security",
+          "sourceMember": "OEBPS/ch09.xhtml",
+          "anchor": "ch09lev1sec2",
+          "matchBasis": "Explicit N10-009 objective 4.2 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0033/epub-assets/OEBPS/graphics/09tab02.jpg",
+          "caption": "Common Networking Attacks \u2014 book illustration",
+          "alt": "Common Networking Attacks \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/09tab02.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0033/epub-assets/OEBPS/graphics/09tab02a.jpg",
+          "caption": "Common Networking Attacks \u2014 book illustration",
+          "alt": "Common Networking Attacks \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/09tab02a.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Denial of Service",
+        "Watched: VLAN Hopping",
+        "Watched: MAC Flooding",
+        "Watched: ARP and DNS Poisoning",
+        "Watched: Rogue Services",
+        "Watched: Social Engineering",
+        "Watched: Malware",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-4-2",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "4.3",
+      "objective": "4.3",
+      "domain": 4,
+      "title": "Apply focused network security controls",
+      "focus": "Apply focused network security controls",
+      "practice": "Write a small allowlist firewall policy. Identify the default outcome for traffic that matches no allow rule.",
+      "videos": [
+        {
+          "videoId": "TZUh1qF6ypI",
+          "title": "Device Security",
+          "durationSeconds": 543,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/device-security-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=TZUh1qF6ypI",
+          "sha256": "48af029ba08769a5e9a8d82d1a76ab6e43402df32214c7b9d24f77490f1530e1"
+        },
+        {
+          "videoId": "ORRcLSS9_Ps",
+          "title": "Security Rules",
+          "durationSeconds": 623,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/security-rules-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ORRcLSS9_Ps",
+          "sha256": "8056d8ed9523673af52461050e7e448ceab1f3c84538d224875845424535bc22"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0033",
+          "heading": "Applying Network Security",
+          "chapter": "Chapter 9. Network Security",
+          "sourceMember": "OEBPS/ch09.xhtml",
+          "anchor": "ch09lev1sec3",
+          "matchBasis": "Explicit N10-009 objective 4.3 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0033/epub-assets/OEBPS/graphics/09tab03.jpg",
+          "caption": "Applying Network Security \u2014 book illustration",
+          "alt": "Applying Network Security \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/09tab03.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Device Security",
+        "Watched: Security Rules",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-4-3",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "5.1",
+      "objective": "5.1",
+      "domain": 5,
+      "title": "Troubleshoot with a testable sequence",
+      "focus": "Troubleshoot with a testable sequence",
+      "practice": "Write a short ticket: symptoms, scope, one hypothesis, a test, a reversible fix, verification and documentation.",
+      "videos": [
+        {
+          "videoId": "dovuPm3dGhc",
+          "title": "Network Troubleshooting Methodology",
+          "durationSeconds": 484,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-troubleshooting-methodology-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=dovuPm3dGhc",
+          "sha256": "0f2bd994d7a2ae5ad6d6c60a04d43d59c282cc5128dc70c97ca4051c423fcab5"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0035",
+          "heading": "Troubleshooting Steps and Procedures",
+          "chapter": "Chapter 10. Network Troubleshooting",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev1sec1",
+          "matchBasis": "Explicit N10-009 objective 5.1 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [],
+      "checklist": [
+        "Watched: Network Troubleshooting Methodology",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-5-1",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "5.2",
+      "objective": "5.2",
+      "domain": 5,
+      "title": "Use physical evidence before guessing",
+      "focus": "Use physical evidence before guessing",
+      "practice": "Given an interface with CRC errors, list cable, interference and transceiver checks. Compare those symptoms with a power-budget problem.",
+      "videos": [
+        {
+          "videoId": "L6P6ovTEPvU",
+          "title": "Cable Issues",
+          "durationSeconds": 880,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/cable-issues-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=L6P6ovTEPvU",
+          "sha256": "f613ad2e9f98edaf18a5eac922ff1bbca06216e4ab061b5db8759e904a3f7c28"
+        },
+        {
+          "videoId": "7b4RkdITO4Q",
+          "title": "Interface Issues",
+          "durationSeconds": 569,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/interface-issues-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=7b4RkdITO4Q",
+          "sha256": "689eab9976b8b06a97c9316104f6899779f4e1a630bccfd1991d70f8851f86b3"
+        },
+        {
+          "videoId": "_IeIUxDe1fo",
+          "title": "Hardware Issues",
+          "durationSeconds": 454,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/hardware-issues-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_IeIUxDe1fo",
+          "sha256": "a84c6f01bde245beb7cec94d563703afc23d33be0a444ae9beaf81b6b64c34ae"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0024",
+          "heading": "Troubleshooting Common Cable Connectivity Issues",
+          "chapter": "Chapter 5. Cabling Solutions and Issues",
+          "sourceMember": "OEBPS/ch05.xhtml",
+          "anchor": "ch05lev1sec2",
+          "matchBasis": "Explicit N10-009 objective 5.2 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [],
+      "checklist": [
+        "Watched: Cable Issues",
+        "Watched: Interface Issues",
+        "Watched: Hardware Issues",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-5-2",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "5.3",
+      "objective": "5.3",
+      "domain": 5,
+      "title": "Separate addressing, switching and routing faults",
+      "focus": "Separate addressing, switching and routing faults",
+      "practice": "Explain a step-by-step investigation for a client that can reach its own subnet but not remote networks.",
+      "videos": [
+        {
+          "videoId": "rUONzfO11m8",
+          "title": "Switching Issues",
+          "durationSeconds": 598,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/switching-issues-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rUONzfO11m8",
+          "sha256": "bce71901dde8a0529171eb27a2a06c0241ccfcc4afc5717746247adc354070c8"
+        },
+        {
+          "videoId": "pbOi48USeVw",
+          "title": "Routing and IP Issues",
+          "durationSeconds": 577,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/routing-and-ip-issues-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=pbOi48USeVw",
+          "sha256": "4a6d3afe6140d1768642a5117f6000c78874e684bdb780f6787d2450e6556c88"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0035",
+          "heading": "Troubleshooting Common Networking Issues",
+          "chapter": "Chapter 10. Network Troubleshooting",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev1sec2",
+          "matchBasis": "Explicit N10-009 objective 5.3 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0035/epub-assets/OEBPS/graphics/10tab01.jpg",
+          "caption": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "alt": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/10tab01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0035/epub-assets/OEBPS/graphics/10tab02.jpg",
+          "caption": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "alt": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/10tab02.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0035/epub-assets/OEBPS/graphics/10tab03.jpg",
+          "caption": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "alt": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/10tab03.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Switching Issues",
+        "Watched: Routing and IP Issues",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-5-3",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "5.4",
+      "objective": "5.4",
+      "domain": 5,
+      "title": "Describe performance symptoms precisely",
+      "focus": "Describe performance symptoms precisely",
+      "practice": "Compare high latency, packet loss, jitter and congestion. Choose a measurement for each before proposing a change.",
+      "videos": [
+        {
+          "videoId": "FVxENIjdAJk",
+          "title": "Performance Issues",
+          "durationSeconds": 438,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/performance-issues-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=FVxENIjdAJk",
+          "sha256": "56d196b75323f4d58461395982db2f8596fe0cd61bb3c7eecfee491392d1fcae"
+        },
+        {
+          "videoId": "UO3G_OJhBS4",
+          "title": "Wireless Issues",
+          "durationSeconds": 561,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-issues-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=UO3G_OJhBS4",
+          "sha256": "a7a3d5b2eee92249f9e64ab8031feb93f80716b1c792d45611ffa00a61c45a20"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0035",
+          "heading": "Troubleshooting Common Networking Issues",
+          "chapter": "Chapter 10. Network Troubleshooting",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev1sec2",
+          "matchBasis": "Explicit N10-009 objective 5.4 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0035/epub-assets/OEBPS/graphics/10tab01.jpg",
+          "caption": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "alt": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/10tab01.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0035/epub-assets/OEBPS/graphics/10tab02.jpg",
+          "caption": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "alt": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/10tab02.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0035/epub-assets/OEBPS/graphics/10tab03.jpg",
+          "caption": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "alt": "Troubleshooting Common Networking Issues \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/10tab03.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Performance Issues",
+        "Watched: Wireless Issues",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-5-4",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    },
+    {
+      "id": "5.5",
+      "objective": "5.5",
+      "domain": 5,
+      "title": "Pick tools that answer specific questions",
+      "focus": "Pick tools that answer specific questions",
+      "practice": "For reachability, DNS resolution and packet inspection, choose a tool and state what its output can and cannot prove.",
+      "videos": [
+        {
+          "videoId": "b81_GeoN12I",
+          "title": "Software Tools",
+          "durationSeconds": 449,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/software-tools-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=b81_GeoN12I",
+          "sha256": "8dabbe796388a59cc42d0e8da822cf8b9d327e38db7ccd9deef722db3dd9d366"
+        },
+        {
+          "videoId": "iYojIK1173k",
+          "title": "Command Line Tools",
+          "durationSeconds": 1079,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/command-line-tools-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=iYojIK1173k",
+          "sha256": "0b3cea9c163e7bb38c6594e5e03e4b71c497982baddb708c4ccbc93f24667681"
+        },
+        {
+          "videoId": "ytcAqNxkI9I",
+          "title": "Hardware Tools",
+          "durationSeconds": 520,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/hardware-tools-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ytcAqNxkI9I",
+          "sha256": "5fb9d32f291375b7b6afb217cbc0a3f8158a08d10271c9597e31fb88aed00306"
+        },
+        {
+          "videoId": "3-KakmVmEpo",
+          "title": "Basic Network Device Commands",
+          "durationSeconds": 536,
+          "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/basic-network-device-commands-n10-009/",
+          "youtubeUrl": "https://www.youtube.com/watch?v=3-KakmVmEpo",
+          "sha256": "216b36b26c302022ca5835f613defa8517a2f44db66f651db1695a9a9042ecae"
+        }
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0036",
+          "heading": "Troubleshooting Tools",
+          "chapter": "Chapter 10. Network Troubleshooting",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev1sec3",
+          "matchBasis": "Explicit N10-009 objective 5.5 marker beneath this book heading"
+        }
+      ],
+      "diagrams": [
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0036/epub-assets/OEBPS/graphics/10tab06.jpg",
+          "caption": "Troubleshooting Tools \u2014 book illustration",
+          "alt": "Troubleshooting Tools \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/10tab06.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0036/epub-assets/OEBPS/graphics/10tab07.jpg",
+          "caption": "Troubleshooting Tools \u2014 book illustration",
+          "alt": "Troubleshooting Tools \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/10tab07.jpg"
+        },
+        {
+          "url": "/api/v2/study/sections/network-n10-009-exam-cram-8e%3A0036/epub-assets/OEBPS/graphics/10tab07a.jpg",
+          "caption": "Troubleshooting Tools \u2014 book illustration",
+          "alt": "Troubleshooting Tools \u2014 book illustration",
+          "source": "Exam Cram, 8th edition",
+          "assetMember": "OEBPS/graphics/10tab07a.jpg"
+        }
+      ],
+      "checklist": [
+        "Watched: Software Tools",
+        "Watched: Command Line Tools",
+        "Watched: Hardware Tools",
+        "Watched: Basic Network Device Commands",
+        "Read the paired book heading(s)",
+        "Tried the practical exercise"
+      ],
+      "lessonId": "net-n10-009-5-5",
+      "questionCount": 2,
+      "summary": "Connect the video explanations to the book, explain the ideas in your own words, then test them with the practical task and original review questions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Professor Messer\u2019s free N10-009 course",
+      "url": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/n10-009-training-course/"
+    },
+    {
+      "title": "CompTIA N10-009 official objectives, version 4.0",
+      "url": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-(4-0)-(1).pdf",
+      "sha256": "f504a9367d1dafbb7ad9830907a5f65bcb63071c52e0a44a114899c781d6a322"
+    }
+  ],
+  "scopeNote": "A personal learning course aligned to official topics, separate from compiler-pack publication, certification mastery and awarded WGU credit. Completion checklists are self-reported.",
+  "slidesStatus": "Video slides not bulk-captured; original book diagrams are paired privately. Publisher transcripts have no timestamps."
+}

@@ -1,0 +1,1277 @@
+{
+  "version": 2,
+  "units": [
+    {
+      "id": "3.1",
+      "summary": "Follow the records that make a network understandable: diagrams, lifecycle decisions and controlled configuration changes.",
+      "steps": [
+        {
+          "id": "CEZyq-fBn3w",
+          "videoId": "CEZyq-fBn3w",
+          "title": "Network Documentation",
+          "connection": "The video separates maps, rack records and inventories; these readings show the physical/logical diagrams and labels used to locate real connections.",
+          "keyIdeas": [
+            "Physical diagrams describe equipment and cabling; logical diagrams emphasize network relationships.",
+            "Rack and port records let another technician locate the right device or cable.",
+            "Asset tracking and IP address management answer different inventory questions."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec6",
+              "heading": "Physical and Logical Network Diagrams"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec5",
+              "heading": "Wiring and Port Locations"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec9",
+              "heading": "Labeling"
+            }
+          ]
+        },
+        {
+          "id": "E8423-hdsHg",
+          "videoId": "E8423-hdsHg",
+          "title": "Life Cycle Management",
+          "connection": "Connect product support and firmware decisions in the video to tested patch deployment, controlled change and safe asset retirement.",
+          "keyIdeas": [
+            "End-of-support equipment may no longer receive security fixes.",
+            "Firmware changes need compatibility checks, testing and a recovery plan.",
+            "Decommissioning includes protecting or sanitizing data under the organization’s retention rules."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec35",
+              "heading": "Patch Management"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec26",
+              "heading": "Disposing of Assets"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec17",
+              "heading": "Change Management Documentation"
+            }
+          ]
+        },
+        {
+          "id": "cbHcjzlLjuc",
+          "videoId": "cbHcjzlLjuc",
+          "title": "Configuration Management",
+          "connection": "The book’s baseline and change records give structure to the video’s golden configurations, backups and documented recovery.",
+          "keyIdeas": [
+            "A golden configuration is a known-good reference for comparison and rebuilding.",
+            "Record dependencies and configuration versions rather than only the visible application.",
+            "Back up before changes and keep a way to restore the previous state."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec7",
+              "heading": "Baseline/Golden Configurations"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec17",
+              "heading": "Change Management Documentation"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec18",
+              "heading": "Configuration Management/Documentation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "summary": "Choose the right evidence: device counters, event logs, traffic summaries, packet detail and configuration comparisons.",
+      "steps": [
+        {
+          "id": "We5MkaEJOs0",
+          "videoId": "We5MkaEJOs0",
+          "title": "SNMP",
+          "connection": "Read the MIB, trap and version sections alongside the video’s polling model to distinguish what is queried from what is reported unsolicited.",
+          "keyIdeas": [
+            "A management station queries values identified by OIDs in a MIB.",
+            "SNMP polling and device-originated traps serve different notification needs.",
+            "SNMPv3 supports stronger authentication and privacy than community-string versions."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec21",
+              "heading": "Management Information Base (MIB)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec20",
+              "heading": "Traps"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec22",
+              "heading": "Versions"
+            }
+          ]
+        },
+        {
+          "id": "ieqSi5Aicxc",
+          "videoId": "ieqSi5Aicxc",
+          "title": "Logs and Monitoring",
+          "connection": "Pair the video’s centralized event view and traffic collection with the book’s log aggregation, mirrored packets and NetFlow summaries.",
+          "keyIdeas": [
+            "Flow records summarize conversations; packet captures retain individual frame or packet detail.",
+            "Log aggregation brings events from many devices into one place for correlation.",
+            "Port mirroring copies traffic to an analyzer without making the analyzer the normal destination."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec32",
+              "heading": "Log Aggregation and Log Management"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec34",
+              "heading": "Port Mirroring"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec25",
+              "heading": "NetFlow Analyzer"
+            }
+          ]
+        },
+        {
+          "id": "zIX_SzezCi0",
+          "videoId": "zIX_SzezCi0",
+          "title": "Network Solutions",
+          "connection": "Discovery and availability identify what is present and reachable; the baseline reading supplies the reference for the video’s configuration-comparison examples.",
+          "keyIdeas": [
+            "Discovery can use LLDP/CDP, scans and management protocols to identify devices.",
+            "Availability monitoring answers whether a device or service is reachable, not every performance question.",
+            "Configuration comparisons help detect unapproved drift from expected settings."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec36",
+              "heading": "Network Discovery"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec38",
+              "heading": "Availability Monitoring"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec7",
+              "heading": "Baseline/Golden Configurations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "summary": "Distinguish recovery-time and data-loss objectives, then compare recovery sites and redundant device behavior.",
+      "steps": [
+        {
+          "id": "NaXMohP4-vU",
+          "videoId": "NaXMohP4-vU",
+          "title": "Disaster Recovery",
+          "connection": "The recovery concepts and alternate-site readings give names to the video’s outage timeline and cold, warm and hot recovery examples.",
+          "keyIdeas": [
+            "RTO is the acceptable restoration interval; RPO is the acceptable data-loss window.",
+            "Cold, warm and hot sites trade preparation cost against recovery effort.",
+            "A tabletop discussion and an operational recovery test provide different kinds of validation."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec17",
+              "heading": "High-Availability Approaches and Recovery Concepts"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec16",
+              "heading": "Cold, Warm, Hot, and Cloud Sites"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec15",
+              "heading": "Backup Best Practices"
+            }
+          ]
+        },
+        {
+          "id": "dsvNPjK0ihM",
+          "videoId": "dsvNPjK0ihM",
+          "title": "Network Redundancy",
+          "connection": "Use the active/passive comparison and first-hop redundancy reading to connect device failover with a usable network path.",
+          "keyIdeas": [
+            "Active-passive pairs keep a standby ready to take over.",
+            "Active-active designs normally use both devices for traffic.",
+            "Synchronized configuration and relevant state support continuity during failover."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec18",
+              "heading": "Active-Active Versus Active-Passive"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec18",
+              "heading": "First Hop Redundancy Protocol (FHRP)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "summary": "Trace how hosts obtain addressing, find names and synchronize clocks, using separate guided readings for each service.",
+      "steps": [
+        {
+          "id": "b7fiXM3vO18",
+          "videoId": "b7fiXM3vO18",
+          "title": "DHCP",
+          "connection": "The DHCP process reading follows the video’s DORA exchange; the relay reading explains why a server can serve a different subnet.",
+          "keyIdeas": [
+            "DORA means Discover, Offer, Request and Acknowledge.",
+            "Initial IPv4 DHCP discovery uses a local broadcast.",
+            "A configured relay forwards DHCP exchanges between a client subnet and a remote server."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec28",
+              "heading": "The DHCP Process"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec30",
+              "heading": "DHCP Relays and IP Helpers"
+            }
+          ]
+        },
+        {
+          "id": "Zu70w3YTtpg",
+          "videoId": "Zu70w3YTtpg",
+          "title": "Configuring DHCP",
+          "connection": "After seeing DHCP exchanges, read how scopes, leases and options control the configuration that clients receive.",
+          "keyIdeas": [
+            "A scope provides an address pool and associated configuration for a subnet.",
+            "A reservation associates a client identity with a consistent leased address.",
+            "Lease renewal and rebinding allow an address assignment to remain valid over time."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec27",
+              "heading": "Dynamic Host Configuration Protocol"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev3sec2",
+              "heading": "Dynamic Addressing"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec29",
+              "heading": "DHCP and DNS Suffixes"
+            }
+          ]
+        },
+        {
+          "id": "A6WVj82by3Y",
+          "videoId": "A6WVj82by3Y",
+          "title": "IPv6 and SLAAC",
+          "connection": "The IPv6 addressing and Neighbor Discovery readings supply the context for the video’s router advertisements and self-configuration; they are not an IPv4 DORA replay.",
+          "keyIdeas": [
+            "SLAAC lets a host form an IPv6 address using an advertised prefix.",
+            "Neighbor Discovery supports router discovery and local-neighbor functions.",
+            "Duplicate Address Detection checks whether a proposed address is already in use."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0021",
+              "sourceMember": "OEBPS/ch04.xhtml",
+              "anchor": "ch04lev2sec20",
+              "heading": "IPv6 Addressing"
+            }
+          ]
+        },
+        {
+          "id": "S4s3vgm4h84",
+          "videoId": "S4s3vgm4h84",
+          "title": "An Overview of DNS",
+          "connection": "The namespace and practical DNS readings expand the video’s hierarchy, lookups and cached-answer examples.",
+          "keyIdeas": [
+            "DNS names form a hierarchy rather than a single flat list.",
+            "Forward lookup finds address information from a name; reverse lookup works from an address.",
+            "Caching and TTLs affect when changed records become visible to clients."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec31",
+              "heading": "Domain Name Service (DNS)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec32",
+              "heading": "The DNS Namespace"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec35",
+              "heading": "DNS in a Practical Implementation"
+            }
+          ]
+        },
+        {
+          "id": "qAyVND44jaE",
+          "videoId": "qAyVND44jaE",
+          "title": "DNS Records",
+          "connection": "Use the book’s record definitions to label the A/AAAA, alias, mail and reverse-lookup examples shown in the video.",
+          "keyIdeas": [
+            "A records represent IPv4 addresses; AAAA records represent IPv6 addresses.",
+            "CNAME creates an alias, while MX identifies mail handling.",
+            "PTR supports reverse lookups; TXT can publish verification or mail-policy information."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec33",
+              "heading": "Types of DNS Entries"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec34",
+              "heading": "DNS Records"
+            }
+          ]
+        },
+        {
+          "id": "9MwHexC3Fkc",
+          "videoId": "9MwHexC3Fkc",
+          "title": "Time Protocols",
+          "connection": "The NTP protocol summary and incorrect-time troubleshooting reading connect clock synchronization to working logs and authentication; the video additionally compares NTS and precision time.",
+          "keyIdeas": [
+            "NTP commonly uses UDP port 123 for clock synchronization.",
+            "Correct time helps correlate events and supports time-sensitive authentication.",
+            "NTS adds protection to time synchronization; PTP targets environments needing greater precision."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0015",
+              "sourceMember": "OEBPS/ch01.xhtml",
+              "anchor": "ch01lev2sec21",
+              "heading": "Network Time Protocol (NTP)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev3sec28",
+              "heading": "NTP Issues/Incorrect Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "summary": "Compare encrypted remote access with the management path used to reach a device, including recovery when normal networking fails.",
+      "steps": [
+        {
+          "id": "tm7i0zEitPQ",
+          "videoId": "tm7i0zEitPQ",
+          "title": "VPNs",
+          "connection": "The site-to-site and client-to-site readings distinguish the video’s office links from an individual remote worker’s connection.",
+          "keyIdeas": [
+            "Client-to-site VPN connects a remote device to an organization’s network.",
+            "Site-to-site VPN connects networks through gateway devices.",
+            "A full tunnel carries all routed traffic through the VPN; a split tunnel sends selected traffic outside it."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec20",
+              "heading": "Site-to-Site VPN"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec21",
+              "heading": "Client-to-Site VPN"
+            }
+          ]
+        },
+        {
+          "id": "QbEDRTjcom4",
+          "videoId": "QbEDRTjcom4",
+          "title": "Remote Access",
+          "connection": "Pair remote connection methods with jump boxes and in-band/out-of-band management to choose a usable, controlled administration path.",
+          "keyIdeas": [
+            "SSH provides an encrypted command-line connection instead of cleartext Telnet.",
+            "A jump host provides a controlled intermediate point for management connections.",
+            "A separate console or management path can remain available when the normal data path fails."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec22",
+              "heading": "Connection Methods"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec23",
+              "heading": "Jump Box"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev2sec24",
+              "heading": "In-Band Versus Out-of-Band Management"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.1",
+      "summary": "Build security vocabulary around data, identity, risk and segmentation, then relate controls to the systems they protect.",
+      "steps": [
+        {
+          "id": "51W4Fhds7DQ",
+          "videoId": "51W4Fhds7DQ",
+          "title": "Security Concepts",
+          "connection": "The certificate, IAM and role readings connect the video’s trust discussion to who can access which data.",
+          "keyIdeas": [
+            "Data at rest and data in transit have different exposure points.",
+            "A certificate authority helps establish trust in certificates.",
+            "Least privilege and role-based access limit permissions to the work a user needs."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec14",
+              "heading": "Using Certificates"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec15",
+              "heading": "Identity and Access Management (IAM)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec6",
+              "heading": "Role-Based Access Control"
+            }
+          ]
+        },
+        {
+          "id": "enyRd-8m8SI",
+          "videoId": "enyRd-8m8SI",
+          "title": "Authentication",
+          "connection": "Read centralized authentication, SAML and MFA after the video’s AAA flow to separate identity proof, allowed actions and activity records.",
+          "keyIdeas": [
+            "Authentication verifies identity; authorization determines permissions; accounting records activity.",
+            "RADIUS and TACACS+ support centralized authentication workflows.",
+            "Two authentication factors come from different categories, not simply two passwords."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec10",
+              "heading": "RADIUS and TACACS+"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec16",
+              "heading": "Security Assertion Markup Language (SAML)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec17",
+              "heading": "Multifactor Authentication Factors"
+            }
+          ]
+        },
+        {
+          "id": "qIQQKCv6P_s",
+          "videoId": "qIQQKCv6P_s",
+          "title": "Security Technologies",
+          "connection": "These sections connect the video’s deception and risk examples with decisions and monitoring evidence rather than treating every security term as a device.",
+          "keyIdeas": [
+            "A honeypot attracts interaction to a decoy; a honeynet extends the idea to a network.",
+            "A vulnerability is a weakness; a threat may exploit it.",
+            "Confidentiality, integrity and availability describe different protection goals."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec9",
+              "heading": "Deception Technologies: Honeypots and Honeynets"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec20",
+              "heading": "Risk Management"
+            }
+          ]
+        },
+        {
+          "id": "5KjXu7SvU6E",
+          "videoId": "5KjXu7SvU6E",
+          "title": "Regulatory Compliance",
+          "connection": "The book’s audit-and-compliance section grounds the video’s privacy and payment-card examples in identifying applicable requirements and keeping useful evidence.",
+          "keyIdeas": [
+            "Compliance requirements can come from laws, contracts or industry standards.",
+            "PCI DSS concerns protection of payment-card information.",
+            "Applicable privacy and data-location requirements must be checked for the actual organization and data; avoid blanket location assumptions."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec18",
+              "heading": "Auditing and Regulatory Compliance"
+            }
+          ]
+        },
+        {
+          "id": "DsOzQLX5cg4",
+          "videoId": "DsOzQLX5cg4",
+          "title": "Segmentation Enforcement",
+          "connection": "Use network segmentation and screened-subnet readings to connect the video’s IoT, industrial and guest examples to explicit trust boundaries.",
+          "keyIdeas": [
+            "Segmentation limits which groups of devices can communicate.",
+            "IoT and industrial systems can need different security and availability controls.",
+            "Guest and BYOD segments can separate unmanaged devices from trusted internal systems."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec1",
+              "heading": "Network Segmentation"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec2",
+              "heading": "Screened Subnet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "summary": "Recognize how attacks affect availability, switching, address resolution and people, then match each pattern to a relevant defensive idea.",
+      "steps": [
+        {
+          "id": "x8dIr6JYkjA",
+          "videoId": "x8dIr6JYkjA",
+          "title": "Denial of Service",
+          "connection": "The DoS and reflective-attack readings explain the video’s contrast between service exhaustion and traffic amplified toward a victim.",
+          "keyIdeas": [
+            "Denial of service prevents legitimate use of a service.",
+            "A distributed attack uses multiple sources.",
+            "Reflection and amplification can turn small spoofed requests into larger responses toward a target."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec23",
+              "heading": "Denial-of-Service and Distributed Denial-of-Service Attacks"
+            }
+          ]
+        },
+        {
+          "id": "hcaGiWteVTM",
+          "videoId": "hcaGiWteVTM",
+          "title": "VLAN Hopping",
+          "connection": "The VLAN-hopping reading provides a focused companion to the video’s trunk-negotiation and double-tagging examples.",
+          "keyIdeas": [
+            "VLAN hopping attempts to cross an intended VLAN boundary.",
+            "Unneeded automatic trunk negotiation can expose an access-facing interface.",
+            "Deliberate trunk and native-VLAN configuration helps preserve segmentation."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec25",
+              "heading": "VLAN Hopping"
+            }
+          ]
+        },
+        {
+          "id": "ttLNYwt-aq0",
+          "videoId": "ttLNYwt-aq0",
+          "title": "MAC Flooding",
+          "connection": "Pair the MAC-flooding reading with the video’s switch-learning example to understand why overflowing a table can expose traffic.",
+          "keyIdeas": [
+            "Switches learn source MAC addresses and their incoming ports.",
+            "A finite MAC table can be stressed with many fabricated source addresses.",
+            "Port-security controls can restrict the addresses learned through an access port."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec11",
+              "heading": "MAC Flooding"
+            }
+          ]
+        },
+        {
+          "id": "2QijB5GtNE4",
+          "videoId": "2QijB5GtNE4",
+          "title": "ARP and DNS Poisoning",
+          "connection": "The ARP and DNS spoofing readings distinguish false local address bindings from false name-to-address answers.",
+          "keyIdeas": [
+            "ARP poisoning can associate a legitimate IP address with an attacker’s MAC address.",
+            "DNS poisoning supplies false name-resolution information.",
+            "A poisoned cache can keep redirecting later traffic after the original false answer."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec19",
+              "heading": "ARP Spoofing"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec20",
+              "heading": "ARP Poisoning"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec21",
+              "heading": "DNS Poisoning and Spoofing"
+            }
+          ]
+        },
+        {
+          "id": "6AcRzyPuOL8",
+          "videoId": "6AcRzyPuOL8",
+          "title": "Rogue Services",
+          "connection": "Read the rogue-service and on-path sections beside the video’s unauthorized DHCP and lookalike Wi-Worker1 examples.",
+          "keyIdeas": [
+            "A rogue DHCP service can supply incorrect addressing or gateway information.",
+            "An evil twin imitates a trusted wireless network.",
+            "DHCP snooping and authenticated access controls can reduce exposure to unauthorized network services."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec13",
+              "heading": "Rogue DHCP"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec14",
+              "heading": "Rogue Access Points and Evil Twins"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec24",
+              "heading": "On-Path Attack"
+            }
+          ]
+        },
+        {
+          "id": "sF0uBtavItI",
+          "videoId": "sF0uBtavItI",
+          "title": "Social Engineering",
+          "connection": "The social-engineering and physical-security readings connect deceptive messages with observation and unauthorized physical entry.",
+          "keyIdeas": [
+            "Phishing uses a misleading message or destination to obtain trust or information.",
+            "Shoulder surfing exposes information visible on screens or keyboards.",
+            "Badges, verification and controlled entry help prevent unauthorized access to facilities."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec10",
+              "heading": "Social Engineering"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec16",
+              "heading": "Phishing"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec8",
+              "heading": "Physical Security"
+            }
+          ]
+        },
+        {
+          "id": "rnfViZdGfmA",
+          "videoId": "rnfViZdGfmA",
+          "title": "Malware",
+          "connection": "Use ransomware and logic-bomb readings, then patch management, to connect malware behavior with prevention and recovery preparation.",
+          "keyIdeas": [
+            "A worm can spread without a user deliberately opening each copy.",
+            "Ransomware can encrypt data and demand payment for recovery.",
+            "A Trojan disguises its purpose; a logic bomb waits for a triggering condition."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec17",
+              "heading": "Ransomware"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec12",
+              "heading": "Logic Bomb"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0028",
+              "sourceMember": "OEBPS/ch08.xhtml",
+              "anchor": "ch08lev3sec35",
+              "heading": "Patch Management"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "summary": "Apply device hardening and ordered traffic rules to reduce exposed services and control communication between zones.",
+      "steps": [
+        {
+          "id": "TZUh1qF6ypI",
+          "videoId": "TZUh1qF6ypI",
+          "title": "Device Security",
+          "connection": "Pair identity limits on network access with key lifecycle management to connect the video’s device-hardening controls.",
+          "keyIdeas": [
+            "Unused services and interfaces increase unnecessary exposure.",
+            "Change default credentials and control which devices can use an access port.",
+            "MAC filtering is not strong identity proof because addresses can be observed or changed."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec6",
+              "heading": "MAC Filtering"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec3",
+              "heading": "802.1X"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec28",
+              "heading": "Key Management"
+            }
+          ]
+        },
+        {
+          "id": "ORRcLSS9_Ps",
+          "videoId": "ORRcLSS9_Ps",
+          "title": "Security Rules",
+          "connection": "The zones and screened-subnet readings give structure to the video’s top-to-bottom ACL examples; the troubleshooting note shows how a mistaken rule blocks intended traffic.",
+          "keyIdeas": [
+            "Rule ordering matters when the first matching ACL or firewall rule decides the result.",
+            "An implicit deny blocks traffic that matches no permit rule.",
+            "Zones and screened subnets help separate public services from internal systems."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev2sec31",
+              "heading": "Working with Zones"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0032",
+              "sourceMember": "OEBPS/ch09.xhtml",
+              "anchor": "ch09lev3sec2",
+              "heading": "Screened Subnet"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev3sec32",
+              "heading": "Incorrect ACL Settings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.1",
+      "summary": "Use a repeatable troubleshooting sequence: gather evidence, test a cause, make a controlled change, verify and document.",
+      "steps": [
+        {
+          "id": "dovuPm3dGhc",
+          "videoId": "dovuPm3dGhc",
+          "title": "Network Troubleshooting Methodology",
+          "connection": "Use the identify, test and verify readings as checkpoints for the video’s full troubleshooting sequence rather than jumping straight to a repair.",
+          "keyIdeas": [
+            "Ask users about symptoms and recent changes before deciding on a cause.",
+            "Test a probable cause; revise or escalate if the evidence does not support it.",
+            "Verify full functionality and document the actual outcome after a controlled fix."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec1",
+              "heading": "Identify the Problem"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec3",
+              "heading": "Test the Theory to Determine the Cause"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec6",
+              "heading": "Verify Full System Functionality"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "summary": "Separate cable quality, interface counters and hardware compatibility when a physical link is unreliable.",
+      "steps": [
+        {
+          "id": "L6P6ovTEPvU",
+          "videoId": "L6P6ovTEPvU",
+          "title": "Cable Issues",
+          "connection": "The signal-degradation, interference and pinout readings explain why similar-looking cables can behave differently under the video’s examples.",
+          "keyIdeas": [
+            "Attenuation increases with distance and losses along a link.",
+            "Interference and crosstalk can corrupt a copper signal.",
+            "Incorrect pair or pin termination can break connectivity even when the connector fits."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec17",
+              "heading": "Signal Degradation"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec18",
+              "heading": "Interference"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec20",
+              "heading": "Incorrect Pinout"
+            }
+          ]
+        },
+        {
+          "id": "7b4RkdITO4Q",
+          "videoId": "7b4RkdITO4Q",
+          "title": "Interface Issues",
+          "connection": "Read the interface and duplex sections alongside the video’s error counters to separate physical corruption from port state.",
+          "keyIdeas": [
+            "A rising CRC/FCS error count indicates received frames failed an integrity check.",
+            "Runts and giants describe frames outside expected size limits.",
+            "An administratively disabled or error-disabled interface is different from a healthy forwarding port."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec27",
+              "heading": "Interface Issues"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec24",
+              "heading": "Duplexing Issues"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec23",
+              "heading": "LED Status Indicators"
+            }
+          ]
+        },
+        {
+          "id": "_IeIUxDe1fo",
+          "videoId": "_IeIUxDe1fo",
+          "title": "Hardware Issues",
+          "connection": "The PoE, transceiver and optical-budget readings connect power and optical compatibility checks to the video’s hardware examples.",
+          "keyIdeas": [
+            "A switch’s total PoE budget and per-port support both matter.",
+            "Fiber type, wavelength and transceiver characteristics must match the link.",
+            "Optical receive power must remain within the receiver’s supported range after link losses."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec28",
+              "heading": "Power over Ethernet Issues"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec29",
+              "heading": "Transceiver Issues"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev3sec18",
+              "heading": "Low Optical Link Budget"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "summary": "Use switching state, VLAN membership and routing information to narrow logical connectivity failures.",
+      "steps": [
+        {
+          "id": "rUONzfO11m8",
+          "videoId": "rUONzfO11m8",
+          "title": "Switching Issues",
+          "connection": "Read STP, incorrect VLAN assignment and ACL troubleshooting to separate a loop-prevention decision from a mistaken access policy.",
+          "keyIdeas": [
+            "Layer-2 loops can create repeated frames and broadcast storms.",
+            "Spanning Tree blocks selected paths to keep a redundant topology loop-free.",
+            "A correct cable does not guarantee the correct VLAN or an ACL that permits the application."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec25",
+              "heading": "The Spanning Tree Protocol (STP)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev3sec19",
+              "heading": "Incorrect VLAN Assignment"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev3sec32",
+              "heading": "Incorrect ACL Settings"
+            }
+          ]
+        },
+        {
+          "id": "pbOi48USeVw",
+          "videoId": "pbOi48USeVw",
+          "title": "Routing and IP Issues",
+          "connection": "The missing-route, gateway and address-pool readings connect route-table checks to host and DHCP configuration symptoms.",
+          "keyIdeas": [
+            "Check forward and return routes rather than only one direction.",
+            "A default route is used when a more specific matching route is absent.",
+            "Wrong gateways, duplicate addresses and exhausted DHCP pools require different fixes."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev3sec16",
+              "heading": "Missing Route"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev3sec21",
+              "heading": "Incorrect Gateway"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev3sec29",
+              "heading": "Address Pool Exhaustion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "summary": "Identify whether slow or unstable communication comes from congestion, delay, loss, jitter or wireless conditions.",
+      "steps": [
+        {
+          "id": "FVxENIjdAJk",
+          "videoId": "FVxENIjdAJk",
+          "title": "Performance Issues",
+          "connection": "The congestion, latency and jitter readings separate three symptoms the video shows can feel like the same slow network.",
+          "keyIdeas": [
+            "Throughput is achieved data transfer, while link capacity is a limit.",
+            "Congestion can fill queues and cause discards.",
+            "Latency is delay; jitter is variation in packet timing and can disrupt real-time media."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev3sec5",
+              "heading": "Congestion/Contention"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev3sec8",
+              "heading": "Latency"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev3sec10",
+              "heading": "Jitter"
+            }
+          ]
+        },
+        {
+          "id": "UO3G_OJhBS4",
+          "videoId": "UO3G_OJhBS4",
+          "title": "Wireless Issues",
+          "connection": "Use the survey and signal-factor readings to connect channel overlap, coverage and roaming symptoms to evidence from the wireless environment.",
+          "keyIdeas": [
+            "Nearby radios and overlapping channels can reduce usable wireless capacity.",
+            "Distance, obstacles and interference affect coverage and signal quality.",
+            "Consistent SSID security settings help clients roam between access points."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec13",
+              "heading": "Site Surveys"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec14",
+              "heading": "Factors Affecting Wireless Signals"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.5",
+      "summary": "Match each diagnostic question to an appropriate software tool, command output or physical test instrument.",
+      "steps": [
+        {
+          "id": "b81_GeoN12I",
+          "videoId": "b81_GeoN12I",
+          "title": "Software Tools",
+          "connection": "The protocol-analyzer, port-scanner and neighbor-discovery readings match the video’s packet detail, exposed-service and device-identification examples.",
+          "keyIdeas": [
+            "A protocol analyzer inspects captured packets.",
+            "An authorized port scan identifies listening services, not guaranteed application health.",
+            "LLDP/CDP provide neighbor details that help map connected equipment."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec21",
+              "heading": "Protocol Analyzer"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec23",
+              "heading": "Port Scanner"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec24",
+              "heading": "LLDP and CDP"
+            }
+          ]
+        },
+        {
+          "id": "iYojIK1173k",
+          "videoId": "iYojIK1173k",
+          "title": "Command Line Tools",
+          "connection": "The route, DNS-query and connection-table readings give distinct purposes to the command-line tools demonstrated in the video.",
+          "keyIdeas": [
+            "Ping tests ICMP reachability, while traceroute probes intermediate hops.",
+            "Nslookup and dig query DNS; ipconfig or ifconfig inspect local interface settings.",
+            "Netstat and ARP output answer connection-state and local address-binding questions."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec30",
+              "heading": "The Trace Route Utility (tracert/traceroute)"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec36",
+              "heading": "nslookup"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec33",
+              "heading": "The netstat Command"
+            }
+          ]
+        },
+        {
+          "id": "ytcAqNxkI9I",
+          "videoId": "ytcAqNxkI9I",
+          "title": "Hardware Tools",
+          "connection": "Read toner, cable tester and visual-fault-locator sections to separate locating a wire, checking its conductors and locating a fiber break.",
+          "keyIdeas": [
+            "A tone generator and probe help trace a particular copper cable.",
+            "A cable tester checks conductor continuity and wiring faults.",
+            "A visual fault locator makes light leakage at some fiber faults visible; it does not replace every optical test."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec16",
+              "heading": "Toner"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec17",
+              "heading": "Cable Tester"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec19",
+              "heading": "Visual Fault Locator"
+            }
+          ]
+        },
+        {
+          "id": "3-KakmVmEpo",
+          "videoId": "3-KakmVmEpo",
+          "title": "Basic Network Device Commands",
+          "connection": "Pair device show-command concepts with routing and PoE readings to interpret the video’s tables instead of memorizing one vendor’s exact syntax.",
+          "keyIdeas": [
+            "A MAC-address table maps learned hardware addresses to switch ports.",
+            "Routing, interface and running-configuration views expose different state.",
+            "PoE status can show port power use and the switch’s remaining power budget."
+          ],
+          "readings": [
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0035",
+              "sourceMember": "OEBPS/ch10.xhtml",
+              "anchor": "ch10lev2sec41",
+              "heading": "Basic Networking Device Commands"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0018",
+              "sourceMember": "OEBPS/ch03.xhtml",
+              "anchor": "ch03lev2sec11",
+              "heading": "Routing Tables"
+            },
+            {
+              "stableId": "network-n10-009-exam-cram-8e:0023",
+              "sourceMember": "OEBPS/ch05.xhtml",
+              "anchor": "ch05lev2sec28",
+              "heading": "Power over Ethernet Issues"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

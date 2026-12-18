@@ -1,0 +1,289 @@
+{
+  "id": "net-n10-009-5-2-v2",
+  "lesson_id": "net-n10-009-5-2",
+  "title": "Use physical evidence before guessing — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "5.2 Use physical evidence before guessing",
+      "prompt": "A copper link has rising CRC errors. Which area is a sensible early investigation?",
+      "options": [
+        "Cable condition, termination and interference",
+        "Only the public website theme",
+        "Only the user email signature",
+        "A larger DNS TTL"
+      ],
+      "correct": 0,
+      "explanation": "CRC errors can indicate physical transmission problems; investigate the link rather than assuming a naming issue.",
+      "source_references": {
+        "objective": "5.2",
+        "video_ids": [
+          "L6P6ovTEPvU",
+          "7b4RkdITO4Q",
+          "_IeIUxDe1fo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0024"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "5.2 Use physical evidence before guessing",
+      "prompt": "A switch has free data ports, but adding another PoE device fails. What should be checked?",
+      "options": [
+        "The switch PoE power budget and device requirements",
+        "Only the DHCP hostname",
+        "Only the browser cache",
+        "Whether the device supports a longer password"
+      ],
+      "correct": 0,
+      "explanation": "PoE delivery depends on both the power standard and the available switch power budget.",
+      "source_references": {
+        "objective": "5.2",
+        "video_ids": [
+          "L6P6ovTEPvU",
+          "7b4RkdITO4Q",
+          "_IeIUxDe1fo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0024"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "5.2 Use physical evidence before guessing",
+      "prompt": "A replacement copper link has continuity, but a wire-map test shows the conductors land on the wrong pins. Which fault does that establish?",
+      "options": [
+        "Incorrect pinout",
+        "Correct pinout proven by continuity alone",
+        "An application authentication failure",
+        "A default-route mismatch"
+      ],
+      "correct": 0,
+      "explanation": "A wire map checks conductor-to-pin relationships. Continuity alone does not prove that the cable is terminated according to the intended pinout.",
+      "source_references": {
+        "objective": "5.2",
+        "video_ids": [
+          "L6P6ovTEPvU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev2sec20",
+            "heading": "Incorrect Pinout"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "5.2 Use physical evidence before guessing",
+      "prompt": "A copper cable works until equipment near a strong interference source starts operating. What is a reasonable physical-layer suspect?",
+      "options": [
+        "A DHCP lease reaching its normal renewal point",
+        "Electromagnetic interference affecting the signal",
+        "A static route unchanged before and after the equipment starts",
+        "A DNS cache entry that is still valid"
+      ],
+      "correct": 1,
+      "explanation": "An interference source can corrupt electrical signaling on copper. A naming or recovery-planning change does not explain that physical correlation.",
+      "source_references": {
+        "objective": "5.2",
+        "video_ids": [
+          "L6P6ovTEPvU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev2sec18",
+            "heading": "Interference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "5.2 Use physical evidence before guessing",
+      "prompt": "A link exceeds its supported cable distance and receives a weak signal. Which phenomenon is most directly involved?",
+      "options": [
+        "A mistaken application permission",
+        "A DNS alias lookup",
+        "Attenuation",
+        "A DHCP reservation renewal"
+      ],
+      "correct": 2,
+      "explanation": "Attenuation is signal loss along a transmission path. Distance and component losses affect it; identity and naming policies do not strengthen the physical signal.",
+      "source_references": {
+        "objective": "5.2",
+        "video_ids": [
+          "L6P6ovTEPvU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev2sec17",
+            "heading": "Signal Degradation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "5.2 Use physical evidence before guessing",
+      "prompt": "A fiber installation uses transceivers specified for multimode, but someone inserts a single-mode patch lead without checking compatibility. What should be verified first?",
+      "options": [
+        "That the connectors merely fit into the same sockets",
+        "That both ends have labels even if the optical specifications differ",
+        "That the patch lead has the same external length as the removed cable",
+        "That fiber type and transceivers are compatible across the link"
+      ],
+      "correct": 3,
+      "explanation": "The physical medium and optical components must be compatible. Similar connectors do not prove the fiber and optics will work together.",
+      "source_references": {
+        "objective": "5.2",
+        "video_ids": [
+          "L6P6ovTEPvU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev3sec6",
+            "heading": "Fiber-Optic Cables"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "5.2 Use physical evidence before guessing",
+      "prompt": "An interface’s CRC/FCS error counter rises during file transfers. What does that counter most directly indicate?",
+      "options": [
+        "Received frames failed an integrity check",
+        "The interface necessarily has too many DHCP clients",
+        "Every error is a deliberate firewall rejection",
+        "The counter proves the exact failed cable component without further tests"
+      ],
+      "correct": 0,
+      "explanation": "CRC/FCS checking detects corrupted received frames. It does not identify the exact cause by itself or prove an addressing or authentication failure.",
+      "source_references": {
+        "objective": "5.2",
+        "video_ids": [
+          "7b4RkdITO4Q"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev2sec27",
+            "heading": "Interface Issues"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "5.2 Use physical evidence before guessing",
+      "prompt": "One side of a legacy link is forced to full duplex while the other negotiates half duplex. Which configuration issue should be examined?",
+      "options": [
+        "An incorrect DNS suffix",
+        "Duplex mismatch",
+        "A missing route to a remote subnet",
+        "A mismatched application certificate name"
+      ],
+      "correct": 1,
+      "explanation": "Mismatched duplex settings can cause poor link performance and errors. DNS, time and certificate settings concern different layers.",
+      "source_references": {
+        "objective": "5.2",
+        "video_ids": [
+          "7b4RkdITO4Q"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev2sec24",
+            "heading": "Duplexing Issues"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "5.2 Use physical evidence before guessing",
+      "prompt": "A switch reports a port as administratively down, although its cable is seated. What should be checked before replacing the cable?",
+      "options": [
+        "Whether the DNS zone contains a reverse record for that host",
+        "Whether the DHCP lease has a longer duration",
+        "Whether the interface is intentionally disabled in configuration",
+        "Whether the application timeout is too short"
+      ],
+      "correct": 2,
+      "explanation": "Administrative state can disable an otherwise connected interface. A cable replacement cannot undo a configured shutdown.",
+      "source_references": {
+        "objective": "5.2",
+        "video_ids": [
+          "7b4RkdITO4Q"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev2sec27",
+            "heading": "Interface Issues"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "5.2 Use physical evidence before guessing",
+      "prompt": "Each attached camera is within the per-port power limit, but several fail when all ports are populated. Which additional limit matters?",
+      "options": [
+        "Only the number of physical ports remaining empty",
+        "Only the source MAC addresses of the cameras",
+        "Only the VLAN name assigned to the camera ports",
+        "The switch’s total PoE power budget"
+      ],
+      "correct": 3,
+      "explanation": "A switch also has an aggregate PoE budget. Individual port compatibility does not guarantee enough power for every attached device at once.",
+      "source_references": {
+        "objective": "5.2",
+        "video_ids": [
+          "_IeIUxDe1fo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev2sec28",
+            "heading": "Power over Ethernet Issues"
+          }
+        ]
+      }
+    }
+  ]
+}

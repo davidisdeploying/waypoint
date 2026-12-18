@@ -1,0 +1,168 @@
+{
+  "id": "bsaiio-certification-study-plan-20261116-v2",
+  "reviewedAt": "2026-11-16",
+  "recommendedNextId": "netplus",
+  "enrollmentWindow": "Proposed start: July 1, 2027; enrollment is not confirmed",
+  "priorityOrder": [
+    "netplus",
+    "secplus",
+    "aws-aif-c01"
+  ],
+  "approach": "Earn Network+, Security+ and AWS AI Practitioner one at a time before enrollment. Complete the other remaining requirements at WGU; CloudOps, SC-300 and AZ-700 are no longer pre-enrollment priorities.",
+  "creditMilestones": [
+    {
+      "label": "Official evaluation now",
+      "additionalCourses": 0,
+      "additionalCu": 0,
+      "remainingCourses": 23,
+      "remainingCu": 74
+    },
+    {
+      "label": "After Network+, Security+ and AI Practitioner, if accepted",
+      "additionalCourses": 3,
+      "additionalCu": 11,
+      "remainingCourses": 20,
+      "remainingCu": 63
+    }
+  ],
+  "steps": [
+    {
+      "id": "netplus",
+      "priority": 1,
+      "phase": "Start here",
+      "exam": "N10-009 currently; recheck the live version before booking",
+      "why": "Networking supports later cloud operations, security and Azure networking. Networks is still unmet and this is a 4-CU transfer opportunity.",
+      "practice": "Explain addressing, subnetting, DNS, DHCP, switching and routing; troubleshoot a small network and explain the evidence you used.",
+      "url": "https://www.comptia.org/en-us/certifications/network/",
+      "target": "Late January 2027"
+    },
+    {
+      "id": "secplus",
+      "priority": 2,
+      "phase": "Build the foundation",
+      "exam": "Target the version current when you begin; SY0-801 is scheduled for November 17, 2026",
+      "why": "Build on networking with identity, threats, controls, incident response and risk before specializing in cloud.",
+      "practice": "Explain access controls and common attacks, analyze a basic security scenario, and practice performance-based tasks.",
+      "url": "https://www.comptia.org/en-us/certifications/security/v8/",
+      "target": "Late March / early April 2027"
+    },
+    {
+      "id": "aws-aif-c01",
+      "priority": 3,
+      "phase": "Add AI foundations",
+      "exam": "AIF-C01",
+      "why": "Directly supports the AI degree and reuses your AWS fundamentals. This is conceptual AI/ML and responsible-AI knowledge, rather than an ML engineering credential.",
+      "practice": "Distinguish AI/ML/GenAI use cases, choose suitable AWS AI services, and explain security, responsible AI and cost considerations.",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+      "target": "Mid-May 2027"
+    }
+  ],
+  "weeklyRoutine": [
+    {
+      "day": "Monday",
+      "minutes": 60,
+      "focus": "One lesson aligned with the current exam objectives; save the transcript and key diagrams."
+    },
+    {
+      "day": "Tuesday",
+      "minutes": 60,
+      "focus": "Continue that topic; explain the concepts in your own words."
+    },
+    {
+      "day": "Wednesday",
+      "minutes": 60,
+      "focus": "A small hands-on lab or troubleshooting exercise."
+    },
+    {
+      "day": "Thursday",
+      "minutes": 60,
+      "focus": "The next lesson and targeted work on weak concepts."
+    },
+    {
+      "day": "Friday",
+      "minutes": 60,
+      "focus": "Retrieval questions, mixed review, and a brief recap of what to revisit."
+    }
+  ],
+  "firstTwoWeeks": [
+    {
+      "label": "First week: networking foundations",
+      "focus": "Map the Network+ objectives, then study OSI/TCP-IP, IPv4/IPv6, common ports, DNS and DHCP. Sketch a small network and explain each component."
+    },
+    {
+      "label": "Second week: applying the foundations",
+      "focus": "Practice addressing/subnetting, switching, routing and VLAN concepts. Troubleshoot a simple connectivity/DNS issue and review weak areas."
+    }
+  ],
+  "readiness": "These exam windows are study targets, not booked appointments. Prepare about five hours weekly and reassess readiness using official objectives, broader exam-style practice and hands-on work. A Waypoint lesson check alone does not establish exam readiness.",
+  "optionalExamNote": "Cloud Practitioner study is paused at your request because Cloud Foundations is already satisfied. Cloud Practitioner and Linux Essentials add no further credit for their already-met courses. Saved AWS lessons, diagrams, questions, scores and time remain available for future reference.",
+  "fundingNote": "WGU lists Network+, Security+, AWS AI Practitioner and CloudOps in this program and includes certification exam vouchers in tuition. Studying before enrollment does not require paying for every exam first. SC-300 and AZ-700 are transfer alternatives, not advertised included certifications. Choose whether to test before or during WGU based on readiness, cost and enrollment timing.",
+  "remainingCourseNote": "After these three distinct certifications are earned and accepted, 20 courses / 63 CU remain at WGU. The current official baseline remains 17 courses / 51 CU awarded, with 23 courses / 74 CU still unmet. General education is satisfied. The other certification alternatives remain reference options, not additional pre-enrollment commitments.",
+  "sources": [
+    {
+      "title": "WGU BSAIIO program and included certifications",
+      "url": "https://www.wgu.edu/online-it-degrees/ai-infrastructure-and-operations-bachelors-program.html"
+    },
+    {
+      "title": "CompTIA Network+",
+      "url": "https://www.comptia.org/en-us/certifications/network/"
+    },
+    {
+      "title": "CompTIA Security+ V8",
+      "url": "https://www.comptia.org/en-us/certifications/security/v8/"
+    },
+    {
+      "title": "AWS AI Practitioner exam guide",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html"
+    },
+    {
+      "title": "AWS CloudOps exam guide",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03.html"
+    },
+    {
+      "title": "Microsoft SC-300",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/"
+    },
+    {
+      "title": "Microsoft AZ-700",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/"
+    },
+    {
+      "title": "WGU IT tuition and resources fees",
+      "url": "https://www.wgu.edu/financial-aid-tuition/tuition-it-degrees.html"
+    },
+    {
+      "title": "WGU transfer submission rules",
+      "url": "https://www.wgu.edu/admissions/transfers/transfer-to-wgu.html"
+    }
+  ],
+  "mappingBasis": "Official WGU BSAIIO transfer evaluation dated November 11, 2026. Transfer possibilities are not awarded credit; WGU must accept each credential before the first term.",
+  "pausedCredentialIds": [
+    "aws-clf-c02"
+  ],
+  "cloudPractitionerDecision": "David stopped Cloud Practitioner study on November 11 because Cloud Foundations is already satisfied by transfer credit.",
+  "enrollmentPlan": {
+    "startDate": "2027-07-01",
+    "status": "proposed",
+    "completionTarget": "June 2029",
+    "targetTerms": 4,
+    "cushionTerms": 5,
+    "termTuition": 4425,
+    "termResourcesFee": 200,
+    "termTotal": 4625,
+    "targetBudget": 18500,
+    "cushionBudget": 23125,
+    "priceCheckedAt": "2026-11-16",
+    "credentialSubmissionTarget": "Late May 2027",
+    "publishedSubmissionCutoff": "June 5, 2027; confirm with the enrollment counselor",
+    "workloadNote": "Five hours weekly before enrollment. For the two-year target, plan for a larger weekly commitment after enrollment: 10\u201315 hours suggests 4\u20135 terms; 15\u201320 hours suggests 3\u20134. These are personal planning estimates, not WGU guarantees. Reassess after the first term.",
+    "budgetNote": "Four terms is the planning target; allow room for five. Figures use current published full-term rates, excluding pre-enrollment exams and study purchases, retakes, loan interest and payment-plan fees. Aid could reduce costs; future tuition changes could increase them."
+  },
+  "sourceAttachment": {
+    "name": "david-wgu-plan-for-edgar.html",
+    "sha256": "3a0271e6c46ed3e3c73668405e87e51ea6b2a637dc721e98e44ead9d751ddac2",
+    "receivedAt": "2026-11-16",
+    "role": "User-selected replacement planning snapshot; not an official award or enrollment confirmation"
+  },
+  "transferCaveat": "The three planned certifications add credit only if earned and accepted by WGU before enrollment. Cloud Practitioner adds no further credit because Cloud Foundations is already satisfied. Official credit remains 51 CU until WGU issues an updated evaluation."
+}

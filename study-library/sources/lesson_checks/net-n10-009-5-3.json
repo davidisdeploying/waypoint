@@ -1,0 +1,287 @@
+{
+  "id": "net-n10-009-5-3-v2",
+  "lesson_id": "net-n10-009-5-3",
+  "title": "Separate addressing, switching and routing faults — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "5.3 Separate addressing, switching and routing faults",
+      "prompt": "A client unexpectedly has a 169.254.x.x address. What is a likely starting point?",
+      "options": [
+        "Confirm whether DHCP lease acquisition failed",
+        "Assume the client received a valid public address",
+        "Replace the application certificate immediately",
+        "Disable every VLAN"
+      ],
+      "correct": 0,
+      "explanation": "An automatically assigned link-local IPv4 address often indicates the client did not obtain a DHCP lease.",
+      "source_references": {
+        "objective": "5.3",
+        "video_ids": [
+          "rUONzfO11m8",
+          "pbOi48USeVw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "5.3 Separate addressing, switching and routing faults",
+      "prompt": "A host has the expected IP configuration but is connected to the wrong access VLAN. What should you verify first?",
+      "options": [
+        "The switch port VLAN assignment",
+        "Only the DNS MX records",
+        "The cloud account billing address",
+        "The server backup retention period"
+      ],
+      "correct": 0,
+      "explanation": "Incorrect VLAN membership can isolate a correctly addressed host from its intended Layer 2 network.",
+      "source_references": {
+        "objective": "5.3",
+        "video_ids": [
+          "rUONzfO11m8",
+          "pbOi48USeVw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "5.3 Separate addressing, switching and routing faults",
+      "prompt": "A second physical connection between switches creates a loop and broadcasts repeat around the network. Which mechanism normally prevents that forwarding loop?",
+      "options": [
+        "Spanning Tree Protocol",
+        "A DNS forwarder",
+        "A DHCP reservation",
+        "A static host-file entry"
+      ],
+      "correct": 0,
+      "explanation": "STP selects a loop-free forwarding topology by blocking selected redundant paths. Naming and addressing services do not stop Layer-2 frame loops.",
+      "source_references": {
+        "objective": "5.3",
+        "video_ids": [
+          "rUONzfO11m8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec25",
+            "heading": "The Spanning Tree Protocol (STP)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "5.3 Separate addressing, switching and routing faults",
+      "prompt": "A redundant switch port is blocked by STP while another path carries traffic normally. What is the appropriate interpretation?",
+      "options": [
+        "Every blocked port proves failed hardware",
+        "It may be an expected loop-prevention state",
+        "The port can never forward after a topology change",
+        "A blocked redundant port proves the primary path is also down"
+      ],
+      "correct": 1,
+      "explanation": "STP can intentionally block a redundant path. That state alone does not prove failed hardware, and topology changes can alter forwarding roles.",
+      "source_references": {
+        "objective": "5.3",
+        "video_ids": [
+          "rUONzfO11m8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec25",
+            "heading": "The Spanning Tree Protocol (STP)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "5.3 Separate addressing, switching and routing faults",
+      "prompt": "A desktop has a working link but lands in the guest subnet instead of the employee subnet. Which switch setting should be checked?",
+      "options": [
+        "The DNS resolver’s TTL for the mail server",
+        "The DHCP client’s hostname spelling alone",
+        "The access port’s VLAN assignment",
+        "The switch’s read-only SNMP community string"
+      ],
+      "correct": 2,
+      "explanation": "An access-port VLAN determines its Layer-2 segment and can lead the client to a different addressing environment. Link-up alone does not prove correct VLAN membership.",
+      "source_references": {
+        "objective": "5.3",
+        "video_ids": [
+          "rUONzfO11m8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec19",
+            "heading": "Incorrect VLAN Assignment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "5.3 Separate addressing, switching and routing faults",
+      "prompt": "A host can reach its gateway, but a specific allowed application is blocked between VLANs. Which policy evidence is most relevant?",
+      "options": [
+        "Only the cable’s continuity test",
+        "Only the default DNS domain suffix",
+        "Only the workstation’s local asset record",
+        "The applicable ACL or firewall rules and their order"
+      ],
+      "correct": 3,
+      "explanation": "Inter-VLAN connectivity can be limited by policy even when local connectivity works. Inspect the rules for that flow before treating the link as failed.",
+      "source_references": {
+        "objective": "5.3",
+        "video_ids": [
+          "rUONzfO11m8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec32",
+            "heading": "Incorrect ACL Settings"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "5.3 Separate addressing, switching and routing faults",
+      "prompt": "A router receives traffic for a remote subnet, but has neither a matching specific route nor a default route. What is missing?",
+      "options": [
+        "A usable next-hop route for that destination",
+        "A longer DHCP lease on an unrelated client",
+        "A new DNS alias pointing at the same unreachable host",
+        "A different interface description with no route change"
+      ],
+      "correct": 0,
+      "explanation": "Routing needs a matching route or fallback. Without either, the router cannot select a forwarding path merely because the interface is up.",
+      "source_references": {
+        "objective": "5.3",
+        "video_ids": [
+          "pbOi48USeVw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec16",
+            "heading": "Missing Route"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "5.3 Separate addressing, switching and routing faults",
+      "prompt": "A host reaches same-subnet peers but not off-subnet destinations after manual configuration. Which setting is a strong suspect?",
+      "options": [
+        "The DNS mail-exchanger preference",
+        "The default gateway",
+        "The DHCP lease renewal interval only",
+        "The switch’s LLDP description only"
+      ],
+      "correct": 1,
+      "explanation": "Same-subnet traffic does not normally require the default gateway. Off-subnet traffic does, making a wrong gateway a useful hypothesis to verify.",
+      "source_references": {
+        "objective": "5.3",
+        "video_ids": [
+          "pbOi48USeVw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec21",
+            "heading": "Incorrect Gateway"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "5.3 Separate addressing, switching and routing faults",
+      "prompt": "New clients cannot obtain DHCP leases, while clients with existing leases still work. The server is reachable. What should be examined?",
+      "options": [
+        "The DNS cache lifetime",
+        "The routing protocol’s display format",
+        "Available addresses in the applicable DHCP pool",
+        "The switch’s neighbor-advertisement interval"
+      ],
+      "correct": 2,
+      "explanation": "Pool exhaustion can prevent new assignments while existing clients keep valid leases. Server reachability does not prove that the pool has addresses left.",
+      "source_references": {
+        "objective": "5.3",
+        "video_ids": [
+          "pbOi48USeVw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec29",
+            "heading": "Address Pool Exhaustion"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "5.3 Separate addressing, switching and routing faults",
+      "prompt": "A manually configured host’s connection becomes intermittent, and another active device is found using its address. What is the established conflict?",
+      "options": [
+        "A harmless CNAME alias",
+        "A planned shared virtual gateway with coordinated ownership",
+        "A normal DHCP lease renewal for the same client",
+        "A duplicate IP address"
+      ],
+      "correct": 3,
+      "explanation": "Two devices using the same IP can produce conflicting neighbor mappings and unreliable delivery. An alias or planned redundancy is not the same as an accidental duplicate assignment.",
+      "source_references": {
+        "objective": "5.3",
+        "video_ids": [
+          "pbOi48USeVw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec23",
+            "heading": "Duplicate or Incorrect IP Address"
+          }
+        ]
+      }
+    }
+  ]
+}

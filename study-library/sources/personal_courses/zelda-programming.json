@@ -1,0 +1,752 @@
+{
+  "id": "zelda-programming",
+  "version": 1,
+  "title": "The Hero’s Path",
+  "subtitle": "Learn programming through The Legend of Zelda",
+  "description": "Small lessons. Real puzzles. An adventure you can always return to.",
+  "weeks": [
+    {
+      "number": 1,
+      "setting": "Breath of the Wild",
+      "focus": "Instructions, state, binary, decisions",
+      "project": "A shrine gate algorithm",
+      "title": "Shrine logic",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "It starts with a question",
+          "minutes": 15,
+          "paragraphs": [
+            "Link stands at the entrance to a training shrine. A door opens for some attempts and stays shut for others. Your first job is to describe the rule clearly enough that someone else can follow it. You do not need a programming language yet.",
+            "An input is information a program receives. An output is a result it produces. An algorithm is a sequence of steps that transforms inputs into outputs. A game controller supplies inputs, but inputs can also be a file, a typed number, or a saved record.",
+            "Consider a fictional fountain that restores two hearts, without exceeding the maximum. Current hearts and maximum hearts are inputs. New hearts are the output. At 3 of 5 hearts, the result is 5. At 4 of 5, it is also 5. The rule includes the boundary instead of assuming extra hearts are allowed.",
+            "A useful specification names both the ordinary case and the awkward case. “Help Link heal” is an intention. “Add two, capped at maximum hearts” is a rule you can test. Programming starts with that difference.",
+            "Your weekly budget is 2–3 hours. These steps can take more than one calendar week. Ten minutes counts as a useful return session. Leave a note about the next small action rather than restarting the course."
+          ],
+          "prompt": "A fictional shop sells one shield. What inputs would it need to decide whether Link can buy it? What outputs should it report? Write at least one case where the purchase should fail.",
+          "code": null,
+          "hints": [
+            "Think about what the shop must know before taking rupees.",
+            "Knowing the price is not enough. What does Link have, and is the item available?",
+            "Describe a successful transaction and a failed transaction separately. Name the values that should change only on success."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": true,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "state",
+          "title": "What the adventure remembers",
+          "minutes": 15,
+          "paragraphs": [
+            "State is the information a program remembers right now. A variable gives one part of that state a name. For example, rupees = 7, hearts = 3, and has_glider = false describe three different facts.",
+            "A Boolean has two values: true or false. A number can represent a quantity, while text can represent a name. Choosing a representation helps make invalid combinations easier to spot. A key count of negative one should make you question the input.",
+            "The instruction rupees = rupees + 5 is an update: read the old value, add five, and store the result. It is not an algebra statement that seven equals twelve. After that instruction, later instructions read twelve.",
+            "A trace records the state after each instruction. Start at 10 rupees, spend 3, then find 2: the trace is 10 → 7 → 9. Writing the intermediate values is how you find which step first went wrong."
+          ],
+          "prompt": "Start with 7 rupees. Pick up 5, spend 4, then pick up 1. Record the value after each step. Add a Boolean called has_shield and describe when it would change.",
+          "code": "rupees = 10\nrupees = rupees - 3\nrupees = rupees + 2\nreport rupees",
+          "hints": [
+            "Name what information you have and what result you need.",
+            "Trace one small example on paper before changing your instructions.",
+            "Separate reading the old value, deciding what to do, and storing the new value."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": true,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "decisions",
+          "title": "The door asks a yes or no question",
+          "minutes": 15,
+          "paragraphs": [
+            "A condition is a question with a true or false answer. An if chooses an instruction when its condition is true. An else describes what happens otherwise. Indentation in pseudocode helps us see which instructions belong to a decision.",
+            "For a training fountain, first calculate current_hearts + 2. If that result is greater than maximum_hearts, replace it with maximum_hearts. Then report it. Reporting belongs after the decision so both paths produce a result.",
+            "“Greater than” and “at least” differ at the boundary. Five is greater than four, but five is not greater than five. Five is at least five. Check exact equality whenever a rule involves a limit.",
+            "AND requires both conditions. OR requires at least one. NOT reverses a Boolean. If entering requires a torch AND a key, owning only a torch is insufficient. The door demonstration below is a small invented example: it opens with a key and a pressed switch. Observe the state before and after one attempt."
+          ],
+          "prompt": "Write a condition for a bridge that is usable only when it is daytime AND Link has a pass. Describe all four combinations of those two Booleans.",
+          "code": "new_hearts = current_hearts + 2\nif new_hearts > maximum_hearts:\n    new_hearts = maximum_hearts\nreport new_hearts",
+          "hints": [
+            "Name what information you have and what result you need.",
+            "Trace one small example on paper before changing your instructions.",
+            "Separate reading the old value, deciding what to do, and storing the new value."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": false,
+          "demo": "gate",
+          "quiz": {
+            "question": "If a door requires a torch AND a key, what happens with a torch but no key?",
+            "choices": [
+              "The door opens",
+              "The door stays closed",
+              "The torch is automatically a key"
+            ],
+            "correct": 1,
+            "explanation": "Both conditions must be true for AND. One missing requirement keeps this door closed."
+          }
+        },
+        {
+          "id": "repeat",
+          "title": "Loops and named actions",
+          "minutes": 15,
+          "paragraphs": [
+            "A loop repeats a set of instructions. “Repeat four times: place a torch” has a fixed count. “While the corridor is dark: place a torch” depends on state. The second loop needs a way for placing torches to make the corridor no longer dark.",
+            "A loop that never reaches its stopping condition can run forever. Sometimes a game intentionally keeps checking for keyboard input while it is running. A purchase calculation should usually finish instead of looping forever.",
+            "An off-by-one error means doing something one too many or one too few times. Trace the values for zero, one, and several repetitions. Saying “from zero through four” describes five values, not four.",
+            "Abstraction lets you name a useful action and hide its details temporarily. “Restore hearts” can stand for a group of instructions. A function is a named operation; a parameter is an input to that operation, and a return value is a result it sends back. Next week Scratch will let you assemble and name these actions with blocks."
+          ],
+          "prompt": "Describe an algorithm that places exactly four torches. Give its loop a stopping rule. Then explain why “while I have no key, try the locked door” might never end.",
+          "code": "repeat 3 times:\n    ring the bell\nreport \"Three rings complete\"",
+          "hints": [
+            "Name what information you have and what result you need.",
+            "Trace one small example on paper before changing your instructions.",
+            "Separate reading the old value, deciding what to do, and storing the new value."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": false,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "bits",
+          "title": "Four switches can hold a number",
+          "minutes": 20,
+          "paragraphs": [
+            "A bit has two possible values, conventionally 0 and 1. Four positions have place values 8, 4, 2, and 1. Add the values of the positions that are on: 0101 means 4 + 1, which is decimal 5.",
+            "This is binary, or base two. Each position has twice the value of the position to its right. Four independent bits have 2 × 2 × 2 × 2 = 16 patterns. Because one pattern represents zero, the largest unsigned number here is 15, rather than 16.",
+            "Bits only gain meaning through an encoding. ASCII associates a limited character set with numbers. Unicode assigns code points to a much larger set. UTF-8 encodes Unicode code points using bytes; a visible character does not always occupy one byte.",
+            "Colors can be represented by red, green, and blue components. A picture is a collection of data interpreted by a program. A map icon, a letter, and a number can all be stored as bits even though they mean different things to the player."
+          ],
+          "prompt": "Use the switches to make decimal 13. In your notes, list which place values are on. Explain why a fifth bit increases the number of possible patterns.",
+          "code": null,
+          "hints": [
+            "Name what information you have and what result you need.",
+            "Trace one small example on paper before changing your instructions.",
+            "Separate reading the old value, deciding what to do, and storing the new value."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": false,
+          "demo": "bits",
+          "quiz": {
+            "question": "How many different patterns can four independent on/off switches make?",
+            "choices": [
+              "4",
+              "8",
+              "16",
+              "15"
+            ],
+            "correct": 2,
+            "explanation": "Each of four switches doubles the possibilities: 2 × 2 × 2 × 2 = 16. Zero uses one of those patterns."
+          }
+        },
+        {
+          "id": "trace",
+          "title": "Find the first wrong step",
+          "minutes": 15,
+          "paragraphs": [
+            "Debugging means finding why observed behavior differs from intended behavior. First state what you expected and what actually happened. Reproduce the smallest failing case, then trace the values until they first disagree with your expectation.",
+            "Consider a fountain that adds two hearts but forgets the maximum. At 2 of 5 hearts, it seems correct. At 4 of 5, it produces 6. The boundary case reveals a missing condition that the easy case concealed.",
+            "An algorithm can have correct-looking outputs while corrupting state. Imagine a locked gate that still subtracts a key. Its message might say LOCKED as expected, but the final key count reveals the bug. Test the output and the state change.",
+            "Make one change at a time. Keep the failing input, record the first wrong step, fix the relevant rule, and run both the failing case and an ordinary case again. You are gathering evidence, not hoping the code is now lucky."
+          ],
+          "prompt": "A faulty shop subtracts 10 rupees first, then checks whether the old balance could afford the shield. Start with 6 rupees. What goes wrong, and which check should happen before the state changes?",
+          "code": null,
+          "hints": [
+            "Trace the balance immediately after subtraction.",
+            "A failed purchase should leave the balance unchanged.",
+            "Separate checking whether an action is allowed from performing its irreversible state changes."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": true,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "shrine",
+          "title": "Problem set 1 The shrine gate",
+          "minutes": 40,
+          "paragraphs": [
+            "This is your first original program design. Write plain-language pseudocode in the workspace. You do not need C, Python, or special formatting. The goal is precise instructions you can explain.",
+            "Inputs: has_slate is true or false; small_keys is a whole number; switch_pressed is true or false. The gate starts closed. One run represents one attempt.",
+            "If small_keys is negative, report INVALID and leave the original count unchanged. Otherwise, open only when Link has the slate, has at least one key, and has pressed the switch. Opening consumes exactly one key. A locked attempt consumes no keys.",
+            "Report both the result (OPEN, LOCKED, or INVALID) and the final key count. Submit the algorithm, a trace of the first example, and an extra test of your own. Reading these expected results is not the same as writing the algorithm.",
+            "Expected cases, written as slate / keys / switch → result / final keys: true / 1 / true → OPEN / 0; true / 0 / true → LOCKED / 0; false / 2 / true → LOCKED / 2; true / 2 / false → LOCKED / 2; true / 3 / true → OPEN / 2; true / -1 / true → INVALID / -1.",
+            "Optional challenge: allow a completed shrine challenge to substitute for a key. Decide what happens when both resources are available before changing your instructions."
+          ],
+          "prompt": "Write your pseudocode, trace the successful one-key case, and add a new test. Explain why the key is consumed exactly once and only when opening succeeds.",
+          "code": null,
+          "hints": [
+            "Handle the impossible key count before trying to open the door.",
+            "Group the three opening requirements into one decision. What must remain unchanged on failure?",
+            "Use three exclusive paths: invalid input, permitted opening, and locked attempt. Put the subtraction inside the successful-opening path. Then report the result and count."
+          ],
+          "checklist": [
+            "My algorithm handles negative keys without changing the count.",
+            "I checked all six examples and my own extra case.",
+            "Only a successful opening consumes exactly one key.",
+            "I can explain the algorithm and trace it myself."
+          ],
+          "requires_draft": true,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "campfire",
+          "title": "Save at the campfire",
+          "minutes": 10,
+          "paragraphs": [
+            "You have described inputs and outputs, tracked state, used decisions and repetition, and tested boundaries. These are programming ideas even before you type a programming language.",
+            "Take one rule from the shrine and explain it without Zelda words. For example, a successful action can consume a resource while a rejected action leaves it untouched. The same idea appears in shopping, booking, and file operations.",
+            "Completion here is your own report of practice. The app does not claim to have graded your pseudocode or certified mastery. Bring your work to Baymax for feedback and a small change to try independently.",
+            "When you return, Continue remembers this step and your saved writing. You can revisit any available lesson without erasing completed work. A pause does not mean starting again."
+          ],
+          "prompt": "Write three lines: I made… / I am stuck on… / Next I will… . Then name one real-world example of a rule you learned.",
+          "code": null,
+          "hints": [
+            "Name what information you have and what result you need.",
+            "Trace one small example on paper before changing your instructions.",
+            "Separate reading the old value, deciding what to do, and storing the new value."
+          ],
+          "checklist": [
+            "I saved my next small action.",
+            "I can explain one idea without relying on Zelda lore."
+          ],
+          "requires_draft": true,
+          "demo": null,
+          "quiz": null
+        }
+      ],
+      "available": true,
+      "minutes": 145
+    },
+    {
+      "number": 2,
+      "setting": "The Legend of Zelda and A Link to the Past",
+      "focus": "Scratch, events, loops, abstraction",
+      "project": "A one-room dungeon",
+      "title": "A dungeon made of blocks",
+      "steps": [
+        {
+          "id": "begin",
+          "title": "Open your first dungeon workshop",
+          "minutes": 10,
+          "paragraphs": [
+            "This week you turn your ideas into an interactive program in Scratch. Scratch is a visual programming language: connecting blocks creates executable instructions. You will build one room, not an entire Zelda game.",
+            "Open scratch.mit.edu/projects/editor in a browser on your computer. You can explore without an account and use File → Save to your computer to download an .sb3 project. A free account is useful for saving online or sharing a project link, but it is optional for this course.",
+            "The Stage shows the running project. Sprites are the characters or objects. The blocks palette contains instructions. Drag blocks into a sprite’s code area and connect them. Select the sprite you intend to program before adding its code.",
+            "Use the default cat or simple colored shapes. Rename your sprites Link, Key, Door, and Enemy. Pick a plain backdrop. Artwork and animation are optional, so they cannot block the programming lesson.",
+            "Clicking the green flag starts scripts with a matching event block. Clicking the red stop button stops the project. Download an early copy now so you know how to preserve your work."
+          ],
+          "prompt": "Create a project, rename one sprite Link, and download your first .sb3 file. Write where you saved it and the next thing you intend to try.",
+          "code": null,
+          "hints": [
+            "Start with the default cat; replacing its art is unnecessary.",
+            "Click the sprite’s name field beneath the Stage to rename it.",
+            "The File menu has a Save to your computer option. The downloaded .sb3 contains the project, not just a screenshot."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": true,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "events",
+          "title": "Events give your instructions a starting point",
+          "minutes": 20,
+          "paragraphs": [
+            "An event is something that starts a script: pressing the green flag, pressing a key, or receiving a message. A block floating without a starting event may not run when you expect. You can click a stack while experimenting, but the final project should start predictably.",
+            "For practice, attach “change x by 10” below “when right arrow key pressed.” The x coordinate increases to the right and decreases to the left. The y coordinate increases upward. A position is a pair of numbers, not a direction a sprite remembers.",
+            "Add the other three arrows with changes of -10 on x, +10 on y, and -10 on y. Predict the final position for a short sequence before pressing the keys. Keep the starting position fixed so the prediction is testable.",
+            "Later, held-key movement can live inside a forever loop using “if key pressed?” checks. That provides repeated movement while a key stays down. For now, one press and one movement is enough to understand the event."
+          ],
+          "prompt": "Start Link at x = 0, y = 0. Predict its position after right, right, up, left. Build the four movement scripts and compare the result with your prediction.",
+          "code": "when right arrow key pressed\n    change x by 10\n\nwhen left arrow key pressed\n    change x by -10",
+          "hints": [
+            "Name what information you have and what result you need.",
+            "Trace one small example on paper before changing your instructions.",
+            "Separate reading the old value, deciding what to do, and storing the new value."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": true,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "pickup",
+          "title": "A pickup changes state once",
+          "minutes": 20,
+          "paragraphs": [
+            "Make variables called has_key and game_state, available to all sprites. In this project has_key uses 0 for false and 1 for true. game_state uses the text resetting, playing, won, or lost. These are the rules of our small simulation.",
+            "Key should detect touching Link while game_state equals playing. On a pickup, set has_key to 1 and hide Key. The visible sprite and the stored variable have different jobs: hiding is presentation; has_key is remembered state.",
+            "If you used “change key_count by 1” every frame while sprites touch, holding contact could award many keys. Our single pickup uses setting a flag and hiding itself. If you later count several keys, each key needs its own collected state.",
+            "All scripts can read shared variables, so decide who writes them. Let Key set the pickup flag during play and let a central reset clear it. Avoid separate scripts that continuously overwrite each other’s values."
+          ],
+          "prompt": "Create the variables and a single pickup. Show has_key on the Stage while testing. Touch the key, keep moving through its old position, and verify that it remains collected exactly once.",
+          "code": null,
+          "hints": [
+            "Watch the variable as well as the picture. A hidden key is not sufficient if has_key stays zero.",
+            "Check that play is active before handling the contact.",
+            "Use set has_key to 1 rather than adding one every frame, and hide the key after contact. Reset will restore it."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": false,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "door",
+          "title": "Make the door follow a rule",
+          "minutes": 15,
+          "paragraphs": [
+            "A Scratch if block holds a condition and the instructions it permits. An if/else block has an alternative. Comparison blocks produce Booleans, and AND combines two checks.",
+            "The Door should respond only while game_state is playing and it is touching Link. If has_key is 1, the game may become won. Otherwise the door remains closed. Merely touching it is not enough.",
+            "A temporary “Locked” message is useful feedback, but a wait or timed message can pause that script. Do not use a waiting animation between deciding to win and storing game_state = won. Store the result first, then show the celebration.",
+            "For this one-room project the key is a flag, not a consumable count. A future dungeon could consume keys, but changing the representation changes the rules you must test."
+          ],
+          "prompt": "Test the Door before collecting Key, then after collecting it. Record the expected and actual outcome of each attempt.",
+          "code": null,
+          "hints": [
+            "Name what information you have and what result you need.",
+            "Trace one small example on paper before changing your instructions.",
+            "Separate reading the old value, deciding what to do, and storing the new value."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": false,
+          "demo": null,
+          "quiz": {
+            "question": "Why should the win script check game_state as well as has_key?",
+            "choices": [
+              "To make the sprite larger",
+              "To stop ended attempts from producing another outcome",
+              "To make every attempt win"
+            ],
+            "correct": 1,
+            "explanation": "An ended attempt should stay ended until reset. Checking playing guards the transition."
+          }
+        },
+        {
+          "id": "patrol",
+          "title": "A loop makes the room alive",
+          "minutes": 20,
+          "paragraphs": [
+            "Enemy needs repeated behavior. A forever loop intentionally keeps checking and moving during the game. Inside it, move a small number of steps only if game_state is playing. “If on edge, bounce” is a simple way to patrol the Stage.",
+            "A short wait, such as 0.03 seconds, makes the pace manageable. The wait also gives other scripts a chance to do work. Changing speed is a parameter-like idea: one value can control a repeated behavior.",
+            "Contact with Link ends the attempt as lost, but only if it is still playing. Set game_state immediately when the collision is accepted. Later iterations must see the ended state and stop moving.",
+            "Loops need boundaries even when they are meant to run throughout a game. The script can keep looping while its movement becomes inactive after a win or loss. This separates the program’s lifetime from an individual attempt."
+          ],
+          "prompt": "Build Enemy’s patrol and collision. Adjust speed until contact is avoidable. Verify that Enemy stops moving after a loss and after a win.",
+          "code": "when green flag clicked\n    forever\n        if game_state = playing\n            move a few steps\n            if on edge, bounce\n        wait 0.03 seconds",
+          "hints": [
+            "First test motion without collision; then add the collision condition.",
+            "Put the movement inside the playing condition, not just the loss message.",
+            "When touching Link and still playing, set game_state to lost before running any message or animation."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": false,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "reset",
+          "title": "A new attempt needs a complete reset",
+          "minutes": 20,
+          "paragraphs": [
+            "A reset is a reusable operation. In My Blocks, make a custom block called reset adventure on the Stage. It should set game_state to resetting, clear has_key, tell sprites to restore their positions and visibility, then begin play.",
+            "Broadcast sends a message. Every sprite can have a “when I receive reset” script that restores only that sprite’s state. Use “broadcast reset and wait” in the central reset so initialization finishes before game_state becomes playing.",
+            "A reset receiver must finish. Put “go to starting position,” “show,” and direction changes there. Do not put a forever loop inside a reset receiver when the sender waits for it: the sender would wait forever. Patrol loops belong in separate green-flag scripts.",
+            "Call the custom reset block at the green flag and when R is pressed. A Scratch custom block belongs to its sprite, which is why both calls should live on the same Stage or controller sprite.",
+            "Reset is more than clearing the score. Check the key flag, game state, all four positions, key visibility, and Enemy’s direction. A missing reset often appears only on the second attempt."
+          ],
+          "prompt": "Implement central reset and each sprite’s short reset receiver. Win, press R, and play again. Repeat after a loss. List every value or property your reset restores.",
+          "code": null,
+          "hints": [
+            "Put shared-variable initialization in the controller, and sprite positions in the sprite receivers.",
+            "Use resetting as a temporary state so collision scripts do not run while positions are being restored.",
+            "The central order is: stop play, reset shared state, broadcast reset and wait for the finite receivers, then enable play."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": true,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "threads",
+          "title": "Several scripts share one adventure",
+          "minutes": 15,
+          "paragraphs": [
+            "Scratch can run many scripts during the same project. Link’s movement, Key’s pickup, and Enemy’s patrol do not form one long block stack. They react to events and make progress together.",
+            "That creates coordination problems. One script may report a win while another still moves the enemy or reports a loss. Give the entire room one game_state variable and make each result script check that it is still playing.",
+            "Keep the condition check and immediate state change together, without a waiting block between them. Then send messages or play sounds after the change. This reduces opportunities for another script to act on an obsolete state.",
+            "For our small room, the first detected end condition ends the attempt. Place the door and patrol so win and loss are easy to test separately. Later you can deliberately design a rule for simultaneous events, but do not leave the behavior unexplained."
+          ],
+          "prompt": "Write the allowed state changes: resetting, playing, won, and lost. Identify which scripts may perform each change. Explain what prevents a lost attempt from becoming won without reset.",
+          "code": null,
+          "hints": [
+            "Name what information you have and what result you need.",
+            "Trace one small example on paper before changing your instructions.",
+            "Separate reading the old value, deciding what to do, and storing the new value."
+          ],
+          "checklist": [
+            "I tried the practice task.",
+            "I can explain the main idea in my own words."
+          ],
+          "requires_draft": true,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "dungeon",
+          "title": "Problem set 2 One room in Charlie",
+          "minutes": 40,
+          "paragraphs": [
+            "Build an original one-room dungeon inspired by the original Zelda and A Link to the Past. Use your own shapes or Scratch’s built-in art. You are assessed on behavior and explanation, not artistic polish.",
+            "Required: Link moves with four arrow keys; Key is collected once; touching Door wins only while holding Key; Enemy patrols using a loop; Enemy contact loses; ended attempts stop accepting movement and outcomes; green flag and R both fully reset the attempt.",
+            "Use variables, at least one condition, a loop, event scripts, and a named reset custom block. Use broadcasts to coordinate finite sprite-reset scripts. Movement should also check playing. Do not place an endless loop in a receiver the controller waits for.",
+            "Test at least these six scenarios: Door before Key stays locked; pickup sets has_key once; Door after Key wins; Enemy contact loses; reset after winning restores everything; reset after losing restores everything. Repeat reset twice to catch leftover state.",
+            "Download your .sb3 file. You can keep it on your computer and paste the filename here, or save online and paste the project URL. The course saves your notes and link; it does not upload or execute Scratch project files. A screenshot alone does not preserve your code.",
+            "In your explanation, choose a variable, a condition, a loop, and a custom block. Describe what each one does and what broke during testing. Optional: add a speed parameter to a movement custom block, a second room, or your own art after the required behavior works."
+          ],
+          "prompt": "Save your project filename or URL, the six test results, and your explanation. Include one bug you found and fixed. Use hints if needed; the project remains your work.",
+          "code": null,
+          "hints": [
+            "Build and test one behavior at a time: movement, pickup, door, enemy, then full reset.",
+            "Most repeat-play bugs are missing resets. Watch game_state and has_key and check sprite visibility and starting positions.",
+            "Use one central reset controller and one shared game_state. Keep each sprite’s reset receiver finite, and guard movement, pickup, win, and loss with playing."
+          ],
+          "checklist": [
+            "Movement and outcomes stop after the attempt ends.",
+            "The key can be collected once and the door checks it.",
+            "The enemy patrol uses a loop and contact loses.",
+            "Green flag and R fully reset after both win and loss.",
+            "I saved the .sb3 or project link and recorded all six test results.",
+            "I can explain my variable, condition, loop, and custom block."
+          ],
+          "requires_draft": true,
+          "demo": null,
+          "quiz": null
+        },
+        {
+          "id": "campfire",
+          "title": "Your first playable program",
+          "minutes": 10,
+          "paragraphs": [
+            "You have turned an algorithm into a program that responds to input and remembers state. Scratch’s blocks made the structure visible. In C, the next tool, you will write many of the same ideas using text.",
+            "Explain an event, a variable, a condition, a loop, and a custom block from your own project. If one explanation feels vague, revisit that small part rather than repeating the entire week.",
+            "Try one independent change: move the starting key position or alter Enemy’s speed. Predict what should happen, make the change, test it, and restore or keep it intentionally.",
+            "Weeks 3–26 are visible on the quest map as curriculum previews. This release fully develops Weeks 1–2. Your progress remains saved while later lessons are prepared. Opening a preview does not count as starting that week."
+          ],
+          "prompt": "Save: I built… / I can explain… / Next I will… . Add the small change you made and what happened.",
+          "code": null,
+          "hints": [
+            "Name what information you have and what result you need.",
+            "Trace one small example on paper before changing your instructions.",
+            "Separate reading the old value, deciding what to do, and storing the new value."
+          ],
+          "checklist": [
+            "I explained the five programming building blocks from my project.",
+            "I made and tested one small change independently.",
+            "My latest project file and next action are saved."
+          ],
+          "requires_draft": true,
+          "demo": null,
+          "quiz": null
+        }
+      ],
+      "available": true,
+      "minutes": 170
+    },
+    {
+      "number": 3,
+      "setting": "The Wind Waker",
+      "focus": "C, types, compilation, output",
+      "project": "A ship supply receipt",
+      "title": "C and the ship supply receipt",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 4,
+      "setting": "Ocarina of Time",
+      "focus": "Boolean logic and branches",
+      "project": "A two-era gatekeeper",
+      "title": "The two era gatekeeper",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 5,
+      "setting": "Oracle of Seasons",
+      "focus": "Loops and functions",
+      "project": "A seasonal planting simulator",
+      "title": "Seasons and reusable functions",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 6,
+      "setting": "Oracle of Ages and Zelda II",
+      "focus": "Input, arithmetic, numeric limits",
+      "project": "A training ledger",
+      "title": "The training ledger",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 7,
+      "setting": "Link’s Awakening",
+      "focus": "Arrays, strings, indexing",
+      "project": "A song inventory",
+      "title": "The song inventory",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 8,
+      "setting": "A Link Between Worlds",
+      "focus": "Debugging, arguments, text encoding",
+      "project": "A message cipher",
+      "title": "Messages between worlds",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 9,
+      "setting": "Twilight Princess",
+      "focus": "Search and running time",
+      "project": "A missing collectible search",
+      "title": "Search the twilight",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 10,
+      "setting": "Skyward Sword",
+      "focus": "Sorting, recursion, complexity",
+      "project": "An ordered trial ledger",
+      "title": "The ordered trial ledger",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 11,
+      "setting": "Echoes of Wisdom",
+      "focus": "Addresses, pointers, values",
+      "project": "An echo registry",
+      "title": "An echo is not an address",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 12,
+      "setting": "Majora’s Mask",
+      "focus": "Allocation, files, saved state",
+      "project": "A cycle journal",
+      "title": "A journal across time cycles",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 13,
+      "setting": "The Minish Cap",
+      "focus": "Lists, stacks, queues",
+      "project": "A workshop job queue",
+      "title": "The Minish workshop queue",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 14,
+      "setting": "Spirit Tracks",
+      "focus": "Trees, hashing, tries, graph models",
+      "project": "A station directory",
+      "title": "The Spirit Tracks directory",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 15,
+      "setting": "Phantom Hourglass",
+      "focus": "Python and decomposition",
+      "project": "A salvage manifest",
+      "title": "A Python salvage manifest",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 16,
+      "setting": "Breath of the Wild",
+      "focus": "Python files, exceptions, tests",
+      "project": "A recipe planner",
+      "title": "The recipe planner",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 17,
+      "setting": "Ocarina of Time and the wider series",
+      "focus": "SQL tables and queries",
+      "project": "A quest database",
+      "title": "A database of Charlie quests",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 18,
+      "setting": "Four Swords Adventures",
+      "focus": "Joins, transactions, indexes, security",
+      "project": "A team equipment ledger",
+      "title": "Equipment for four heroes",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 19,
+      "setting": "The Wind Waker",
+      "focus": "Internet, HTML, CSS",
+      "project": "A Great Sea field guide",
+      "title": "A Great Sea field guide",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 20,
+      "setting": "Tri Force Heroes",
+      "focus": "JavaScript, events, browser state",
+      "project": "A cooperative switch puzzle",
+      "title": "Three heroes and three switches",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 21,
+      "setting": "Tears of the Kingdom",
+      "focus": "Flask and request handling",
+      "project": "A device blueprint notebook",
+      "title": "A Zonai blueprint notebook",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 22,
+      "setting": "Four Swords",
+      "focus": "Sessions, validation, web security",
+      "project": "Private adventure notebooks",
+      "title": "Separate adventure notebooks",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 23,
+      "setting": "Age of Imprisonment",
+      "focus": "AI concepts and limitations",
+      "project": "A rule-based battle adviser",
+      "title": "An adviser for the Imprisoning War",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 24,
+      "setting": "Any canon era",
+      "focus": "Requirements and design",
+      "project": "A final project plan",
+      "title": "Design your final adventure",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 25,
+      "setting": "Your chosen setting",
+      "focus": "Implementation and debugging",
+      "project": "A working small project",
+      "title": "Build one working path",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    },
+    {
+      "number": 26,
+      "setting": "Your chosen setting",
+      "focus": "Testing, documentation, explanation",
+      "project": "A finished project and demo",
+      "title": "Test and explain your adventure",
+      "steps": [],
+      "available": false,
+      "minutes": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Harvard CS50x curriculum",
+      "url": "https://cs50.harvard.edu/x/"
+    },
+    {
+      "title": "Scratch editor",
+      "url": "https://scratch.mit.edu/projects/editor/"
+    },
+    {
+      "title": "Full 26 week course guide",
+      "url": "https://chatgpt.com/space/page_8b940c5f33d48191b20f40a59374f3aa"
+    }
+  ]
+}

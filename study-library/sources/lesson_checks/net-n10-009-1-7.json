@@ -1,0 +1,297 @@
+{
+  "id": "net-n10-009-1-7-v2",
+  "lesson_id": "net-n10-009-1-7",
+  "title": "Work out IPv4 subnets rather than guessing — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "1.7 Work out IPv4 subnets rather than guessing",
+      "prompt": "How many conventional usable host addresses does an IPv4 /26 subnet provide?",
+      "options": [
+        "30",
+        "62",
+        "126",
+        "254"
+      ],
+      "correct": 1,
+      "explanation": "A /26 leaves six host bits: 64 total addresses, with the network and broadcast addresses excluded.",
+      "source_references": {
+        "objective": "1.7",
+        "video_ids": [
+          "94dcHJfEAIo",
+          "JNNcyZ_VE2A",
+          "XVIOtj-Z9m0",
+          "p5NJ5Jt6oJo",
+          "cYQOMifDlKI",
+          "P1ROXMLjL04",
+          "I3LBYMXBhus"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "1.7 Work out IPv4 subnets rather than guessing",
+      "prompt": "What is the broadcast address for 192.168.10.128/26?",
+      "options": [
+        "192.168.10.127",
+        "192.168.10.128",
+        "192.168.10.191",
+        "192.168.10.255"
+      ],
+      "correct": 2,
+      "explanation": "A /26 has blocks of 64 addresses. The block beginning at .128 ends at .191.",
+      "source_references": {
+        "objective": "1.7",
+        "video_ids": [
+          "94dcHJfEAIo",
+          "JNNcyZ_VE2A",
+          "XVIOtj-Z9m0",
+          "p5NJ5Jt6oJo",
+          "cYQOMifDlKI",
+          "P1ROXMLjL04",
+          "I3LBYMXBhus"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "1.7 Work out IPv4 subnets rather than guessing",
+      "prompt": "An IPv4 octet contains the binary value 10100001. What is its decimal value?",
+      "options": [
+        "161",
+        "160",
+        "129",
+        "225"
+      ],
+      "correct": 0,
+      "explanation": "The set bits contribute 128 + 32 + 1 = 161. The other answers omit or add a binary place value.",
+      "source_references": {
+        "objective": "1.7",
+        "video_ids": [
+          "94dcHJfEAIo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec1",
+            "heading": "An Overview of IPv4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "1.7 Work out IPv4 subnets rather than guessing",
+      "prompt": "A workstation assigns itself 169.254.18.72 after failing to obtain a DHCP lease. Which interpretation is most appropriate?",
+      "options": [
+        "It has received an RFC 1918 private address from DHCP",
+        "It is using an IPv4 link-local/APIPA address",
+        "It has received a globally routable address",
+        "It has configured the IPv4 loopback address"
+      ],
+      "correct": 1,
+      "explanation": "APIPA uses 169.254.0.0/16 for IPv4 link-local configuration. Such an address does not prove DHCP or routed Internet connectivity is functioning.",
+      "source_references": {
+        "objective": "1.7",
+        "video_ids": [
+          "JNNcyZ_VE2A"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev3sec4",
+            "heading": "Automatic Private IP Addressing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "1.7 Work out IPv4 subnets rather than guessing",
+      "prompt": "Which address belongs to the RFC 1918 private range 172.16.0.0/12?",
+      "options": [
+        "172.40.4.9",
+        "192.0.2.9",
+        "172.28.4.9",
+        "169.254.4.9"
+      ],
+      "correct": 2,
+      "explanation": "The private range extends from 172.16.0.0 through 172.31.255.255. 172.40 is outside it, and link-local space is a different category.",
+      "source_references": {
+        "objective": "1.7",
+        "video_ids": [
+          "JNNcyZ_VE2A"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec5",
+            "heading": "Identifying the Differences Between IPv4 Public and Private Networks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "1.7 Work out IPv4 subnets rather than guessing",
+      "prompt": "A diagram labels a network /26. Which dotted-decimal subnet mask represents that prefix?",
+      "options": [
+        "255.255.255.224",
+        "255.255.255.128",
+        "255.255.255.0",
+        "255.255.255.192"
+      ],
+      "correct": 3,
+      "explanation": "Twenty-six network bits leave two leading network bits in the last octet: 128 + 64 = 192. The other masks represent different prefix lengths.",
+      "source_references": {
+        "objective": "1.7",
+        "video_ids": [
+          "p5NJ5Jt6oJo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec6",
+            "heading": "Classless Interdomain Routing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "1.7 Work out IPv4 subnets rather than guessing",
+      "prompt": "For an ordinary IPv4 multiaccess /27 subnet, how many usable host addresses are available after excluding network and broadcast?",
+      "options": [
+        "30",
+        "32",
+        "27",
+        "62"
+      ],
+      "correct": 0,
+      "explanation": "A /27 leaves five host bits, so there are 2^5 = 32 addresses. Excluding the conventional network and broadcast addresses leaves 30.",
+      "source_references": {
+        "objective": "1.7",
+        "video_ids": [
+          "cYQOMifDlKI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec4",
+            "heading": "Subnetting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "1.7 Work out IPv4 subnets rather than guessing",
+      "prompt": "A host is 192.168.8.77/26. Which network address contains it?",
+      "options": [
+        "192.168.8.0",
+        "192.168.8.64",
+        "192.168.8.76",
+        "192.168.8.128"
+      ],
+      "correct": 1,
+      "explanation": "A /26 has blocks of 64 addresses. The address 77 lies in the 64–127 block, whose network address is 192.168.8.64.",
+      "source_references": {
+        "objective": "1.7",
+        "video_ids": [
+          "P1ROXMLjL04"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec4",
+            "heading": "Subnetting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "1.7 Work out IPv4 subnets rather than guessing",
+      "prompt": "What is the broadcast address for 10.20.30.160/27?",
+      "options": [
+        "10.20.30.160",
+        "10.20.30.190",
+        "10.20.30.191",
+        "10.20.30.192"
+      ],
+      "correct": 2,
+      "explanation": "A /27 spans 32 addresses. The block starting at 160 ends at 191; 190 is the last conventional usable host and 192 starts the next block.",
+      "source_references": {
+        "objective": "1.7",
+        "video_ids": [
+          "I3LBYMXBhus"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec4",
+            "heading": "Subnetting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "1.7 Work out IPv4 subnets rather than guessing",
+      "prompt": "A host is configured as 10.4.5.6/20. Why would assuming the historical Class A /8 default produce the wrong subnet?",
+      "options": [
+        "Private addresses always use their classful default mask",
+        "Any 10.x address has exactly eight network bits regardless of configuration",
+        "CIDR prefixes describe only public IPv4 addresses",
+        "The configured /20 prefix, not the historical class default, defines this subnet"
+      ],
+      "correct": 3,
+      "explanation": "Modern classless addressing uses the configured prefix. The historical class default does not override a /20 mask, and private IPv4 networks can be subnetted.",
+      "source_references": {
+        "objective": "1.7",
+        "video_ids": [
+          "XVIOtj-Z9m0"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec6",
+            "heading": "Classless Interdomain Routing"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "net-n10-009-1-5-v2",
+  "lesson_id": "net-n10-009-1-5",
+  "title": "Select media, connectors and transceivers — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "1.5 Select media, connectors and transceivers",
+      "prompt": "Which connector is commonly used with optical fiber?",
+      "options": [
+        "RJ11",
+        "LC",
+        "F-type coax",
+        "An AC power plug"
+      ],
+      "correct": 1,
+      "explanation": "LC is a common fiber connector. Connector, fiber and transceiver compatibility all matter.",
+      "source_references": {
+        "objective": "1.5",
+        "video_ids": [
+          "NeTwL-040ds",
+          "BxpRuARS56g",
+          "qLsNZSaj35E",
+          "zoefzxHIfPc",
+          "0aMmwkiuT0o",
+          "PNoqhs5QvFw",
+          "Ca6rzoQm15w"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "1.5 Select media, connectors and transceivers",
+      "prompt": "What must be checked before installing two optical transceivers on opposite ends of a link?",
+      "options": [
+        "Only whether their plastic housings match",
+        "That they use compatible standards, wavelengths and fiber types",
+        "Only the computer hostname",
+        "That both switches have the same administrator password"
+      ],
+      "correct": 1,
+      "explanation": "The optical standards, wavelengths, supported distance and fiber type must be compatible.",
+      "source_references": {
+        "objective": "1.5",
+        "video_ids": [
+          "NeTwL-040ds",
+          "BxpRuARS56g",
+          "qLsNZSaj35E",
+          "zoefzxHIfPc",
+          "0aMmwkiuT0o",
+          "PNoqhs5QvFw",
+          "Ca6rzoQm15w"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "1.5 Select media, connectors and transceivers",
+      "prompt": "A remote site has no usable cable or cellular service but can obtain an unobstructed view of a satellite. Which access option is relevant?",
+      "options": [
+        "Satellite",
+        "A wired WAN circuit that is not available at the site",
+        "Wi-Worker1 that has no reachable upstream network",
+        "A cellular connection where no usable carrier coverage exists"
+      ],
+      "correct": 0,
+      "explanation": "Satellite can serve locations without terrestrial access, but the link must account for line of sight, weather and propagation delay.",
+      "source_references": {
+        "objective": "1.5",
+        "video_ids": [
+          "NeTwL-040ds"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev3sec2",
+            "heading": "Satellite Access"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "1.5 Select media, connectors and transceivers",
+      "prompt": "An interface is labeled 1000BASE-T. Which medium and nominal data rate match that designation?",
+      "options": [
+        "Multimode fiber at 1 Gbit/s",
+        "Twisted-pair copper at 1 Gbit/s",
+        "Twisted-pair copper at 100 Mbit/s",
+        "Single-mode fiber at 10 Gbit/s"
+      ],
+      "correct": 1,
+      "explanation": "1000BASE-T is gigabit Ethernet over twisted-pair copper. The standard name describes an Ethernet physical-layer variant, not a Wi-Worker1 frequency.",
+      "source_references": {
+        "objective": "1.5",
+        "video_ids": [
+          "BxpRuARS56g"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev3sec16",
+            "heading": "1000BASE-T"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "1.5 Select media, connectors and transceivers",
+      "prompt": "A long fiber link exceeds the reach of the existing multimode optics. What is the sound selection approach?",
+      "options": [
+        "Replace only the connector shape and assume the reach is unlimited",
+        "Use any copper module in the same-looking slot",
+        "Choose a compatible fiber and optic combination rated for the required reach",
+        "Ignore wavelength and fiber type if link speed is equal"
+      ],
+      "correct": 2,
+      "explanation": "Fiber type, optic characteristics and rated distance must work together. Matching the connector or advertised speed alone is insufficient.",
+      "source_references": {
+        "objective": "1.5",
+        "video_ids": [
+          "qLsNZSaj35E"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev3sec6",
+            "heading": "Fiber-Optic Cables"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "1.5 Select media, connectors and transceivers",
+      "prompt": "A cable route passes through a space used for return air. Which cable characteristic deserves explicit attention?",
+      "options": [
+        "Only the number of shielded pairs",
+        "Only whether the cable is straight-through or crossover",
+        "Only the RJ-45 plug’s latch design",
+        "The required plenum-rated jacket"
+      ],
+      "correct": 3,
+      "explanation": "Plenum-rated jackets are designed for air-handling spaces and their fire/smoke requirements. Logical addressing does not establish a jacket’s suitability.",
+      "source_references": {
+        "objective": "1.5",
+        "video_ids": [
+          "zoefzxHIfPc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev3sec7",
+            "heading": "Plenum Versus PVC Cables"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "1.5 Select media, connectors and transceivers",
+      "prompt": "The video compares SFP with QSFP families for densely packed uplinks. What does the Q in QSFP indicate?",
+      "options": [
+        "Quad, grouping four channels in the module family",
+        "Quality, meaning every module encrypts data",
+        "Queue, meaning the module is a packet scheduler",
+        "Quick, meaning any QSFP fits every SFP port"
+      ],
+      "correct": 0,
+      "explanation": "QSFP is Quad Small Form-factor Pluggable. The family groups four channels; the name does not imply encryption or universal mechanical compatibility.",
+      "source_references": {
+        "objective": "1.5",
+        "video_ids": [
+          "0aMmwkiuT0o"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev3sec13",
+            "heading": "Transceivers"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "1.5 Select media, connectors and transceivers",
+      "prompt": "A technician needs the smaller common fiber connector used with many compact pluggable optics. Which listed connector fits?",
+      "options": [
+        "RJ-11",
+        "LC",
+        "F-type",
+        "BNC"
+      ],
+      "correct": 1,
+      "explanation": "LC is a compact fiber connector. RJ-11 is associated with telephone copper, while F-type and BNC are coax connector types.",
+      "source_references": {
+        "objective": "1.5",
+        "video_ids": [
+          "PNoqhs5QvFw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev3sec12",
+            "heading": "Fiber Connectors"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "1.5 Select media, connectors and transceivers",
+      "prompt": "A DSL device has one telephone-line socket and one Ethernet LAN socket. Which pairing is most plausible?",
+      "options": [
+        "LC for the telephone line and ST for Ethernet",
+        "BNC for the telephone line and SC for Ethernet",
+        "RJ-11 for the telephone line and RJ-45 for Ethernet",
+        "RJ-45 for both solely because both carry network traffic"
+      ],
+      "correct": 2,
+      "explanation": "RJ-11 and RJ-45 are different common copper connector types. Carrying data does not make telephone and twisted-pair Ethernet connectors interchangeable.",
+      "source_references": {
+        "objective": "1.5",
+        "video_ids": [
+          "Ca6rzoQm15w"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev3sec9",
+            "heading": "RJ-11 Connectors"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "1.5 Select media, connectors and transceivers",
+      "prompt": "Two servers in the same rack need a short compatible high-speed link. Which cable option is designed for this sort of direct equipment connection?",
+      "options": [
+        "An RJ-11 telephone cord connected through a passive adapter",
+        "An arbitrary fiber patch cable without matching optical modules",
+        "A long-reach optic selected only because its connector fits",
+        "Direct-attach copper"
+      ],
+      "correct": 3,
+      "explanation": "Direct-attach copper is commonly used for short device-to-device connections with compatible interfaces. A telephone extension or unverified optic is not an equivalent selection.",
+      "source_references": {
+        "objective": "1.5",
+        "video_ids": [
+          "zoefzxHIfPc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev3sec5",
+            "heading": "Direct Attach Copper"
+          }
+        ]
+      }
+    }
+  ]
+}

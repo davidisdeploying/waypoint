@@ -1,0 +1,32 @@
+import {cleanup,fireEvent,render,screen} from "@testing-library/react";
+import {QueryClient,QueryClientProvider} from "@tanstack/react-query";
+import {afterEach,expect,it,vi} from "vitest";
+import {SharedJourneyPage} from "./SharedJourneyPage";
+import {getWaypointState,queries,studyGet} from "./api";
+import {useAppAppearance} from "./AppAppearance";
+import type {WaypointStateEnvelope} from "./types";
+import type {DegreePlan} from "./DegreeJourney";
+vi.mock("./api",()=>({getWaypointState:vi.fn(),queries:{timeline:vi.fn()},studyGet:vi.fn()}));
+vi.mock("./AppAppearance",()=>({useAppAppearance:vi.fn(()=>({preference:"night",resolvedTheme:"night",setPreference:vi.fn()}))}));
+afterEach(()=>{cleanup();vi.clearAllMocks();});
+const credential={id:"netplus",order:1,name:"Network+",kind:"CompTIA",code:"N10-009",status:"todo",price:0,cu:4,wlo:0,whi:0,estHoursLow:0,estHoursHigh:0,actualHours:null,exam:"",pass:"",started:""};
+const envelope={schema_version:1,revision:21,updated_at:"",migration_id:null,state:{meta:{name:"David",startDate:"2026-11-16",wguStartDate:""},certs:[credential],courses:[],log:[],studyEndpoint:"",studySummary:null,studySummaryReceivedAt:null,degreePlan:{id:"fixture-plan",institution:"WGU",programUrl:"https://example.org/degree",guideUrl:"https://example.org/guide",transferUrl:"https://example.org/transfer",name:"AI Infrastructure and Operations",programCode:"BSAIIO",catalogVersion:"2027",totalCourses:40,totalCu:125,awardedCu:51,evaluationStatus:"official_evaluation",evaluation:{date:"2026-11-11",awardedCourses:17,remainingCourses:23,remainingCu:74,percentComplete:40.8},studyPlan:{startDate:"2026-11-16",hoursPerWeek:5,days:"Monday–Friday",minutesPerStudyDay:60},certifications:[{id:"netplus",name:"Network+",code:"N10-009",courseCode:"D325",courseName:"Networks",cu:4,includedInDegree:true,source:"fixture"}],otherProgramCertifications:[],transferScenario:{baselineCourses:17,baselineCu:51,baselineRemainingCourses:23,baselineRemainingCu:74,afterSevenRemainingCourses:22,afterSevenRemainingCu:70,basis:"Official baseline",caveat:"Future credit remains conditional",certificationOrder:["netplus"]}} as DegreePlan}} as WaypointStateEnvelope;
+it("opens Edgar's actual journal first with theme support and no private controls",async()=>{
+ vi.mocked(getWaypointState).mockResolvedValue(envelope);vi.mocked(queries.timeline).mockResolvedValue({entries:[]} as never);vi.mocked(studyGet).mockResolvedValue({updates:[],total_lessons_completed:0,understanding:"not_assessed"});
+ const view=render(<QueryClientProvider client={new QueryClient({defaultOptions:{queries:{retry:false,gcTime:0}}})}><SharedJourneyPage/></QueryClientProvider>);
+ expect(await screen.findByText("Your first session starts here.")).toBeInTheDocument();
+ expect(useAppAppearance).toHaveBeenCalled();expect(view.container.querySelector(".fg-shared-journey")).toHaveAttribute("data-field-guide-theme","night");
+ expect(screen.getByRole("link",{name:"Waypoint learning journal"})).toHaveAttribute("href","/");
+ expect(screen.queryByRole("navigation")).not.toBeInTheDocument();expect(screen.queryByRole("button")).not.toBeInTheDocument();
+ expect(screen.queryByRole("link",{name:/notebook|private|Library/i})).not.toBeInTheDocument();
+ expect(view.container.querySelectorAll("#study-achievements")).toHaveLength(1);
+ fireEvent.click(screen.getByText("Degree & certification plan"));
+ expect(screen.queryByRole("combobox")).not.toBeInTheDocument();expect(screen.getByText("Not started")).toBeInTheDocument();
+ expect(studyGet).toHaveBeenCalledWith("learning-timeline");expect(studyGet).not.toHaveBeenCalledWith("transcript-notebook");
+ expect(screen.queryByText(/example recap|Illustrative|35 min/i)).not.toBeInTheDocument();
+});
+it("keeps saved resource counts in public daily recaps without exposing private collection controls",async()=>{
+ vi.mocked(getWaypointState).mockResolvedValue(envelope);vi.mocked(queries.timeline).mockResolvedValue({entries:[]} as never);vi.mocked(studyGet).mockResolvedValue({updates:[],daily_resources:[{study_date:"2026-12-01",slides_saved:2,transcripts_saved:1}],total_lessons_completed:0,understanding:"not_assessed"});
+ const view=render(<QueryClientProvider client={new QueryClient({defaultOptions:{queries:{retry:false,gcTime:0}}})}><SharedJourneyPage/></QueryClientProvider>);
+ expect(await screen.findByText("2 slide candidates saved privately")).toBeVisible();expect(screen.getByText("1 transcript version saved privately")).toBeVisible();expect(view.container.querySelectorAll(".achievement-timeline>li")).toHaveLength(1);expect(screen.queryByRole("link",{name:/private collection/i})).not.toBeInTheDocument();expect(screen.queryByRole("img")).not.toBeInTheDocument();expect(screen.queryByRole("button")).not.toBeInTheDocument();
+});

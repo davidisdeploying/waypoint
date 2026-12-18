@@ -1,0 +1,289 @@
+{
+  "id": "net-n10-009-2-4-v2",
+  "lesson_id": "net-n10-009-2-4",
+  "title": "Plan physical installations safely — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "2.4 Plan physical installations safely",
+      "prompt": "What is the main purpose of a UPS during a short utility interruption?",
+      "options": [
+        "Assign DHCP leases",
+        "Provide temporary power and time for an orderly response",
+        "Replace every surge protector permanently",
+        "Increase network throughput"
+      ],
+      "correct": 1,
+      "explanation": "A UPS provides temporary power during an interruption; runtime depends on load and capacity.",
+      "source_references": {
+        "objective": "2.4",
+        "video_ids": [
+          "7NLsuBIvVVA",
+          "Ok0XpAzwCVQ",
+          "v7AIXZi7pyA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "2.4 Plan physical installations safely",
+      "prompt": "In a hot-aisle/cold-aisle layout, which equipment faces should normally meet in the cold aisle?",
+      "options": [
+        "Exhaust faces",
+        "Air intake faces",
+        "Only power-supply labels",
+        "Only cable connectors"
+      ],
+      "correct": 1,
+      "explanation": "Cold aisles supply cool air to equipment intakes; hot aisles collect exhaust.",
+      "source_references": {
+        "objective": "2.4",
+        "video_ids": [
+          "7NLsuBIvVVA",
+          "Ok0XpAzwCVQ",
+          "v7AIXZi7pyA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "2.4 Plan physical installations safely",
+      "prompt": "A building has one main network distribution room and smaller distribution rooms on other floors. Which labels best fit those roles?",
+      "options": [
+        "MDF for the main point and IDFs for the intermediate rooms",
+        "IDF for the main point and MDF for every floor",
+        "MDF for every endpoint desk and IDF only for the ISP",
+        "Patch panel for the core role and UPS for the floor role"
+      ],
+      "correct": 0,
+      "explanation": "MDF and IDF name distribution roles in physical network installation. The other terms describe addressing, radio identity or network services.",
+      "source_references": {
+        "objective": "2.4",
+        "video_ids": [
+          "7NLsuBIvVVA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec7",
+            "heading": "MDF and IDF Wiring Closets"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "2.4 Plan physical installations safely",
+      "prompt": "An employee moves desks. Why does terminating permanent runs at a patch panel simplify the change?",
+      "options": [
+        "The passive panel automatically reassigns the employee’s VLAN",
+        "Equipment connections can be repatched without replacing the permanent desk cabling",
+        "The panel replaces the need for permanent horizontal cabling",
+        "The panel routes between the old and new desk’s IP subnets"
+      ],
+      "correct": 1,
+      "explanation": "The panel provides an accessible termination and patching point. It is not a routing or addressing service and does not waive media specifications.",
+      "source_references": {
+        "objective": "2.4",
+        "video_ids": [
+          "7NLsuBIvVVA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec4",
+            "heading": "Patch Panels"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "2.4 Plan physical installations safely",
+      "prompt": "A new device requires 2U of rack height. What height does that represent?",
+      "options": [
+        "1.75 inches",
+        "2 inches",
+        "3.5 inches",
+        "19 inches"
+      ],
+      "correct": 2,
+      "explanation": "One rack unit is 1.75 inches, so 2U is 3.5 inches. The common 19-inch figure describes rack width rather than 2U height.",
+      "source_references": {
+        "objective": "2.4",
+        "video_ids": [
+          "7NLsuBIvVVA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec8",
+            "heading": "Rack Size"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "2.4 Plan physical installations safely",
+      "prompt": "A fiber distribution panel includes a large service loop. Why should the installer avoid tightly bending the stored fiber?",
+      "options": [
+        "Tight bends automatically increase the light’s speed",
+        "Bending fiber changes its connector into an RJ-45 plug",
+        "Every fiber cable must be folded sharply to enable full duplex",
+        "Exceeding the fiber’s bend limitations can damage or impair the optical path"
+      ],
+      "correct": 3,
+      "explanation": "The video shows generous loops to respect fiber bend limitations and preserve the optical path. Bend geometry is a physical media consideration, not a connector conversion or duplex setting.",
+      "source_references": {
+        "objective": "2.4",
+        "video_ids": [
+          "7NLsuBIvVVA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec5",
+            "heading": "Fiber Distribution Panels"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "2.4 Plan physical installations safely",
+      "prompt": "A UPS has enough output capacity for a rack, but its battery runtime is shorter than the planned safe shutdown. What is the concern?",
+      "options": [
+        "Adequate power capacity alone does not guarantee adequate backup duration",
+        "The UPS will provide unlimited runtime because its wattage is sufficient",
+        "A passive PDU automatically supplies the missing battery runtime",
+        "The subnet mask determines when the UPS battery runs out"
+      ],
+      "correct": 0,
+      "explanation": "Capacity and runtime are different selection considerations. A UPS must both support the load and provide enough time for the intended continuity or orderly shutdown.",
+      "source_references": {
+        "objective": "2.4",
+        "video_ids": [
+          "Ok0XpAzwCVQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec2",
+            "heading": "Using Uninterruptible Power Supplies"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "2.4 Plan physical installations safely",
+      "prompt": "An administrator needs a rack power device that distributes power and supports remote outlet control. Which device described in the video fits?",
+      "options": [
+        "A UPS described only as providing battery runtime",
+        "A managed PDU",
+        "An ordinary surge strip with no management interface",
+        "A passive rack cable-management panel"
+      ],
+      "correct": 1,
+      "explanation": "A managed PDU distributes power and can expose remote outlet-management functions. A networking switch forwards data and is not inherently a remotely controlled power strip.",
+      "source_references": {
+        "objective": "2.4",
+        "video_ids": [
+          "Ok0XpAzwCVQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec3",
+            "heading": "Beyond the UPS"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "2.4 Plan physical installations safely",
+      "prompt": "The humidity in a server room is extremely low. Which equipment risk becomes more concerning?",
+      "options": [
+        "Condensation caused by excess moisture",
+        "A rise in circuit amperage caused solely by dry air",
+        "Electrostatic discharge",
+        "A guaranteed increase in cable attenuation regardless of cable condition"
+      ],
+      "correct": 2,
+      "explanation": "Very dry conditions increase static-discharge risk. Humidity control is an environmental concern, separate from logical packet fields.",
+      "source_references": {
+        "objective": "2.4",
+        "video_ids": [
+          "v7AIXZi7pyA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec4",
+            "heading": "Environmental Factors"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "2.4 Plan physical installations safely",
+      "prompt": "Why should data-center fire suppression be designed for the electrical equipment and occupied facility rather than chosen as an ordinary office afterthought?",
+      "options": [
+        "Any ordinary office water extinguisher is automatically suitable for energized equipment",
+        "Fire suppression makes temperature and smoke monitoring unnecessary",
+        "A locked rack is sufficient fire suppression without an engineered system",
+        "The method must protect equipment and account for the facility’s safety requirements"
+      ],
+      "correct": 3,
+      "explanation": "The video treats fire protection as an engineered facility system. It must account for people, electrical equipment and the environment; neither doors nor the absence of alarms is a substitute.",
+      "source_references": {
+        "objective": "2.4",
+        "video_ids": [
+          "v7AIXZi7pyA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec4",
+            "heading": "Environmental Factors"
+          }
+        ]
+      }
+    }
+  ]
+}

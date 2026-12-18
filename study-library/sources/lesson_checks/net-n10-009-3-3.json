@@ -1,0 +1,287 @@
+{
+  "id": "net-n10-009-3-3-v2",
+  "lesson_id": "net-n10-009-3-3",
+  "title": "Separate recovery time from acceptable data loss — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "3.3 Separate recovery time from acceptable data loss",
+      "prompt": "A business can tolerate losing at most fifteen minutes of data. Which objective describes that tolerance?",
+      "options": [
+        "RTO",
+        "RPO",
+        "MTU",
+        "TTL"
+      ],
+      "correct": 1,
+      "explanation": "Recovery point objective describes the acceptable data-loss window.",
+      "source_references": {
+        "objective": "3.3",
+        "video_ids": [
+          "NaXMohP4-vU",
+          "dsvNPjK0ihM"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0030"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "3.3 Separate recovery time from acceptable data loss",
+      "prompt": "A service must be restored within four hours. Which objective expresses that goal?",
+      "options": [
+        "RPO",
+        "A VLAN ID",
+        "RTO",
+        "A subnet mask"
+      ],
+      "correct": 2,
+      "explanation": "Recovery time objective describes the target time to restore service.",
+      "source_references": {
+        "objective": "3.3",
+        "video_ids": [
+          "NaXMohP4-vU",
+          "dsvNPjK0ihM"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0030"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "3.3 Separate recovery time from acceptable data loss",
+      "prompt": "A service must be restored within 90 minutes, while losing at most ten minutes of recent updates. Which statement assigns the objectives correctly?",
+      "options": [
+        "RTO is 90 minutes and RPO is ten minutes",
+        "RTO is ten minutes and RPO is 90 minutes",
+        "RTO is the predicted interval between hardware failures",
+        "RPO is the time required to install replacement equipment"
+      ],
+      "correct": 0,
+      "explanation": "RTO limits restoration time; RPO limits the acceptable age or loss window of recovered data. They describe different parts of recovery.",
+      "source_references": {
+        "objective": "3.3",
+        "video_ids": [
+          "NaXMohP4-vU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec17",
+            "heading": "High-Availability Approaches and Recovery Concepts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "3.3 Separate recovery time from acceptable data loss",
+      "prompt": "A company reserves an alternate building with basic facilities but must deliver servers and restore data after a disaster. Which site is closest?",
+      "options": [
+        "A hot site with current replicated services ready to run",
+        "A cold site",
+        "An active-active cluster already carrying production traffic",
+        "A fully synchronized standby instance at the primary facility"
+      ],
+      "correct": 1,
+      "explanation": "A cold site requires substantial equipment and restoration work. A hot site is much more prepared for rapid service restoration.",
+      "source_references": {
+        "objective": "3.3",
+        "video_ids": [
+          "NaXMohP4-vU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec16",
+            "heading": "Cold, Warm, Hot, and Cloud Sites"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "3.3 Separate recovery time from acceptable data loss",
+      "prompt": "An alternate facility has equipment and some preparation but still needs work and current data before taking over. Which description fits?",
+      "options": [
+        "A cold site with facilities but no installed systems",
+        "A hot site with all required services and data already ready",
+        "A warm site",
+        "An active production site needing no recovery preparation"
+      ],
+      "correct": 2,
+      "explanation": "A warm site is between minimal cold-site readiness and a fully prepared hot site. It still requires activation and recovery work.",
+      "source_references": {
+        "objective": "3.3",
+        "video_ids": [
+          "NaXMohP4-vU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec16",
+            "heading": "Cold, Warm, Hot, and Cloud Sites"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "3.3 Separate recovery time from acceptable data loss",
+      "prompt": "A backup completed successfully last night. What additional evidence most directly demonstrates that it can support recovery?",
+      "options": [
+        "A successful copy job with no attempt to read the backup",
+        "A configured retention policy that has never been tested",
+        "A storage-capacity report without a recovery check",
+        "A successful restore validation of the required data or service"
+      ],
+      "correct": 3,
+      "explanation": "Backup success reports show that a backup job ran; a restore validation checks that the protected information can actually be recovered.",
+      "source_references": {
+        "objective": "3.3",
+        "video_ids": [
+          "NaXMohP4-vU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec15",
+            "heading": "Backup Best Practices"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "3.3 Separate recovery time from acceptable data loss",
+      "prompt": "A purchasing comparison lists predicted time between equipment failures. Which metric is being compared?",
+      "options": [
+        "MTBF",
+        "RPO",
+        "RTO",
+        "MTTR"
+      ],
+      "correct": 0,
+      "explanation": "Mean time between failures describes expected reliability between failures. RTO and RPO are recovery objectives; jitter concerns variable packet timing.",
+      "source_references": {
+        "objective": "3.3",
+        "video_ids": [
+          "NaXMohP4-vU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec17",
+            "heading": "High-Availability Approaches and Recovery Concepts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "3.3 Separate recovery time from acceptable data loss",
+      "prompt": "Two firewalls are installed, but only one forwards normal traffic while the other waits ready. Which arrangement is this?",
+      "options": [
+        "Active-active",
+        "Active-passive",
+        "A cold recovery site",
+        "A client-to-site tunnel"
+      ],
+      "correct": 1,
+      "explanation": "An active-passive pair has a normally active unit and a standby. Active-active normally uses both units to handle traffic.",
+      "source_references": {
+        "objective": "3.3",
+        "video_ids": [
+          "dsvNPjK0ihM"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec18",
+            "heading": "Active-Active Versus Active-Passive"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "3.3 Separate recovery time from acceptable data loss",
+      "prompt": "A standby firewall has the right rules but lacks current session state. Why might takeover still disrupt users?",
+      "options": [
+        "Matching rules automatically reproduce every live session",
+        "Session state and static policy are the same information",
+        "Existing sessions may not continue correctly without relevant synchronized state",
+        "Standby state never matters while the primary is healthy"
+      ],
+      "correct": 2,
+      "explanation": "Configuration and live state are different. Stateful continuity may require current session information as well as matching policy.",
+      "source_references": {
+        "objective": "3.3",
+        "video_ids": [
+          "dsvNPjK0ihM"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec18",
+            "heading": "Active-Active Versus Active-Passive"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "3.3 Separate recovery time from acceptable data loss",
+      "prompt": "Hosts keep one configured gateway address even when a router fails and another takes over. What concept supports that continuity?",
+      "options": [
+        "A longer DHCP lease without gateway redundancy",
+        "A second physical router with no shared gateway coordination",
+        "A DNS alias pointing at the first router only",
+        "First-hop redundancy through a shared virtual gateway"
+      ],
+      "correct": 3,
+      "explanation": "First-hop redundancy presents a continuing gateway while participating routers change roles. Lease length and DNS record types do not perform gateway failover.",
+      "source_references": {
+        "objective": "3.3",
+        "video_ids": [
+          "dsvNPjK0ihM"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec18",
+            "heading": "First Hop Redundancy Protocol (FHRP)"
+          }
+        ]
+      }
+    }
+  ]
+}

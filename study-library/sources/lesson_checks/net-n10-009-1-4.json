@@ -1,0 +1,291 @@
+{
+  "id": "net-n10-009-1-4-v2",
+  "lesson_id": "net-n10-009-1-4",
+  "title": "Explain ports, protocols and traffic types — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "1.4 Explain ports, protocols and traffic types",
+      "prompt": "Which default destination port is commonly associated with HTTPS?",
+      "options": [
+        "22",
+        "53",
+        "443",
+        "3389"
+      ],
+      "correct": 2,
+      "explanation": "HTTPS commonly uses port 443.",
+      "source_references": {
+        "objective": "1.4",
+        "video_ids": [
+          "ueth6WvFVMU",
+          "jX1pobYmZdE",
+          "5BahWbszVAY",
+          "9Vx-awO6qfc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "1.4 Explain ports, protocols and traffic types",
+      "prompt": "Which description best matches UDP?",
+      "options": [
+        "It always performs a three-way handshake",
+        "It guarantees delivery by retransmitting every lost packet",
+        "It is connectionless and does not itself guarantee delivery",
+        "It can carry only DNS traffic"
+      ],
+      "correct": 2,
+      "explanation": "UDP provides connectionless transport without TCP-style delivery guarantees.",
+      "source_references": {
+        "objective": "1.4",
+        "video_ids": [
+          "ueth6WvFVMU",
+          "jX1pobYmZdE",
+          "5BahWbszVAY",
+          "9Vx-awO6qfc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "1.4 Explain ports, protocols and traffic types",
+      "prompt": "A transport protocol acknowledges received data and can recover from missing transmissions. Which protocol is described?",
+      "options": [
+        "TCP",
+        "UDP",
+        "ICMP",
+        "GRE"
+      ],
+      "correct": 0,
+      "explanation": "TCP provides transport acknowledgments and recovery. UDP does not supply those delivery mechanisms itself; ICMP and GRE serve other network functions.",
+      "source_references": {
+        "objective": "1.4",
+        "video_ids": [
+          "ueth6WvFVMU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev2sec7",
+            "heading": "Transmission Control Protocol"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "1.4 Explain ports, protocols and traffic types",
+      "prompt": "A service is moved from its standard port to a custom port without any other configuration change. What should the administrator conclude about its confidentiality?",
+      "options": [
+        "A nonstandard port automatically encrypts the payload",
+        "Changing the port alone does not add encryption",
+        "The IP layer encrypts any service using a high port",
+        "TCP ports above 1023 always provide stronger confidentiality"
+      ],
+      "correct": 1,
+      "explanation": "A port identifies an application endpoint. Moving the service to another port does not by itself change the protocol’s encryption or protect its payload.",
+      "source_references": {
+        "objective": "1.4",
+        "video_ids": [
+          "ueth6WvFVMU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev3sec4",
+            "heading": "Transport Layer (Layer 4)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "1.4 Explain ports, protocols and traffic types",
+      "prompt": "A service allows encrypted remote command-line administration using its standard TCP port. Which pairing is appropriate?",
+      "options": [
+        "Telnet — TCP 23",
+        "HTTPS — TCP 443",
+        "SSH — TCP 22",
+        "SNMP — UDP 161"
+      ],
+      "correct": 2,
+      "explanation": "SSH commonly uses TCP 22 and protects remote administration. Telnet is not the encrypted substitute, and the other pairings mismatch their usual service ports.",
+      "source_references": {
+        "objective": "1.4",
+        "video_ids": [
+          "jX1pobYmZdE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev2sec14",
+            "heading": "Secure Shell (SSH)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "1.4 Explain ports, protocols and traffic types",
+      "prompt": "A mail system needs its standard SMTP server-to-server delivery port opened. Which destination port is the usual match?",
+      "options": [
+        "TCP 110",
+        "TCP 143",
+        "UDP 53",
+        "TCP 25"
+      ],
+      "correct": 3,
+      "explanation": "SMTP commonly uses TCP 25 for server-to-server mail delivery. POP3 and IMAP retrieve mail, while DNS resolves names.",
+      "source_references": {
+        "objective": "1.4",
+        "video_ids": [
+          "jX1pobYmZdE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev2sec16",
+            "heading": "Simple Mail Transfer Protocol (SMTP)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "1.4 Explain ports, protocols and traffic types",
+      "prompt": "A workstation needs to resolve a hostname using the usual DNS service port. Which number belongs in that service configuration?",
+      "options": [
+        "53",
+        "22",
+        "161",
+        "445"
+      ],
+      "correct": 0,
+      "explanation": "DNS uses port 53. The alternatives are conventionally associated with SSH, SNMP and SMB rather than hostname resolution.",
+      "source_references": {
+        "objective": "1.4",
+        "video_ids": [
+          "jX1pobYmZdE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev2sec17",
+            "heading": "Domain Name System (DNS)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "1.4 Explain ports, protocols and traffic types",
+      "prompt": "A diagnostic tool receives an IP error message rather than an application reply. Which protocol commonly carries this type of control information?",
+      "options": [
+        "FTP",
+        "ICMP",
+        "SMB",
+        "LDAP"
+      ],
+      "correct": 1,
+      "explanation": "ICMP communicates network control and diagnostic information. File transfer, file sharing and directory access protocols serve application purposes.",
+      "source_references": {
+        "objective": "1.4",
+        "video_ids": [
+          "5BahWbszVAY"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev2sec9",
+            "heading": "Internet Control Message Protocol"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "1.4 Explain ports, protocols and traffic types",
+      "prompt": "A designer creates a GRE tunnel and assumes the payload is now encrypted. What is the best correction?",
+      "options": [
+        "GRE always enables IPsec encryption automatically",
+        "A GRE tunnel is encrypted whenever its outer address is private",
+        "GRE encapsulation alone does not provide encryption",
+        "GRE and IPsec are two names for exactly the same mechanism"
+      ],
+      "correct": 2,
+      "explanation": "GRE supplies tunneling encapsulation, not encryption by itself. A separate security mechanism is needed when confidentiality is required.",
+      "source_references": {
+        "objective": "1.4",
+        "video_ids": [
+          "5BahWbszVAY"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev2sec11",
+            "heading": "Generic Routing Encapsulation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "1.4 Explain ports, protocols and traffic types",
+      "prompt": "A stream is addressed to a selected group of receivers rather than every local host. Which delivery pattern is this?",
+      "options": [
+        "Broadcast",
+        "Unicast",
+        "Anycast",
+        "Multicast"
+      ],
+      "correct": 3,
+      "explanation": "Multicast targets group members. Broadcast reaches the local broadcast domain, unicast one destination, and anycast one suitable instance of a shared address.",
+      "source_references": {
+        "objective": "1.4",
+        "video_ids": [
+          "9Vx-awO6qfc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev3sec18",
+            "heading": "Multicast"
+          }
+        ]
+      }
+    }
+  ]
+}

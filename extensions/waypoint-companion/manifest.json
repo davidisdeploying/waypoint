@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Waypoint Companion",
+  "description": "Private study visits, slide candidates and available transcripts for your Waypoint workspace.",
+  "version": "1.2.3",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "tabCapture", "offscreen", "storage", "idle", "alarms", "sidePanel"],
+  "host_permissions": ["https://skillbuilder.aws/*", "https://www.youtube.com/*", "https://waypoint.example.com/*"],
+  "background": {"service_worker": "worker.js", "type": "module"},
+  "action": {"default_title": "Waypoint Companion — start on this study video"},
+  "side_panel": {"default_path": "panel.html"},
+  "content_scripts": [
+    {"matches": ["https://skillbuilder.aws/*"], "js": ["observer.js"], "run_at": "document_idle"},
+    {"matches": ["https://www.youtube.com/*"], "js": ["youtube.js"], "run_at": "document_idle"},
+    {"matches": ["https://waypoint.example.com/*"], "js": ["bridge.js"], "run_at": "document_idle"}
+  ],
+  "commands": {"capture-slide": {"suggested_key": {"default": "Ctrl+Shift+Y", "mac": "Command+Shift+Y"}, "description": "Capture the current Skill Builder slide"}},
+  "content_security_policy": {"extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self'; media-src 'self' blob:"}
+}

@@ -1,0 +1,291 @@
+{
+  "id": "net-n10-009-5-5-v2",
+  "lesson_id": "net-n10-009-5-5",
+  "title": "Pick tools that answer specific questions — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "5.5 Pick tools that answer specific questions",
+      "prompt": "Which command is designed to query DNS records?",
+      "options": [
+        "dig",
+        "A cable crimper",
+        "show power",
+        "A tone probe"
+      ],
+      "correct": 0,
+      "explanation": "dig queries DNS servers and records; it is more specific than a generic IP reachability test.",
+      "source_references": {
+        "objective": "5.5",
+        "video_ids": [
+          "b81_GeoN12I",
+          "iYojIK1173k",
+          "ytcAqNxkI9I",
+          "3-KakmVmEpo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0036"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "5.5 Pick tools that answer specific questions",
+      "prompt": "How can you inspect traffic crossing a switched link without treating every switch port as a shared hub?",
+      "options": [
+        "Configure an appropriate mirror/SPAN port or use a network tap",
+        "Only rename the VLAN",
+        "Only clear the browser cache",
+        "Replace DNS with a longer lease"
+      ],
+      "correct": 0,
+      "explanation": "Port mirroring or a network tap can provide traffic visibility for packet analysis.",
+      "source_references": {
+        "objective": "5.5",
+        "video_ids": [
+          "b81_GeoN12I",
+          "iYojIK1173k",
+          "ytcAqNxkI9I",
+          "3-KakmVmEpo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0036"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "5.5 Pick tools that answer specific questions",
+      "prompt": "A retransmission pattern must be examined at packet level rather than inferred from a summary chart. Which tool is best suited?",
+      "options": [
+        "A protocol analyzer capturing the relevant traffic",
+        "A top-talker chart containing aggregate flow totals only",
+        "A device inventory listing firmware versions",
+        "A physical topology map with no packet trace"
+      ],
+      "correct": 0,
+      "explanation": "A protocol analyzer exposes packet fields and timing. Flow summaries and physical documentation cannot provide every packet’s detail.",
+      "source_references": {
+        "objective": "5.5",
+        "video_ids": [
+          "b81_GeoN12I"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec21",
+            "heading": "Protocol Analyzer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "5.5 Pick tools that answer specific questions",
+      "prompt": "An authorized check needs to identify unexpected listening TCP services on a server. Which tool best fits?",
+      "options": [
+        "A packet-independent cable continuity tester",
+        "A port scanner",
+        "A toner and probe for copper identification",
+        "A visual fault locator for fiber breaks"
+      ],
+      "correct": 1,
+      "explanation": "A port scanner tests for exposed service ports. Finding an open port still does not prove that the application behind it behaves correctly.",
+      "source_references": {
+        "objective": "5.5",
+        "video_ids": [
+          "b81_GeoN12I"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec23",
+            "heading": "Port Scanner"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "5.5 Pick tools that answer specific questions",
+      "prompt": "A switch’s neighboring device and connecting interface must be identified without first logging into that neighbor. Which information source is useful?",
+      "options": [
+        "Only a DHCP lease’s expiration time",
+        "Only a DNS alias for a remote application",
+        "LLDP or CDP neighbor advertisements",
+        "Only an inventory’s purchase-date field"
+      ],
+      "correct": 2,
+      "explanation": "LLDP/CDP can advertise identity and interface details useful for topology discovery. The other records do not describe the direct network neighbor.",
+      "source_references": {
+        "objective": "5.5",
+        "video_ids": [
+          "b81_GeoN12I"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec24",
+            "heading": "LLDP and CDP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "5.5 Pick tools that answer specific questions",
+      "prompt": "A remote destination is unreachable and the technician wants to investigate the intermediate routed path. Which utility is designed for that question?",
+      "options": [
+        "A local ARP cache without hop probes",
+        "A DNS lookup that returns only a destination address",
+        "A cable continuity test on one local patch lead",
+        "Traceroute or tracert"
+      ],
+      "correct": 3,
+      "explanation": "Traceroute probes intermediate hops using increasing TTL or hop limits. Nonresponses may reflect filtering, so the output needs interpretation rather than an automatic failure conclusion.",
+      "source_references": {
+        "objective": "5.5",
+        "video_ids": [
+          "iYojIK1173k"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec30",
+            "heading": "The Trace Route Utility (tracert/traceroute)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "5.5 Pick tools that answer specific questions",
+      "prompt": "A host reaches a server by IP but not by its service name. Which next check most directly examines name resolution?",
+      "options": [
+        "Query the expected name using nslookup or dig",
+        "Inspect only the switch power budget",
+        "Change the DHCP lease interval before querying the name",
+        "Repeat the same IP-based connection without inspecting DNS"
+      ],
+      "correct": 0,
+      "explanation": "A DNS query shows which answer the configured resolver returns. Power and display changes do not test the name-to-address mapping.",
+      "source_references": {
+        "objective": "5.5",
+        "video_ids": [
+          "iYojIK1173k"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec36",
+            "heading": "nslookup"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "5.5 Pick tools that answer specific questions",
+      "prompt": "A technician needs to see which local TCP sessions are established and which services are listening. Which output is relevant?",
+      "options": [
+        "A DNS cache table only",
+        "Netstat connection and listener information",
+        "An ARP table of IP-to-MAC mappings only",
+        "An LLDP neighbor table only"
+      ],
+      "correct": 1,
+      "explanation": "Netstat reports connection and socket state. Physical tracing and radio surveys answer different diagnostic questions.",
+      "source_references": {
+        "objective": "5.5",
+        "video_ids": [
+          "iYojIK1173k"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec33",
+            "heading": "The netstat Command"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "5.5 Pick tools that answer specific questions",
+      "prompt": "A technician must find one unlabelled copper cable within a bundle before testing its wiring. Which tool pair helps locate it?",
+      "options": [
+        "A protocol analyzer inspecting application headers",
+        "An optical power meter measuring fiber receive level",
+        "A tone generator and inductive probe",
+        "A DNS lookup comparing name records"
+      ],
+      "correct": 2,
+      "explanation": "A toner applies an identifiable signal and the probe detects the relevant copper cable. A cable tester can then check wiring; the other pairs do not trace it.",
+      "source_references": {
+        "objective": "5.5",
+        "video_ids": [
+          "ytcAqNxkI9I"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec16",
+            "heading": "Toner"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "5.5 Pick tools that answer specific questions",
+      "prompt": "A host’s MAC address is known and the technician needs to find which switch port learned it. Which device state should be inspected?",
+      "options": [
+        "The router’s default route alone",
+        "The DNS resolver cache alone",
+        "The DHCP lease-duration setting alone",
+        "The MAC-address forwarding table"
+      ],
+      "correct": 3,
+      "explanation": "The switch MAC table associates learned source addresses with ports. Routing and DNS timer data do not provide that Layer-2 port mapping.",
+      "source_references": {
+        "objective": "5.5",
+        "video_ids": [
+          "3-KakmVmEpo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec41",
+            "heading": "Basic Networking Device Commands"
+          }
+        ]
+      }
+    }
+  ]
+}

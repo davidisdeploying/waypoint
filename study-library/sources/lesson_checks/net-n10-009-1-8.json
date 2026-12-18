@@ -1,0 +1,293 @@
+{
+  "id": "net-n10-009-1-8-v2",
+  "lesson_id": "net-n10-009-1-8",
+  "title": "Connect modern networking ideas to real use cases — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "1.8 Connect modern networking ideas to real use cases",
+      "prompt": "What is a useful benefit of infrastructure as code?",
+      "options": [
+        "It eliminates every configuration error",
+        "It makes infrastructure definitions repeatable and reviewable in version control",
+        "It removes the need for access control",
+        "It makes all network traffic public"
+      ],
+      "correct": 1,
+      "explanation": "Versioned definitions support repeatability, change review and drift investigation; they do not guarantee correctness.",
+      "source_references": {
+        "objective": "1.8",
+        "video_ids": [
+          "A6tPNGEfOzc",
+          "eBhqN6d6lRU",
+          "jlMwWL4yalM",
+          "n6jIaKWixF4",
+          "CpLznUxkzg8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0022"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "1.8 Connect modern networking ideas to real use cases",
+      "prompt": "Why is VXLAN useful in large virtualized networks?",
+      "options": [
+        "It replaces IP routing with a power cable",
+        "It provides an overlay with a larger segmentation space than traditional VLAN identifiers",
+        "It disables all segmentation",
+        "It is a DNS record type"
+      ],
+      "correct": 1,
+      "explanation": "VXLAN creates an overlay and uses virtual network identifiers for scalable segmentation.",
+      "source_references": {
+        "objective": "1.8",
+        "video_ids": [
+          "A6tPNGEfOzc",
+          "eBhqN6d6lRU",
+          "jlMwWL4yalM",
+          "n6jIaKWixF4",
+          "CpLznUxkzg8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0022"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "1.8 Connect modern networking ideas to real use cases",
+      "prompt": "An SDN design separates the act of forwarding packets from the logic that decides where they go. Which plane performs forwarding?",
+      "options": [
+        "Data/infrastructure plane",
+        "Control plane",
+        "Management plane",
+        "Application policy interface"
+      ],
+      "correct": 0,
+      "explanation": "The data or infrastructure plane forwards traffic. The control plane supplies decisions, while the management plane provides administration.",
+      "source_references": {
+        "objective": "1.8",
+        "video_ids": [
+          "A6tPNGEfOzc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev3sec11",
+            "heading": "Infrastructure Layer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "1.8 Connect modern networking ideas to real use cases",
+      "prompt": "An administrator signs in to configure and monitor a switch. Which plane describes that administrative interaction?",
+      "options": [
+        "Control-plane route calculation",
+        "Management plane",
+        "Data-plane packet forwarding",
+        "VXLAN tunnel encapsulation"
+      ],
+      "correct": 1,
+      "explanation": "The management plane supports administration and configuration. Forwarding user traffic is a separate responsibility.",
+      "source_references": {
+        "objective": "1.8",
+        "video_ids": [
+          "A6tPNGEfOzc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev3sec12",
+            "heading": "Management Plane"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "1.8 Connect modern networking ideas to real use cases",
+      "prompt": "Two virtual machines need an Ethernet overlay across an existing routed IP network. Which technology fits?",
+      "options": [
+        "An unencapsulated access VLAN limited to one local switch",
+        "A DHCP relay forwarding address requests",
+        "VXLAN",
+        "A NAT rule translating only the source IP address"
+      ],
+      "correct": 2,
+      "explanation": "VXLAN encapsulates Ethernet traffic over an IP underlay. DHCP relay and console access do not create that overlay.",
+      "source_references": {
+        "objective": "1.8",
+        "video_ids": [
+          "eBhqN6d6lRU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec16",
+            "heading": "Virtual Extensible Local-Area Network (VXLAN)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "1.8 Connect modern networking ideas to real use cases",
+      "prompt": "A VXLAN tunnel endpoint must identify which logical overlay network a frame belongs to. Which value is relevant?",
+      "options": [
+        "An 802.1Q VLAN identifier alone in the outer IP header",
+        "The outer packet’s IP TTL",
+        "The client’s temporary TCP source port",
+        "VNI"
+      ],
+      "correct": 3,
+      "explanation": "The VXLAN Network Identifier identifies the overlay network. Physical rack measurements and cable categories do not identify a VXLAN segment.",
+      "source_references": {
+        "objective": "1.8",
+        "video_ids": [
+          "eBhqN6d6lRU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec16",
+            "heading": "Virtual Extensible Local-Area Network (VXLAN)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "1.8 Connect modern networking ideas to real use cases",
+      "prompt": "A device is connected inside the office. Under zero trust, what follows from that location alone?",
+      "options": [
+        "It should not receive implicit trust solely because it is internal",
+        "It can bypass authentication because it is internal",
+        "It should receive broad permissions once it joins the LAN",
+        "Its internal IP address alone proves its identity"
+      ],
+      "correct": 0,
+      "explanation": "Zero trust evaluates access instead of treating internal location as sufficient trust. Authentication and least-privilege authorization still apply.",
+      "source_references": {
+        "objective": "1.8",
+        "video_ids": [
+          "jlMwWL4yalM"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec17",
+            "heading": "Zero Trust Architecture (ZTA)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "1.8 Connect modern networking ideas to real use cases",
+      "prompt": "Two engineers change the same line of an infrastructure definition on separate branches. What should happen before the proposed changes are combined?",
+      "options": [
+        "Silently keep both contradictory values on the same line",
+        "Review and resolve the merge conflict",
+        "Deploy both branches independently to the same device at the same time",
+        "Discard version history so no conflict is visible"
+      ],
+      "correct": 1,
+      "explanation": "Version control exposes conflicting edits so they can be reviewed and resolved before merging. It does not automatically make contradictory intended states compatible.",
+      "source_references": {
+        "objective": "1.8",
+        "video_ids": [
+          "n6jIaKWixF4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec19",
+            "heading": "Infrastructure as Code (IaC)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "1.8 Connect modern networking ideas to real use cases",
+      "prompt": "Which compressed text correctly represents 2001:0db8:0000:0000:0000:0000:0000:0042?",
+      "options": [
+        "2001::db8::42",
+        "2001:db8:42",
+        "2001:db8::42",
+        "2001:db8::4200"
+      ],
+      "correct": 2,
+      "explanation": "Leading zeros may be removed and one contiguous zero run compressed with ::. Two double colons are ambiguous; changing 0042 to 4200 changes the value.",
+      "source_references": {
+        "objective": "1.8",
+        "video_ids": [
+          "CpLznUxkzg8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev3sec15",
+            "heading": "Identifying IPv6 Addresses"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "1.8 Connect modern networking ideas to real use cases",
+      "prompt": "A host operates IPv4 and IPv6 at the same time while services migrate. Which transition approach is this?",
+      "options": [
+        "NAT64 translation between protocol versions",
+        "An IPv6-over-IPv4 tunnel",
+        "IPv6 address-text compression",
+        "Dual stack"
+      ],
+      "correct": 3,
+      "explanation": "Dual stack keeps both protocol stacks available concurrently. It is different from compressing IPv6 notation or carrying one protocol in a tunnel.",
+      "source_references": {
+        "objective": "1.8",
+        "video_ids": [
+          "CpLznUxkzg8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev3sec22",
+            "heading": "Compatibility Requirements"
+          }
+        ]
+      }
+    }
+  ]
+}

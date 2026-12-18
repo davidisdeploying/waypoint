@@ -1,0 +1,287 @@
+{
+  "id": "net-n10-009-1-2-v2",
+  "lesson_id": "net-n10-009-1-2",
+  "title": "Choose the right network component — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "1.2 Choose the right network component",
+      "prompt": "Which device primarily distributes client requests across several application servers?",
+      "options": [
+        "Load balancer",
+        "Cable tester",
+        "Wireless antenna",
+        "Patch panel"
+      ],
+      "correct": 0,
+      "explanation": "A load balancer distributes requests across available targets.",
+      "source_references": {
+        "objective": "1.2",
+        "video_ids": [
+          "iqjj4ZSPV08",
+          "9uDpWfMbAdQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "1.2 Choose the right network component",
+      "prompt": "Which distinction between IDS and IPS is most useful?",
+      "options": [
+        "An IDS always encrypts traffic",
+        "An IPS cannot inspect traffic",
+        "An IDS alerts on suspicious activity; an inline IPS can block it",
+        "They are both passive cable connectors"
+      ],
+      "correct": 2,
+      "explanation": "An IDS detects and reports. An IPS can take preventive action in the traffic path.",
+      "source_references": {
+        "objective": "1.2",
+        "video_ids": [
+          "iqjj4ZSPV08",
+          "9uDpWfMbAdQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "1.2 Choose the right network component",
+      "prompt": "A laptop on one IP subnet needs to reach a server on another. Which network function is required between them?",
+      "options": [
+        "Routing",
+        "Layer 2 switching without any routing capability",
+        "Repeating the physical signal between cable segments",
+        "Resolving the destination’s hostname only"
+      ],
+      "correct": 0,
+      "explanation": "A router forwards between IP networks using destination IP information. A patch panel or storage service does not perform that next-hop function.",
+      "source_references": {
+        "objective": "1.2",
+        "video_ids": [
+          "iqjj4ZSPV08"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec1",
+            "heading": "Router"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "1.2 Choose the right network component",
+      "prompt": "A company wants one place to manage configurations for hundreds of compatible access points. Which component best fits?",
+      "options": [
+        "A standalone autonomous AP configured independently",
+        "Wireless LAN controller",
+        "A proxy server managing browser requests",
+        "An IDS monitoring copies of wireless traffic"
+      ],
+      "correct": 1,
+      "explanation": "A wireless LAN controller centralizes management of compatible access points. Passive panels and storage networks serve different purposes.",
+      "source_references": {
+        "objective": "1.2",
+        "video_ids": [
+          "iqjj4ZSPV08"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec10",
+            "heading": "Wireless LAN Controller"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "1.2 Choose the right network component",
+      "prompt": "An application expects a block device rather than a shared folder. Which storage approach most closely matches?",
+      "options": [
+        "A NAS shared folder",
+        "An HTTP content cache",
+        "SAN",
+        "An SMB file share"
+      ],
+      "correct": 2,
+      "explanation": "A SAN exposes block-oriented storage, while NAS supplies file-level access. Proxy caches and wireless management are not substitutes for that block interface.",
+      "source_references": {
+        "objective": "1.2",
+        "video_ids": [
+          "iqjj4ZSPV08"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec8",
+            "heading": "Storage-Area Networks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "1.2 Choose the right network component",
+      "prompt": "A browser sends its web requests to an intermediary that fetches the content and may cache it. Which role is described?",
+      "options": [
+        "A router selecting an IP next hop without proxying",
+        "A switch forwarding a frame without making a web request",
+        "A DNS server resolving a hostname without fetching the page",
+        "Proxy server"
+      ],
+      "correct": 3,
+      "explanation": "The proxy makes requests on the client’s behalf and can cache or control access. Merely forwarding packets or terminating cabling is a different role.",
+      "source_references": {
+        "objective": "1.2",
+        "video_ids": [
+          "iqjj4ZSPV08"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec6",
+            "heading": "Proxy Server"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "1.2 Choose the right network component",
+      "prompt": "Users far from an origin web server need faster access to the same static images. Which service targets that distance problem?",
+      "options": [
+        "Content delivery network",
+        "A NAT gateway rewriting the origin’s source port",
+        "A QoS rule prioritizing the origin’s local management traffic",
+        "A longer DNS cache lifetime without moving any content"
+      ],
+      "correct": 0,
+      "explanation": "A CDN keeps copies of content at distributed locations nearer users. It reduces the need for every request to travel to a distant origin.",
+      "source_references": {
+        "objective": "1.2",
+        "video_ids": [
+          "9uDpWfMbAdQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec11",
+            "heading": "Applications/Content Delivery Network"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "1.2 Choose the right network component",
+      "prompt": "Voice becomes choppy whenever a large file transfer saturates the office link. Which function can prioritize voice traffic?",
+      "options": [
+        "A CDN caching the voice conversation after it ends",
+        "Quality of service",
+        "A DNS update that leaves the traffic queues unchanged",
+        "A NAT rule that changes addresses without changing priority"
+      ],
+      "correct": 1,
+      "explanation": "QoS can classify and prioritize delay-sensitive traffic when capacity is contested. It does not add unlimited bandwidth, but the other changes do not address prioritization.",
+      "source_references": {
+        "objective": "1.2",
+        "video_ids": [
+          "9uDpWfMbAdQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec13",
+            "heading": "Quality of Service"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "1.2 Choose the right network component",
+      "prompt": "A packet keeps circulating through a routing loop. Which field is intended to keep it from circulating indefinitely?",
+      "options": [
+        "The DNS record’s cache TTL",
+        "A TCP receive-window size",
+        "IP time to live",
+        "The local ARP cache timeout"
+      ],
+      "correct": 2,
+      "explanation": "Routers decrement the packet’s IP TTL, eventually causing it to expire. DNS TTL controls cached records rather than how many routers a packet can cross.",
+      "source_references": {
+        "objective": "1.2",
+        "video_ids": [
+          "9uDpWfMbAdQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev2sec14",
+            "heading": "Time To Live (TTL)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "1.2 Choose the right network component",
+      "prompt": "A remote employee needs protected access across the public Internet to private office resources. Which function is most directly relevant?",
+      "options": [
+        "A CDN copy of the private application’s public images",
+        "A DNS alias without transport protection",
+        "A VLAN tag sent across the Internet without a tunnel",
+        "VPN"
+      ],
+      "correct": 3,
+      "explanation": "A VPN provides a protected connection across an untrusted network. Physical labels and storage allocation do not provide that remote-access protection.",
+      "source_references": {
+        "objective": "1.2",
+        "video_ids": [
+          "9uDpWfMbAdQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch04.xhtml",
+            "anchor": "ch04lev3sec4",
+            "heading": "Components of the VPN Connection"
+          }
+        ]
+      }
+    }
+  ]
+}

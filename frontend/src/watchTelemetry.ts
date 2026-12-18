@@ -1,0 +1,54 @@
+import {studyPost} from './api';
+export type PlaybackEvent={eventId:string;sessionId:string;deviceId:string;videoId:string;sequence:number;recordedAt:string;monoMs:number;position:number;rate:number;reason:string;playing:boolean;buffering:boolean;seeking:boolean;visible:boolean;pip:boolean;fullscreen:boolean;[key:string]:unknown};
+const QUEUE='waypoint.network.watch.queue.v1',DEVICE='waypoint.network.watch.device.v1';
+let memoryDevice='',database:Promise<IDBDatabase>|null=null,uploading=false;
+export const uuid=()=>crypto.randomUUID().replaceAll('-','');
+function deviceId(){try{let id=localStorage.getItem(DEVICE);if(!id||!/^[a-f0-9]{32}$/.test(id)){id=uuid();localStorage.setItem(DEVICE,id);}return id;}catch{return memoryDevice||(memoryDevice=uuid());}}
+function deviceInfo(){return{userAgent:navigator.userAgent,platform:navigator.platform,language:navigator.language,timezone:Intl.DateTimeFormat().resolvedOptions().timeZone,viewport:{width:innerWidth,height:innerHeight,pixelRatio:devicePixelRatio},touchPoints:navigator.maxTouchPoints};}
+function fallback(){const raw=localStorage.getItem(QUEUE);return raw?JSON.parse(raw) as PlaybackEvent[]:[];}
+function openDb(){if(!database)database=new Promise<IDBDatabase>((resolve,reject)=>{if(typeof indexedDB==='undefined'){reject(Error('IndexedDB unavailable'));return;}const request=indexedDB.open('waypoint-video-telemetry',1);request.onupgradeneeded=()=>{if(!request.result.objectStoreNames.contains('events'))request.result.createObjectStore('events',{keyPath:'eventId'});};request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error);request.onblocked=()=>reject(Error('Playback storage is blocked'));});return database;}
+async function transact(mode:IDBTransactionMode,action:(s:IDBObjectStore)=>IDBRequest){const db=await openDb();return new Promise<unknown>((resolve,reject)=>{let tx:IDBTransaction;try{tx=db.transaction('events',mode,{durability:'strict'});}catch{tx=db.transaction('events',mode);}const req=action(tx.objectStore('events'));tx.oncomplete=()=>resolve(req.result);tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});}
+export async function queuePlaybackEvent(event:PlaybackEvent){try{await transact('readwrite',s=>s.put(event));}catch{const all=fallback();if(!all.some(e=>e.eventId===event.eventId))all.push(event);localStorage.setItem(QUEUE,JSON.stringify(all));}}
+export async function pendingPlaybackEvents(){
+ let primary:PlaybackEvent[]=[],primaryAvailable=false;
+ try{primary=await transact('readonly',s=>s.getAll()) as PlaybackEvent[];primaryAvailable=true;}catch{}
+ let secondary:PlaybackEvent[]=[];
+ try{secondary=fallback();}catch(error){if(!primaryAvailable)throw error;}
+ const map=new Map([...primary,...secondary].map(e=>[e.eventId,e]));
+ return [...map.values()].sort((a,b)=>a.recordedAt.localeCompare(b.recordedAt)||a.sessionId.localeCompare(b.sessionId)||a.sequence-b.sequence);
+}
+async function removeSaved(ids:string[]){
+ let primaryRemoved=false;
+ try{const db=await openDb();await new Promise<void>((resolve,reject)=>{const tx=db.transaction('events','readwrite');for(const id of ids)tx.objectStore('events').delete(id);tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);});primaryRemoved=true;}catch{}
+ try{const selected=new Set(ids);const remaining=fallback().filter(e=>!selected.has(e.eventId));if(remaining.length)localStorage.setItem(QUEUE,JSON.stringify(remaining));else localStorage.removeItem(QUEUE);}catch(error){if(!primaryRemoved)throw error;}
+}
+function notify(detail:Record<string,unknown>){window.dispatchEvent(new CustomEvent('waypoint-watch-sync',{detail}));}
+export async function flushPlaybackEvents(){if(uploading)return;uploading=true;try{if(!navigator.onLine){notify({pending:(await pendingPlaybackEvents()).length,offline:true});return;}for(let n=0;n<20;n++){const queued=await pendingPlaybackEvents();if(!queued.length){notify({pending:0});return;}const id=queued[0].deviceId;let batch=queued.filter(e=>e.deviceId===id).slice(0,100);while(JSON.stringify(batch).length>40000&&batch.length>1)batch=batch.slice(0,-1);const result=await studyPost<{savedEventIds:string[]}>('network-course/watch-events',{deviceId:id,device:batch[0].deviceInfo??deviceInfo(),events:batch},true);await removeSaved(result.savedEventIds);notify({saved:result.savedEventIds.length,pending:Math.max(0,queued.length-result.savedEventIds.length),syncedAt:new Date().toISOString()});}}catch(error){notify({error:error instanceof Error?error.message:'Playback sync pending',syncPending:true});}finally{uploading=false;}}
+export function startWatchSync(){const run=()=>{void flushPlaybackEvents();};const interval=setInterval(run,5000);window.addEventListener('online',run);window.addEventListener('pageshow',run);run();return()=>{clearInterval(interval);window.removeEventListener('online',run);window.removeEventListener('pageshow',run);};}
+type ExtraVideo=HTMLVideoElement&{webkitPresentationMode?:string;webkitDecodedFrameCount?:number;webkitDroppedFrameCount?:number};
+export function trackVideo(video:HTMLVideoElement,videoId:string,clockOffsetMs:number,onError:(message:string)=>void,workspaceEpoch?:unknown,onBoundary?:(reason:string)=>void){
+ let active=false,session='',sequence=0,buffering=true,lastPresented=0,lastPresentedAt=0,beforeSeek=0,lastWall=Date.now(),lastMono=performance.now(),correction=0,frameRequest=0;
+ const originWall=Date.now()+clockOffsetMs,originMono=performance.now(),id=deviceId();let lastSample=0;let writes=Promise.resolve();
+ const pip=()=>document.pictureInPictureElement===video||(video as ExtraVideo).webkitPresentationMode==='picture-in-picture';
+ const fullscreen=()=>document.fullscreenElement===video||(video as ExtraVideo).webkitPresentationMode==='fullscreen';
+ function capture(reason:string){
+  if(reason==='play'&&!active){active=true;session=uuid();sequence=0;lastPresented=video.currentTime;lastPresentedAt=0;}
+  if(!active)return;const mono=performance.now(),wall=Date.now();const elapsedMono=mono-lastMono,elapsedWall=wall-lastWall;
+  if(elapsedWall-elapsedMono>2000&&(pip()||fullscreen()))correction+=elapsedWall-elapsedMono;
+  lastMono=mono;lastWall=wall;const closing=['pause','ended','finish','pagehide'].includes(reason)||(reason==='visibility'&&document.hidden);const rendered=lastPresentedAt>0&&mono-lastPresentedAt<1500;const pos=rendered?lastPresented:video.currentTime;
+  const event:PlaybackEvent={eventId:uuid(),sessionId:session,deviceId:id,videoId,workspaceEpoch,sequence:sequence++,recordedAt:new Date(originWall+mono-originMono+correction).toISOString(),clientWallMs:wall,monoMs:mono+correction,position:reason==='ended'?video.currentTime:pos,positionBasis:rendered?'presented_frame':'playhead_sampled',rate:video.playbackRate,reason,playing:!video.paused&&!video.ended&&!closing,buffering,seeking:video.seeking,visible:!document.hidden,pip:pip(),fullscreen:fullscreen(),hasFocus:document.hasFocus(),muted:video.muted,volume:video.volume,readyState:video.readyState,networkState:video.networkState};
+  if(reason==='seeking')event.beforeSeekPosition=beforeSeek;
+  if(event.sequence===0)event.deviceInfo=deviceInfo();
+  if(typeof video.getVideoPlaybackQuality==='function'){const q=video.getVideoPlaybackQuality();event.totalFrames=q.totalVideoFrames;event.droppedFrames=q.droppedVideoFrames;}
+  event.buffered=Array.from({length:Math.min(3,video.buffered.length)},(_,i)=>[video.buffered.start(i),video.buffered.end(i)]);
+  writes=writes.then(()=>queuePlaybackEvent(event)).catch(error=>{video.pause();onError(error instanceof Error?error.message:'Playback tracking could not save locally');});
+  if(closing)active=false;if(reason!=='sample')void writes.then(()=>flushPlaybackEvents());
+ }
+ function boundary(reason:string){const wasActive=active;capture(reason);if(wasActive)onBoundary?.(reason);}
+ const handlers:Record<string,()=>void>={play:()=>capture('play'),playing:()=>{buffering=false;capture('playing');},pause:()=>{if(video.seeking){buffering=true;capture('waiting');}else boundary(video.ended?'ended':'pause');},waiting:()=>{buffering=true;capture('waiting');},stalled:()=>{buffering=true;capture('stalled');},seeking:()=>{beforeSeek=lastPresentedAt?lastPresented:beforeSeek;capture('seeking');},seeked:()=>{lastPresented=video.currentTime;lastPresentedAt=0;buffering=video.readyState<3;capture('seeked');},ratechange:()=>capture('ratechange'),ended:()=>boundary('ended'),error:()=>{capture('finish');onError('The hosted video could not play. Its original YouTube link remains available.');},enterpictureinpicture:()=>capture('pip'),leavepictureinpicture:()=>capture('pip'),webkitpresentationmodechanged:()=>capture('pip'),webkitbeginfullscreen:()=>capture('fullscreen'),webkitendfullscreen:()=>capture('fullscreen'),timeupdate:()=>{if(!video.seeking)beforeSeek=video.currentTime;const now=performance.now();if(now-lastSample>=1000&&!video.paused){lastSample=now;capture('sample');}}};
+ for(const [event,handler]of Object.entries(handlers))video.addEventListener(event,handler);
+ const visibility=()=>{const wasActive=active;capture('visibility');if(document.hidden){video.pause();if(wasActive)onBoundary?.('hidden');}};const pagehide=()=>{boundary('pagehide');video.pause();void writes.then(()=>flushPlaybackEvents());};const visitEnd=(event:Event)=>{const detail=(event as CustomEvent).detail;if(active&&detail)detail.videoId=videoId;capture(detail?.reason==='hidden'?'visibility':detail?.reason==='pagehide'?'pagehide':['pause','video_pause'].includes(detail?.reason)?'pause':'finish');video.pause();};const focus=()=>capture('visibility');document.addEventListener('visibilitychange',visibility);document.addEventListener('fullscreenchange',focus);window.addEventListener('pagehide',pagehide);window.addEventListener('focus',focus);window.addEventListener('blur',focus);window.addEventListener('waypoint-study-visit-end',visitEnd);
+ const interval=setInterval(()=>{if(active&&!video.paused&&!video.seeking){lastSample=performance.now();capture('sample');}},1000);
+ const frame:VideoFrameRequestCallback=(_now,metadata)=>{lastPresented=metadata.mediaTime;lastPresentedAt=performance.now();frameRequest=video.requestVideoFrameCallback(frame);};if(typeof video.requestVideoFrameCallback==='function')frameRequest=video.requestVideoFrameCallback(frame);
+ return()=>{capture('finish');video.pause();clearInterval(interval);if(frameRequest&&typeof video.cancelVideoFrameCallback==='function')video.cancelVideoFrameCallback(frameRequest);for(const[event,handler]of Object.entries(handlers))video.removeEventListener(event,handler);document.removeEventListener('visibilitychange',visibility);document.removeEventListener('fullscreenchange',focus);window.removeEventListener('pagehide',pagehide);window.removeEventListener('focus',focus);window.removeEventListener('blur',focus);window.removeEventListener('waypoint-study-visit-end',visitEnd);};
+}

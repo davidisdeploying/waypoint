@@ -1,0 +1,285 @@
+{
+  "id": "net-n10-009-5-1-v2",
+  "lesson_id": "net-n10-009-5-1",
+  "title": "Troubleshoot with a testable sequence — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "5.1 Troubleshoot with a testable sequence",
+      "prompt": "After forming a likely cause, what should normally come before implementing a disruptive fix?",
+      "options": [
+        "Test the theory",
+        "Erase the logs",
+        "Replace every network device",
+        "Close the incident without checking"
+      ],
+      "correct": 0,
+      "explanation": "Testing the theory helps confirm the cause before taking potentially disruptive action.",
+      "source_references": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "5.1 Troubleshoot with a testable sequence",
+      "prompt": "After implementing a fix, what should the technician do?",
+      "options": [
+        "Assume success because a command returned",
+        "Verify operation and document the findings and changes",
+        "Delete all configuration backups",
+        "Immediately repeat the same change elsewhere"
+      ],
+      "correct": 1,
+      "explanation": "Verification confirms recovery, and documentation preserves what was learned and changed.",
+      "source_references": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "5.1 Troubleshoot with a testable sequence",
+      "prompt": "Users say an application stopped working after lunch. What is the strongest first troubleshooting action?",
+      "options": [
+        "Gather symptoms, scope and recent-change information",
+        "Replace every switch before asking questions",
+        "Erase the router configuration",
+        "Assume all complaints have one unrelated cause"
+      ],
+      "correct": 0,
+      "explanation": "Identifying the problem starts with evidence from affected users and systems. Destructive or broad replacements before gathering evidence can hide the cause and add outages.",
+      "source_references": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec1",
+            "heading": "Identify the Problem"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "5.1 Troubleshoot with a testable sequence",
+      "prompt": "Evidence suggests a DNS problem, but it has not been verified. What have you established at this point?",
+      "options": [
+        "A completed change record",
+        "A theory of probable cause",
+        "A confirmed repair outcome",
+        "An official root-cause conclusion"
+      ],
+      "correct": 1,
+      "explanation": "A plausible explanation is a theory until tested. It should not be reported as confirmed merely because it fits the first symptom.",
+      "source_references": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec2",
+            "heading": "Establish a Theory of Probable Cause"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "5.1 Troubleshoot with a testable sequence",
+      "prompt": "A test contradicts the proposed cause. What should happen next?",
+      "options": [
+        "Mark the issue resolved because a test ran",
+        "Delete the test results",
+        "Revise the theory or escalate with the collected evidence",
+        "Keep applying the same disproved fix indefinitely"
+      ],
+      "correct": 2,
+      "explanation": "Troubleshooting is iterative. A failed theory directs further investigation or escalation; it does not establish resolution.",
+      "source_references": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec3",
+            "heading": "Test the Theory to Determine the Cause"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "5.1 Troubleshoot with a testable sequence",
+      "prompt": "A likely repair could interrupt a business-critical service. Which step belongs before applying it?",
+      "options": [
+        "Skip change control because the cause looks obvious",
+        "Combine it with unrelated firmware changes",
+        "Remove the known-good backup",
+        "Plan the action, likely impact and required approval or recovery path"
+      ],
+      "correct": 3,
+      "explanation": "A plan of action should consider consequences and the organization’s change process. Confidence in the cause does not remove production risk.",
+      "source_references": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec4",
+            "heading": "Establish a Plan of Action"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "5.1 Troubleshoot with a testable sequence",
+      "prompt": "The investigation identifies a change that requires access outside the technician’s authority. What is the appropriate next step?",
+      "options": [
+        "Escalate to the authorized team with findings and proposed action",
+        "Borrow an unrelated administrator’s password",
+        "Declare success without applying or verifying anything",
+        "Make an undocumented production change"
+      ],
+      "correct": 0,
+      "explanation": "Escalation is part of implementation when authorization or expertise is required. It preserves evidence and respects the supported change path.",
+      "source_references": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec5",
+            "heading": "Implement the Solution or Escalate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "5.1 Troubleshoot with a testable sequence",
+      "prompt": "After a repair, the original error disappears but a dependent business workflow still fails. Has troubleshooting reached verification of full functionality?",
+      "options": [
+        "No; verification means deleting the ticket",
+        "No; test the complete intended workflow and remaining impact",
+        "Yes; disappearance of one message proves everything works",
+        "Yes; a device responds to ping"
+      ],
+      "correct": 1,
+      "explanation": "Full verification checks the service users need, including related functions. A single symptom or ping response is narrower evidence.",
+      "source_references": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec6",
+            "heading": "Verify Full System Functionality"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "5.1 Troubleshoot with a testable sequence",
+      "prompt": "The same intermittent fault may recur next month. Which record will most help another technician?",
+      "options": [
+        "Only the user’s first name",
+        "A list of unrelated public websites",
+        "Observed symptoms, tests, changes and verified outcome",
+        "Only a note saying fixed"
+      ],
+      "correct": 2,
+      "explanation": "A useful troubleshooting record preserves reasoning and outcomes so work can be reviewed and reused. A bare success label omits the evidence.",
+      "source_references": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec7",
+            "heading": "Document Findings, Actions, Outcomes, and Lessons Learned Throughout the Process"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "5.1 Troubleshoot with a testable sequence",
+      "prompt": "Several reports arrive: one desktop has no link, while another can browse but cannot send mail. Which approach avoids an unsupported assumption?",
+      "options": [
+        "Treat them as the same problem without comparison",
+        "Replace both monitors first",
+        "Disable all network security controls",
+        "Investigate the distinct symptoms individually while checking for common evidence"
+      ],
+      "correct": 3,
+      "explanation": "Different symptoms may have different causes. Consider common evidence, but do not collapse unrelated reports into one diagnosis without testing.",
+      "source_references": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec1",
+            "heading": "Identify the Problem"
+          }
+        ]
+      }
+    }
+  ]
+}

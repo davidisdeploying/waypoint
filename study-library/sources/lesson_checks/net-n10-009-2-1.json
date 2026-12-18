@@ -1,0 +1,291 @@
+{
+  "id": "net-n10-009-2-1-v2",
+  "lesson_id": "net-n10-009-2-1",
+  "title": "Predict routing and translation behavior — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "2.1 Predict routing and translation behavior",
+      "prompt": "A destination matches both a /16 and a /24 route. Which prefix normally wins before comparing other route attributes?",
+      "options": [
+        "The /16 because it covers more addresses",
+        "The /24 because it is more specific",
+        "Whichever was typed first",
+        "Neither route can be used"
+      ],
+      "correct": 1,
+      "explanation": "Routing uses longest-prefix matching, so the /24 is more specific.",
+      "source_references": {
+        "objective": "2.1",
+        "video_ids": [
+          "23a6_qexTvs",
+          "YRZxshxI1xs",
+          "hU9bbmFhKxk",
+          "UILwCNOC5EI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "2.1 Predict routing and translation behavior",
+      "prompt": "How can many internal clients share one public IPv4 address for simultaneous connections?",
+      "options": [
+        "By giving every client the same source MAC address",
+        "Through PAT using translated transport port numbers",
+        "By disabling all transport ports",
+        "Through a DNS MX record"
+      ],
+      "correct": 1,
+      "explanation": "Port address translation distinguishes connections using translated addresses and ports.",
+      "source_references": {
+        "objective": "2.1",
+        "video_ids": [
+          "23a6_qexTvs",
+          "YRZxshxI1xs",
+          "hU9bbmFhKxk",
+          "UILwCNOC5EI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "2.1 Predict routing and translation behavior",
+      "prompt": "A router has no specific entry for an external destination but has 0.0.0.0/0 configured. What role does that entry serve?",
+      "options": [
+        "Default route",
+        "A /32 host route to one exact address",
+        "A directly connected /24 route only",
+        "A route that matches only multicast destinations"
+      ],
+      "correct": 0,
+      "explanation": "The /0 entry matches as a fallback when no more-specific route applies. It is not the same as a /32 host route.",
+      "source_references": {
+        "objective": "2.1",
+        "video_ids": [
+          "23a6_qexTvs"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec13",
+            "heading": "Default Route"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "2.1 Predict routing and translation behavior",
+      "prompt": "A small branch has a single path to its upstream network and few routes. Which is a reasonable reason to choose a static route?",
+      "options": [
+        "It will automatically discover every future topology change",
+        "Simple manual configuration may be sufficient for the limited topology",
+        "It eliminates the need for a next hop",
+        "It makes the destination address irrelevant"
+      ],
+      "correct": 1,
+      "explanation": "Static routes can be practical for a small, stable topology. They still require correct forwarding information and do not automatically discover changes.",
+      "source_references": {
+        "objective": "2.1",
+        "video_ids": [
+          "23a6_qexTvs"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec12",
+            "heading": "Static Routing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "2.1 Predict routing and translation behavior",
+      "prompt": "Routers are learning new paths after a failed link. What does convergence describe?",
+      "options": [
+        "The initial assignment of host addresses by DHCP",
+        "The grouping of Ethernet ports into VLANs",
+        "The process of adapting routing information to the changed topology",
+        "The compression of an IPv6 address"
+      ],
+      "correct": 2,
+      "explanation": "Convergence is the adjustment of routing knowledge after a topology change. Until routers agree on useful paths, forwarding can be disrupted.",
+      "source_references": {
+        "objective": "2.1",
+        "video_ids": [
+          "YRZxshxI1xs"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec15",
+            "heading": "Dynamic Routing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "2.1 Predict routing and translation behavior",
+      "prompt": "An organization needs routing exchange with other autonomous systems on the Internet. Which protocol is designed for that role?",
+      "options": [
+        "OSPF as the inter-autonomous-system Internet protocol",
+        "EIGRP as the universal Internet routing-exchange protocol",
+        "STP as an IP routing-exchange protocol",
+        "BGP"
+      ],
+      "correct": 3,
+      "explanation": "BGP exchanges routing information between autonomous systems. STP prevents Layer 2 loops, DHCP supplies configuration, and 802.1X controls access.",
+      "source_references": {
+        "objective": "2.1",
+        "video_ids": [
+          "YRZxshxI1xs"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec15",
+            "heading": "Dynamic Routing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "2.1 Predict routing and translation behavior",
+      "prompt": "Within one routing protocol, two eligible paths reach the same destination prefix. Which value describes that protocol’s relative path cost?",
+      "options": [
+        "Routing metric",
+        "The route source’s administrative distance alone",
+        "The destination service’s TCP port",
+        "The number of characters in the interface description"
+      ],
+      "correct": 0,
+      "explanation": "A routing protocol uses its own metric to compare eligible paths. Administrative distance compares different route sources, while service ports do not represent route cost.",
+      "source_references": {
+        "objective": "2.1",
+        "video_ids": [
+          "hU9bbmFhKxk"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec16",
+            "heading": "Route Selection"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "2.1 Predict routing and translation behavior",
+      "prompt": "Two routing sources advertise the same destination prefix. Which concept ranks the trustworthiness of those sources?",
+      "options": [
+        "Prefix length when both prefixes are already identical",
+        "Administrative distance",
+        "The protocol-specific metric used across unlike protocols without comparison rules",
+        "The destination host’s TCP port"
+      ],
+      "correct": 1,
+      "explanation": "Administrative distance compares route sources for the same destination prefix. A protocol’s metric then concerns paths within that protocol.",
+      "source_references": {
+        "objective": "2.1",
+        "video_ids": [
+          "hU9bbmFhKxk"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec16",
+            "heading": "Route Selection"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "2.1 Predict routing and translation behavior",
+      "prompt": "Hosts must keep one logical default-gateway address available when the active gateway router fails. Which concept is relevant?",
+      "options": [
+        "DNS failover that does not change the host’s unavailable gateway",
+        "A second gateway router with no shared first-hop mechanism",
+        "First-hop redundancy with a virtual IP",
+        "Link aggregation only between two access-switch ports"
+      ],
+      "correct": 2,
+      "explanation": "First-hop redundancy allows routers to provide a shared virtual gateway address. It protects the gateway role rather than changing cabling or DNS caching.",
+      "source_references": {
+        "objective": "2.1",
+        "video_ids": [
+          "hU9bbmFhKxk"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec18",
+            "heading": "First Hop Redundancy Protocol (FHRP)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "2.1 Predict routing and translation behavior",
+      "prompt": "A NAT device changes a private source address to a public address for an outbound packet. What must happen to the returning response so it reaches that client?",
+      "options": [
+        "Broadcast the response to every private host",
+        "Remove all IP addressing from the response",
+        "Forward the response only to the NAT device’s DNS resolver",
+        "Translate the response destination back using the corresponding mapping"
+      ],
+      "correct": 3,
+      "explanation": "The return path needs the reverse translation to the original private endpoint. A corresponding mapping lets the device deliver the response rather than broadcasting it indiscriminately.",
+      "source_references": {
+        "objective": "2.1",
+        "video_ids": [
+          "UILwCNOC5EI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev3sec8",
+            "heading": "NAT"
+          }
+        ]
+      }
+    }
+  ]
+}

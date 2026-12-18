@@ -1,0 +1,287 @@
+{
+  "id": "net-n10-009-5-4-v2",
+  "lesson_id": "net-n10-009-5-4",
+  "title": "Describe performance symptoms precisely — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "5.4 Describe performance symptoms precisely",
+      "prompt": "A voice call has inconsistent packet arrival timing. Which metric best describes that variation?",
+      "options": [
+        "Jitter",
+        "Only bandwidth capacity",
+        "Cable color",
+        "VLAN name length"
+      ],
+      "correct": 0,
+      "explanation": "Jitter is variation in packet delay and can affect real-time media.",
+      "source_references": {
+        "objective": "5.4",
+        "video_ids": [
+          "FVxENIjdAJk",
+          "UO3G_OJhBS4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "5.4 Describe performance symptoms precisely",
+      "prompt": "An uplink remains saturated while multiple transfers compete for capacity. Which explanation best fits?",
+      "options": [
+        "A bandwidth bottleneck and congestion",
+        "A guaranteed DNS poisoning attack",
+        "A need for more local display memory",
+        "A duplicate rack label"
+      ],
+      "correct": 0,
+      "explanation": "Sustained link saturation and competing transfers indicate congestion at a capacity bottleneck.",
+      "source_references": {
+        "objective": "5.4",
+        "video_ids": [
+          "FVxENIjdAJk",
+          "UO3G_OJhBS4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "5.4 Describe performance symptoms precisely",
+      "prompt": "Two busy input links feed one slower outgoing path and its queue fills. What is the likely immediate result?",
+      "options": [
+        "Congestion with increased delay or packet discards",
+        "Unlimited extra bandwidth created by larger queues",
+        "Guaranteed equal delay for every packet under load",
+        "An automatic reduction in traffic offered by every source"
+      ],
+      "correct": 0,
+      "explanation": "Offered traffic can exceed output capacity and exhaust buffering. Queues cannot create unlimited capacity and may increase delay or drop traffic.",
+      "source_references": {
+        "objective": "5.4",
+        "video_ids": [
+          "FVxENIjdAJk"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec5",
+            "heading": "Congestion/Contention"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "5.4 Describe performance symptoms precisely",
+      "prompt": "A link is rated at 1 Gbit/s, but a measured file transfer achieves much less. Which distinction explains why the numbers need not match?",
+      "options": [
+        "The rated capacity guarantees identical per-application transfer rates",
+        "Link capacity and achieved throughput are different measures",
+        "A lower measured throughput always proves a disconnected cable",
+        "The rate difference alone identifies DNS as the bottleneck"
+      ],
+      "correct": 1,
+      "explanation": "Throughput depends on protocol overhead, competing traffic and endpoint or path limits. A capacity rating is not a promise for every application transfer.",
+      "source_references": {
+        "objective": "5.4",
+        "video_ids": [
+          "FVxENIjdAJk"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec7",
+            "heading": "Bandwidth/Throughput Capacity"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "5.4 Describe performance symptoms precisely",
+      "prompt": "A voice call has uneven packet arrival intervals even when average delay seems acceptable. Which metric describes the variation?",
+      "options": [
+        "Constant propagation delay only",
+        "The raw interface capacity",
+        "Jitter",
+        "The predicted interval between equipment failures"
+      ],
+      "correct": 2,
+      "explanation": "Jitter is variation in timing. Real-time audio can be disrupted by inconsistent arrivals even when an average hides the variation.",
+      "source_references": {
+        "objective": "5.4",
+        "video_ids": [
+          "FVxENIjdAJk"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec10",
+            "heading": "Jitter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "5.4 Describe performance symptoms precisely",
+      "prompt": "An application’s requests consistently take a long time to receive responses, with little variation. Which metric describes the delay itself?",
+      "options": [
+        "Jitter alone",
+        "The maximum link capacity",
+        "The DHCP lease interval",
+        "Latency"
+      ],
+      "correct": 3,
+      "explanation": "Latency measures delay. Jitter measures how much that timing varies, so a stable but slow response is not primarily a jitter description.",
+      "source_references": {
+        "objective": "5.4",
+        "video_ids": [
+          "FVxENIjdAJk"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec8",
+            "heading": "Latency"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "5.4 Describe performance symptoms precisely",
+      "prompt": "A real-time video stream shows missing segments while packet counters indicate drops on a congested link. Which finding best matches?",
+      "options": [
+        "Packet loss is affecting the stream",
+        "A guarantee that every packet arrived without loss",
+        "Only a harmless change in the source hostname",
+        "Only an increase in total link capacity"
+      ],
+      "correct": 0,
+      "explanation": "Dropped packets mean some transmitted data does not arrive through that path. Real-time applications can expose the loss as visible or audible gaps.",
+      "source_references": {
+        "objective": "5.4",
+        "video_ids": [
+          "FVxENIjdAJk"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec9",
+            "heading": "Packet Loss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "5.4 Describe performance symptoms precisely",
+      "prompt": "A 2.4 GHz deployment slows after a neighboring access point starts using an overlapping channel. What should be investigated?",
+      "options": [
+        "Only the unchanged DNS record for the access point",
+        "Channel interference and the local radio environment",
+        "Only the switch’s default gateway address",
+        "Only the DHCP reservation for the access point"
+      ],
+      "correct": 1,
+      "explanation": "Overlapping radio activity can cause contention and interference. Inspect channel use and the environment rather than changing unrelated naming or asset fields.",
+      "source_references": {
+        "objective": "5.4",
+        "video_ids": [
+          "UO3G_OJhBS4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev3sec36",
+            "heading": "Interference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "5.4 Describe performance symptoms precisely",
+      "prompt": "Users report weak Wi-Worker1 only in certain corners of a building. Which evidence best helps locate the coverage problem?",
+      "options": [
+        "A rack diagram showing no wireless measurements",
+        "A DHCP lease list without signal or location information",
+        "A site survey or signal heat map",
+        "A DNS record list with no radio evidence"
+      ],
+      "correct": 2,
+      "explanation": "A survey maps signal conditions across locations. It can reveal coverage gaps and interference that a service record or warranty cannot locate.",
+      "source_references": {
+        "objective": "5.4",
+        "video_ids": [
+          "UO3G_OJhBS4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec13",
+            "heading": "Site Surveys"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "5.4 Describe performance symptoms precisely",
+      "prompt": "Users lose connectivity when roaming to another access point with the same SSID but different security settings. What should be compared?",
+      "options": [
+        "Only the matching SSID text, ignoring security settings",
+        "Only the DNS cache age of an unrelated server",
+        "Only the channel number, assuming authentication must already match",
+        "The access points’ authentication and security configuration"
+      ],
+      "correct": 3,
+      "explanation": "Roaming clients need a compatible security configuration across the intended wireless network. Matching the SSID text alone is insufficient.",
+      "source_references": {
+        "objective": "5.4",
+        "video_ids": [
+          "UO3G_OJhBS4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch10.xhtml",
+            "anchor": "ch10lev2sec14",
+            "heading": "Factors Affecting Wireless Signals"
+          }
+        ]
+      }
+    }
+  ]
+}

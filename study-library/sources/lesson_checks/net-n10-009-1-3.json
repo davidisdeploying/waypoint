@@ -1,0 +1,287 @@
+{
+  "id": "net-n10-009-1-3-v2",
+  "lesson_id": "net-n10-009-1-3",
+  "title": "Recognize cloud service and connectivity choices — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "1.3 Recognize cloud service and connectivity choices",
+      "prompt": "A provider manages an email application that users access through a browser. Which service model best fits?",
+      "options": [
+        "IaaS",
+        "SaaS",
+        "A physical cross-connect",
+        "A local VLAN"
+      ],
+      "correct": 1,
+      "explanation": "A complete provider-managed application is software as a service.",
+      "source_references": {
+        "objective": "1.3",
+        "video_ids": [
+          "HzF7sg6Nx0c",
+          "wI2x6eGF1Yg"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "1.3 Recognize cloud service and connectivity choices",
+      "prompt": "An organization wants a dedicated private connection to a cloud provider instead of relying only on an internet VPN. Which option fits?",
+      "options": [
+        "A larger browser cache",
+        "A public DNS record",
+        "A dedicated direct-connect service",
+        "An untagged switch port"
+      ],
+      "correct": 2,
+      "explanation": "A provider direct-connect service supplies a dedicated connectivity path; details depend on the provider.",
+      "source_references": {
+        "objective": "1.3",
+        "video_ids": [
+          "HzF7sg6Nx0c",
+          "wI2x6eGF1Yg"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "1.3 Recognize cloud service and connectivity choices",
+      "prompt": "A cloud firewall performs the same filtering role as the old appliance but runs as software. Which concept best explains the change?",
+      "options": [
+        "Network functions virtualization",
+        "Changing only the management IP of the same appliance",
+        "Moving application data to a NAS share",
+        "Replacing a firewall with an unfiltered Layer 2 bridge"
+      ],
+      "correct": 0,
+      "explanation": "NFV implements networking functions in software. Virtualizing the implementation does not remove the need for traffic policy or change the function into storage.",
+      "source_references": {
+        "objective": "1.3",
+        "video_ids": [
+          "HzF7sg6Nx0c"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch07.xhtml",
+            "anchor": "ch07lev2sec12",
+            "heading": "Network Functions Virtualization (NFV)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "1.3 Recognize cloud service and connectivity choices",
+      "prompt": "Two departments need logically isolated cloud networks even though the provider owns the underlying hardware. Which resource is the closest match?",
+      "options": [
+        "Two DNS names pointing to the same shared subnet",
+        "Separate virtual private clouds",
+        "Two user accounts on the same flat virtual network",
+        "Two public addresses without separate network boundaries"
+      ],
+      "correct": 1,
+      "explanation": "A VPC defines a logically isolated cloud networking environment. Its purpose differs from physical patching, DNS caching or application shortcuts.",
+      "source_references": {
+        "objective": "1.3",
+        "video_ids": [
+          "HzF7sg6Nx0c"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch07.xhtml",
+            "anchor": "ch07lev2sec14",
+            "heading": "Virtual Private Cloud (VPC)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "1.3 Recognize cloud service and connectivity choices",
+      "prompt": "An organization has several VPCs and needs a central point for their routed connectivity. Which video concept fits this design?",
+      "options": [
+        "A NAT gateway used only for outbound Internet translation",
+        "An Internet gateway that gives each VPC an outside path independently",
+        "Transit gateway",
+        "A VPN client installed only on one end-user laptop"
+      ],
+      "correct": 2,
+      "explanation": "The video uses a transit gateway to connect multiple virtual private clouds. It provides a network path rather than merely terminating cables.",
+      "source_references": {
+        "objective": "1.3",
+        "video_ids": [
+          "HzF7sg6Nx0c"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch07.xhtml",
+            "anchor": "ch07lev2sec15",
+            "heading": "Cloud Gateways"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "1.3 Recognize cloud service and connectivity choices",
+      "prompt": "A private cloud workload must initiate access to Internet resources without directly giving it an unsolicited inbound public path. Which gateway function is relevant?",
+      "options": [
+        "An Internet gateway plus direct public addressing for every private host",
+        "A transit gateway used only for inter-VPC routing",
+        "A DNS resolver without any outbound routing or translation",
+        "NAT gateway"
+      ],
+      "correct": 3,
+      "explanation": "A NAT gateway can provide translated outbound connectivity for private workloads. It is not the same as granting arbitrary inbound access, and the other components do not provide address translation.",
+      "source_references": {
+        "objective": "1.3",
+        "video_ids": [
+          "HzF7sg6Nx0c"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch07.xhtml",
+            "anchor": "ch07lev2sec15",
+            "heading": "Cloud Gateways"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "1.3 Recognize cloud service and connectivity choices",
+      "prompt": "Two cloud instances need different inbound access policies even though they share a subnet. Which feature described in the video supports that finer-grained policy?",
+      "options": [
+        "Resource/interface-associated network security groups",
+        "Only one undifferentiated subnet-wide security list",
+        "Only a different private address with no policy rules",
+        "Only a public DNS alias for each instance"
+      ],
+      "correct": 0,
+      "explanation": "The video contrasts broad security-list application with security groups attached more granularly to resources or interfaces. An address or DNS alias alone does not enforce access policy.",
+      "source_references": {
+        "objective": "1.3",
+        "video_ids": [
+          "HzF7sg6Nx0c"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch07.xhtml",
+            "anchor": "ch07lev2sec16",
+            "heading": "Network Security, Groups, and Lists"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "1.3 Recognize cloud service and connectivity choices",
+      "prompt": "A developer supplies application code while the provider operates the application platform beneath it. Which model best fits?",
+      "options": [
+        "SaaS where the customer only uses a finished application",
+        "PaaS",
+        "IaaS where the customer installs and maintains the platform",
+        "Colocation where the customer supplies the physical server"
+      ],
+      "correct": 1,
+      "explanation": "PaaS provides the platform and tools for the customer’s application. It sits between consuming a finished SaaS product and managing a broader IaaS software stack.",
+      "source_references": {
+        "objective": "1.3",
+        "video_ids": [
+          "wI2x6eGF1Yg"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch07.xhtml",
+            "anchor": "ch07lev2sec3",
+            "heading": "Platform as a Service"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "1.3 Recognize cloud service and connectivity choices",
+      "prompt": "A team rents cloud virtual machines and installs and maintains the operating systems and application software itself. Which model fits?",
+      "options": [
+        "SaaS with a provider-managed finished application",
+        "PaaS with a provider-managed application platform",
+        "IaaS",
+        "A hosted application account without operating-system access"
+      ],
+      "correct": 2,
+      "explanation": "IaaS supplies infrastructure resources while the customer manages the operating system and applications. A finished SaaS application shifts more management to the provider.",
+      "source_references": {
+        "objective": "1.3",
+        "video_ids": [
+          "wI2x6eGF1Yg"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch07.xhtml",
+            "anchor": "ch07lev2sec4",
+            "heading": "Infrastructure as a Service"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "1.3 Recognize cloud service and connectivity choices",
+      "prompt": "Why should a customer compare responsibility matrices when choosing cloud service models?",
+      "options": [
+        "Every service model assigns the same layers to the customer",
+        "Choosing any cloud service removes the customer’s data responsibilities",
+        "The model name alone guarantees the customer never manages access permissions",
+        "The boundary of customer and provider management changes with the model"
+      ],
+      "correct": 3,
+      "explanation": "SaaS, PaaS and IaaS divide responsibilities differently. The matrix helps identify who manages each layer; it does not remove maintenance or networking requirements.",
+      "source_references": {
+        "objective": "1.3",
+        "video_ids": [
+          "wI2x6eGF1Yg"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch07.xhtml",
+            "anchor": "ch07lev2sec3",
+            "heading": "Platform as a Service"
+          }
+        ]
+      }
+    }
+  ]
+}

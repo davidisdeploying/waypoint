@@ -1,0 +1,289 @@
+{
+  "id": "net-n10-009-2-2-v2",
+  "lesson_id": "net-n10-009-2-2",
+  "title": "Explain switching, segmentation and loops — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "2.2 Explain switching, segmentation and loops",
+      "prompt": "What does creating separate VLANs on a switch primarily separate?",
+      "options": [
+        "Broadcast domains",
+        "The building power circuits",
+        "All physical switches into different cities",
+        "DNS root zones"
+      ],
+      "correct": 0,
+      "explanation": "VLANs create separate Layer 2 broadcast domains.",
+      "source_references": {
+        "objective": "2.2",
+        "video_ids": [
+          "ATbzbST_OIw",
+          "dno_MRp57UQ",
+          "Jm0BOz1Ur28"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "2.2 Explain switching, segmentation and loops",
+      "prompt": "Why is spanning tree used with redundant Layer 2 links?",
+      "options": [
+        "To assign public IP addresses",
+        "To prevent forwarding loops while retaining a recovery path",
+        "To encrypt every Ethernet frame",
+        "To replace routing tables"
+      ],
+      "correct": 1,
+      "explanation": "Spanning tree can block redundant forwarding paths and reconverge after a change.",
+      "source_references": {
+        "objective": "2.2",
+        "video_ids": [
+          "ATbzbST_OIw",
+          "dno_MRp57UQ",
+          "Jm0BOz1Ur28"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "2.2 Explain switching, segmentation and loops",
+      "prompt": "Two hosts are assigned to different VLANs and need to communicate. What additional function is normally required between those logical networks?",
+      "options": [
+        "Layer 3 routing, such as inter-VLAN routing on a capable device",
+        "A Layer 2 access port alone with no routing",
+        "Only matching the VLAN names as text",
+        "Only increasing the Ethernet frame size"
+      ],
+      "correct": 0,
+      "explanation": "Separate VLANs are separate Layer 2 domains. Communication between their IP networks requires a routing function; a name change or MTU change does not supply it.",
+      "source_references": {
+        "objective": "2.2",
+        "video_ids": [
+          "ATbzbST_OIw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev3sec12",
+            "heading": "Switch Virtual Interface (SVI)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "2.2 Explain switching, segmentation and loops",
+      "prompt": "An inter-switch link must carry traffic for VLANs 10, 20 and 30. Which link configuration is appropriate?",
+      "options": [
+        "An access port assigned only to VLAN 10",
+        "An 802.1Q trunk with the needed VLANs allowed",
+        "An access port assigned only to VLAN 20",
+        "A routed port without VLAN trunking"
+      ],
+      "correct": 1,
+      "explanation": "A trunk carries multiple VLANs using VLAN identification. A single-VLAN access link cannot by itself carry all three VLANs as separate tagged networks.",
+      "source_references": {
+        "objective": "2.2",
+        "video_ids": [
+          "ATbzbST_OIw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec24",
+            "heading": "Trunking"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "2.2 Explain switching, segmentation and loops",
+      "prompt": "On a normally configured 802.1Q trunk, what is special about the native VLAN’s traffic?",
+      "options": [
+        "It always receives two 802.1Q tags",
+        "It can never cross the trunk",
+        "It is carried without a VLAN tag",
+        "The tag encrypts the frame payload automatically"
+      ],
+      "correct": 2,
+      "explanation": "Native-VLAN frames are normally untagged on the trunk. VLAN tagging identifies a segment; it is not an encryption or public-address mechanism.",
+      "source_references": {
+        "objective": "2.2",
+        "video_ids": [
+          "ATbzbST_OIw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec24",
+            "heading": "Trunking"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "2.2 Explain switching, segmentation and loops",
+      "prompt": "One switch port serves an IP phone and the desktop attached through it. Why might the design use a voice VLAN?",
+      "options": [
+        "To guarantee congestion is impossible without any traffic policy",
+        "To make the phone and desktop share one MAC address",
+        "To remove the need for any voice IP configuration",
+        "To logically distinguish voice traffic from data traffic"
+      ],
+      "correct": 3,
+      "explanation": "A voice VLAN separates the logical voice traffic so policies can treat it appropriately. Separation does not itself create unlimited capacity or remove addressing needs.",
+      "source_references": {
+        "objective": "2.2",
+        "video_ids": [
+          "ATbzbST_OIw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec23",
+            "heading": "Voice VLAN"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "2.2 Explain switching, segmentation and loops",
+      "prompt": "A link is up, but one end is forced to half duplex while the other uses full duplex. What configuration problem should be investigated?",
+      "options": [
+        "Duplex mismatch",
+        "An MTU mismatch affecting only large frames",
+        "A native VLAN mismatch on a trunk",
+        "A mismatch in the DNS search suffix"
+      ],
+      "correct": 0,
+      "explanation": "Duplex settings must be compatible. A mismatch can allow link indication while causing poor communication and errors.",
+      "source_references": {
+        "objective": "2.2",
+        "video_ids": [
+          "dno_MRp57UQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch05.xhtml",
+            "anchor": "ch05lev2sec24",
+            "heading": "Duplexing Issues"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "2.2 Explain switching, segmentation and loops",
+      "prompt": "An administrator bundles several compatible physical inter-switch links into one logical connection. Which feature is this?",
+      "options": [
+        "VLAN trunking across one physical link",
+        "Link aggregation",
+        "Spanning tree blocking redundant links instead of bundling them",
+        "A routed default-gateway failover group"
+      ],
+      "correct": 1,
+      "explanation": "Link aggregation groups physical links as a logical connection. It can improve aggregate capacity and redundancy, but it is not DNS or address notation.",
+      "source_references": {
+        "objective": "2.2",
+        "video_ids": [
+          "dno_MRp57UQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec22",
+            "heading": "Interface Configuration and Switch Management"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "2.2 Explain switching, segmentation and loops",
+      "prompt": "A server is set to use jumbo frames, but part of the path supports only the normal MTU. What must be addressed?",
+      "options": [
+        "Only the server’s MTU, regardless of intermediate devices",
+        "Only the switch port’s VLAN name",
+        "Consistent supported MTU along the communicating path",
+        "Only the TCP application’s destination port"
+      ],
+      "correct": 2,
+      "explanation": "Larger frames need compatible support along the path. Setting only one endpoint to a larger MTU does not make intermediate devices able to carry those frames.",
+      "source_references": {
+        "objective": "2.2",
+        "video_ids": [
+          "dno_MRp57UQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec26",
+            "heading": "Maximum Transmission Unit (MTU)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "2.2 Explain switching, segmentation and loops",
+      "prompt": "A redundant switch port is blocked to prevent a loop. When the active path fails, why can that blocked link still be valuable?",
+      "options": [
+        "A blocked port permanently deletes the cable from the topology",
+        "A blocked port provides automatic IP address translation",
+        "STP prevents any future change to forwarding states",
+        "Spanning tree can reconverge and use the redundant path"
+      ],
+      "correct": 3,
+      "explanation": "The redundant physical connection can become part of the new loop-free active topology after a failure. Blocking is a forwarding state, not removal of the cable or an address-translation function.",
+      "source_references": {
+        "objective": "2.2",
+        "video_ids": [
+          "Jm0BOz1Ur28"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch03.xhtml",
+            "anchor": "ch03lev2sec25",
+            "heading": "The Spanning Tree Protocol (STP)"
+          }
+        ]
+      }
+    }
+  ]
+}

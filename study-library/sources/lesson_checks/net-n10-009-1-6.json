@@ -1,0 +1,287 @@
+{
+  "id": "net-n10-009-1-6-v2",
+  "lesson_id": "net-n10-009-1-6",
+  "title": "Read topology and architecture diagrams — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "1.6 Read topology and architecture diagrams",
+      "prompt": "In a conventional spine-leaf fabric, how do leaf switches connect upward?",
+      "options": [
+        "Each leaf connects to every spine",
+        "Leaves never connect to spines",
+        "Each leaf must form a chain through all other leaves",
+        "Only one leaf may have an uplink"
+      ],
+      "correct": 0,
+      "explanation": "A conventional spine-leaf design connects every leaf to every spine.",
+      "source_references": {
+        "objective": "1.6",
+        "video_ids": [
+          "3ARTjvpZCoQ",
+          "vVEL1LokboE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "1.6 Read topology and architecture diagrams",
+      "prompt": "Traffic between two application servers inside a data center is commonly described as what?",
+      "options": [
+        "North-south",
+        "East-west",
+        "A physical loopback",
+        "A DNS zone transfer by definition"
+      ],
+      "correct": 1,
+      "explanation": "East-west describes lateral traffic within the environment; north-south typically crosses its boundary.",
+      "source_references": {
+        "objective": "1.6",
+        "video_ids": [
+          "3ARTjvpZCoQ",
+          "vVEL1LokboE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "1.6 Read topology and architecture diagrams",
+      "prompt": "Every desktop has its own link to one central switch. Which physical topology does this most closely illustrate?",
+      "options": [
+        "Star",
+        "Full mesh",
+        "Point-to-point between every pair of desktops",
+        "Ring"
+      ],
+      "correct": 0,
+      "explanation": "The central attachment point with individual spokes is a star. It does not give every desktop a direct link to every other desktop.",
+      "source_references": {
+        "objective": "1.6",
+        "video_ids": [
+          "3ARTjvpZCoQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch02.xhtml",
+            "anchor": "ch02lev2sec1",
+            "heading": "Star/Hub and Spoke"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "1.6 Read topology and architecture diagrams",
+      "prompt": "A network needs alternate paths so that a single inter-site link failure need not disconnect a site. Which topology characteristic helps?",
+      "options": [
+        "A single hub-and-spoke path without redundant links",
+        "Mesh connectivity",
+        "A longer daisy chain with no cross-connections",
+        "One point-to-point link carrying all site traffic without a backup"
+      ],
+      "correct": 1,
+      "explanation": "A mesh supplies more than one path among participating nodes. That path diversity can improve resilience, although it also adds design and cabling cost.",
+      "source_references": {
+        "objective": "1.6",
+        "video_ids": [
+          "3ARTjvpZCoQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch02.xhtml",
+            "anchor": "ch02lev2sec2",
+            "heading": "Mesh Topology"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "1.6 Read topology and architecture diagrams",
+      "prompt": "A campus uses star connections within buildings and mesh connections between major buildings. Which description best fits the overall combination?",
+      "options": [
+        "A pure point-to-point topology for the entire campus",
+        "A single physical ring with no other links",
+        "Hybrid topology",
+        "A pure star with exactly one interbuilding path"
+      ],
+      "correct": 2,
+      "explanation": "A hybrid combines topology types within one overall network. Local stars and interbuilding mesh paths need not be forced into a single pure topology label.",
+      "source_references": {
+        "objective": "1.6",
+        "video_ids": [
+          "3ARTjvpZCoQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch02.xhtml",
+            "anchor": "ch02lev2sec3",
+            "heading": "Hybrid Topology"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "1.6 Read topology and architecture diagrams",
+      "prompt": "A leased connection links exactly two sites. Which topology term describes that link?",
+      "options": [
+        "Full mesh among several sites",
+        "Hub-and-spoke among several branches",
+        "A ring connecting several buildings",
+        "Point-to-point"
+      ],
+      "correct": 3,
+      "explanation": "A point-to-point link directly joins two endpoints. Mesh and star describe arrangements involving additional connection relationships.",
+      "source_references": {
+        "objective": "1.6",
+        "video_ids": [
+          "3ARTjvpZCoQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch02.xhtml",
+            "anchor": "ch02lev2sec4",
+            "heading": "Point to Point"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "1.6 Read topology and architecture diagrams",
+      "prompt": "In a three-tier campus design, where do end-user devices usually attach?",
+      "options": [
+        "Access layer",
+        "Core layer",
+        "Distribution layer",
+        "A dedicated inter-core transit link"
+      ],
+      "correct": 0,
+      "explanation": "The access layer connects endpoints. Distribution aggregates access networks, and the core provides central high-speed interconnection.",
+      "source_references": {
+        "objective": "1.6",
+        "video_ids": [
+          "vVEL1LokboE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch02.xhtml",
+            "anchor": "ch02lev3sec3",
+            "heading": "Access/Edge Layer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "1.6 Read topology and architecture diagrams",
+      "prompt": "A smaller organization combines distribution and core responsibilities into one tier. What is this architecture called?",
+      "options": [
+        "Spine-and-leaf",
+        "Collapsed core",
+        "Full mesh",
+        "A three-tier hierarchy with all tiers kept separate"
+      ],
+      "correct": 1,
+      "explanation": "A collapsed core merges core and distribution roles, simplifying a smaller hierarchy. It is an architectural choice rather than a routing or tunneling protocol.",
+      "source_references": {
+        "objective": "1.6",
+        "video_ids": [
+          "vVEL1LokboE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch02.xhtml",
+            "anchor": "ch02lev2sec7",
+            "heading": "Collapsed Core"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "1.6 Read topology and architecture diagrams",
+      "prompt": "In a three-tier design, which tier provides the central high-speed interconnection between distribution areas?",
+      "options": [
+        "Access",
+        "Individual endpoint NIC",
+        "Core",
+        "A user’s default printer"
+      ],
+      "correct": 2,
+      "explanation": "The core links major distribution areas. The access tier attaches endpoints rather than supplying the central backbone role.",
+      "source_references": {
+        "objective": "1.6",
+        "video_ids": [
+          "vVEL1LokboE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch02.xhtml",
+            "anchor": "ch02lev3sec1",
+            "heading": "Core Layer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "1.6 Read topology and architecture diagrams",
+      "prompt": "An outside customer reaches a service inside the data center. Which traffic description is the closest fit?",
+      "options": [
+        "East-west",
+        "A local server-to-server backend flow",
+        "A database replication flow kept inside the data center",
+        "North-south"
+      ],
+      "correct": 3,
+      "explanation": "Traffic crossing the data center boundary is described as north-south. Internal resource-to-resource traffic is east-west.",
+      "source_references": {
+        "objective": "1.6",
+        "video_ids": [
+          "vVEL1LokboE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch02.xhtml",
+            "anchor": "ch02lev2sec8",
+            "heading": "Traffic Flows"
+          }
+        ]
+      }
+    }
+  ]
+}

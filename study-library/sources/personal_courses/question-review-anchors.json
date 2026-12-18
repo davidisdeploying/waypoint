@@ -1,0 +1,1349 @@
+{
+  "version": 1,
+  "questions": {
+    "net-n10-009-intro/q1": {
+      "prompt": "Which source defines the exam scope for this course?",
+      "sourceReferences": {
+        "objective": "0.1",
+        "video_ids": [
+          "k7IOn3TiUc8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0005"
+        ]
+      },
+      "videoIds": [
+        "k7IOn3TiUc8"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0013",
+          "sourceMember": "OEBPS/pref07.xhtml",
+          "anchor": "pref07lev1sec1",
+          "heading": "About Network+ Exam Cram"
+        }
+      ]
+    },
+    "net-n10-009-intro/q2": {
+      "prompt": "What does finishing a topic checklist establish?",
+      "sourceReferences": {
+        "objective": "0.1",
+        "video_ids": [
+          "k7IOn3TiUc8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0005"
+        ]
+      },
+      "videoIds": [
+        "k7IOn3TiUc8"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0013",
+          "sourceMember": "OEBPS/pref07.xhtml",
+          "anchor": "pref07lev1sec5",
+          "heading": "Assessing Exam Readiness"
+        }
+      ],
+      "scopeNote": "Related exam-readiness guidance; Waypoint checklist and evidence semantics are application behavior, not a claim made by the book."
+    },
+    "net-n10-009-1-1/q1": {
+      "prompt": "A switch forwards a frame using a destination MAC address. Which OSI layer describes that decision?",
+      "sourceReferences": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ]
+      },
+      "videoIds": [
+        "AYgXr1dynKU"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0015",
+          "sourceMember": "OEBPS/ch01.xhtml",
+          "anchor": "ch01lev3sec2",
+          "heading": "Data Link Layer (Layer 2)"
+        }
+      ]
+    },
+    "net-n10-009-1-1/q2": {
+      "prompt": "A router selects a next hop using a destination IP address. Which layer is involved?",
+      "sourceReferences": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ]
+      },
+      "videoIds": [
+        "AYgXr1dynKU"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0015",
+          "sourceMember": "OEBPS/ch01.xhtml",
+          "anchor": "ch01lev3sec3",
+          "heading": "Network Layer (Layer 3)"
+        }
+      ]
+    },
+    "net-n10-009-1-2/q1": {
+      "prompt": "Which device primarily distributes client requests across several application servers?",
+      "sourceReferences": {
+        "objective": "1.2",
+        "video_ids": [
+          "iqjj4ZSPV08",
+          "9uDpWfMbAdQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ]
+      },
+      "videoIds": [
+        "iqjj4ZSPV08"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0021",
+          "sourceMember": "OEBPS/ch04.xhtml",
+          "anchor": "ch04lev2sec5",
+          "heading": "Load Balancer"
+        }
+      ]
+    },
+    "net-n10-009-1-2/q2": {
+      "prompt": "Which distinction between IDS and IPS is most useful?",
+      "sourceReferences": {
+        "objective": "1.2",
+        "video_ids": [
+          "iqjj4ZSPV08",
+          "9uDpWfMbAdQ"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0021"
+        ]
+      },
+      "videoIds": [
+        "iqjj4ZSPV08"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0021",
+          "sourceMember": "OEBPS/ch04.xhtml",
+          "anchor": "ch04lev2sec4",
+          "heading": "IDS/IPS"
+        }
+      ]
+    },
+    "net-n10-009-1-3/q1": {
+      "prompt": "A provider manages an email application that users access through a browser. Which service model best fits?",
+      "sourceReferences": {
+        "objective": "1.3",
+        "video_ids": [
+          "HzF7sg6Nx0c",
+          "wI2x6eGF1Yg"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ]
+      },
+      "videoIds": [
+        "wI2x6eGF1Yg"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0027",
+          "sourceMember": "OEBPS/ch07.xhtml",
+          "anchor": "ch07lev2sec2",
+          "heading": "Software as a Service"
+        }
+      ]
+    },
+    "net-n10-009-1-3/q2": {
+      "prompt": "An organization wants a dedicated private connection to a cloud provider instead of relying only on an internet VPN. Which option fits?",
+      "sourceReferences": {
+        "objective": "1.3",
+        "video_ids": [
+          "HzF7sg6Nx0c",
+          "wI2x6eGF1Yg"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0027"
+        ]
+      },
+      "videoIds": [
+        "HzF7sg6Nx0c"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0027",
+          "sourceMember": "OEBPS/ch07.xhtml",
+          "anchor": "ch07lev2sec13",
+          "heading": "Cloud Connectivity Options"
+        }
+      ]
+    },
+    "net-n10-009-1-4/q1": {
+      "prompt": "Which default destination port is commonly associated with HTTPS?",
+      "sourceReferences": {
+        "objective": "1.4",
+        "video_ids": [
+          "ueth6WvFVMU",
+          "jX1pobYmZdE",
+          "5BahWbszVAY",
+          "9Vx-awO6qfc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ]
+      },
+      "videoIds": [
+        "jX1pobYmZdE"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0015",
+          "sourceMember": "OEBPS/ch01.xhtml",
+          "anchor": "ch01lev2sec24",
+          "heading": "Hypertext Transfer Protocol Secure (HTTPS)"
+        }
+      ]
+    },
+    "net-n10-009-1-4/q2": {
+      "prompt": "Which description best matches UDP?",
+      "sourceReferences": {
+        "objective": "1.4",
+        "video_ids": [
+          "ueth6WvFVMU",
+          "jX1pobYmZdE",
+          "5BahWbszVAY",
+          "9Vx-awO6qfc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ]
+      },
+      "videoIds": [
+        "ueth6WvFVMU"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0015",
+          "sourceMember": "OEBPS/ch01.xhtml",
+          "anchor": "ch01lev2sec8",
+          "heading": "User Datagram Protocol"
+        }
+      ]
+    },
+    "net-n10-009-1-5/q1": {
+      "prompt": "Which connector is commonly used with optical fiber?",
+      "sourceReferences": {
+        "objective": "1.5",
+        "video_ids": [
+          "NeTwL-040ds",
+          "BxpRuARS56g",
+          "qLsNZSaj35E",
+          "zoefzxHIfPc",
+          "0aMmwkiuT0o",
+          "PNoqhs5QvFw",
+          "Ca6rzoQm15w"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ]
+      },
+      "videoIds": [
+        "PNoqhs5QvFw"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0023",
+          "sourceMember": "OEBPS/ch05.xhtml",
+          "anchor": "ch05lev3sec12",
+          "heading": "Fiber Connectors"
+        }
+      ]
+    },
+    "net-n10-009-1-5/q2": {
+      "prompt": "What must be checked before installing two optical transceivers on opposite ends of a link?",
+      "sourceReferences": {
+        "objective": "1.5",
+        "video_ids": [
+          "NeTwL-040ds",
+          "BxpRuARS56g",
+          "qLsNZSaj35E",
+          "zoefzxHIfPc",
+          "0aMmwkiuT0o",
+          "PNoqhs5QvFw",
+          "Ca6rzoQm15w"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0023"
+        ]
+      },
+      "videoIds": [
+        "0aMmwkiuT0o"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0023",
+          "sourceMember": "OEBPS/ch05.xhtml",
+          "anchor": "ch05lev3sec13",
+          "heading": "Transceivers"
+        }
+      ]
+    },
+    "net-n10-009-1-6/q1": {
+      "prompt": "In a conventional spine-leaf fabric, how do leaf switches connect upward?",
+      "sourceReferences": {
+        "objective": "1.6",
+        "video_ids": [
+          "3ARTjvpZCoQ",
+          "vVEL1LokboE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ]
+      },
+      "videoIds": [
+        "3ARTjvpZCoQ"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0017",
+          "sourceMember": "OEBPS/ch02.xhtml",
+          "anchor": "ch02lev2sec5",
+          "heading": "Spine and Leaf"
+        }
+      ]
+    },
+    "net-n10-009-1-6/q2": {
+      "prompt": "Traffic between two application servers inside a data center is commonly described as what?",
+      "sourceReferences": {
+        "objective": "1.6",
+        "video_ids": [
+          "3ARTjvpZCoQ",
+          "vVEL1LokboE"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0017"
+        ]
+      },
+      "videoIds": [
+        "vVEL1LokboE"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0017",
+          "sourceMember": "OEBPS/ch02.xhtml",
+          "anchor": "ch02lev2sec8",
+          "heading": "Traffic Flows"
+        }
+      ]
+    },
+    "net-n10-009-1-7/q1": {
+      "prompt": "How many conventional usable host addresses does an IPv4 /26 subnet provide?",
+      "sourceReferences": {
+        "objective": "1.7",
+        "video_ids": [
+          "94dcHJfEAIo",
+          "JNNcyZ_VE2A",
+          "XVIOtj-Z9m0",
+          "p5NJ5Jt6oJo",
+          "cYQOMifDlKI",
+          "P1ROXMLjL04",
+          "I3LBYMXBhus"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      },
+      "videoIds": [
+        "cYQOMifDlKI"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0018",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev2sec4",
+          "heading": "Subnetting"
+        }
+      ]
+    },
+    "net-n10-009-1-7/q2": {
+      "prompt": "What is the broadcast address for 192.168.10.128/26?",
+      "sourceReferences": {
+        "objective": "1.7",
+        "video_ids": [
+          "94dcHJfEAIo",
+          "JNNcyZ_VE2A",
+          "XVIOtj-Z9m0",
+          "p5NJ5Jt6oJo",
+          "cYQOMifDlKI",
+          "P1ROXMLjL04",
+          "I3LBYMXBhus"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      },
+      "videoIds": [
+        "cYQOMifDlKI"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0018",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev2sec4",
+          "heading": "Subnetting"
+        }
+      ]
+    },
+    "net-n10-009-1-8/q1": {
+      "prompt": "What is a useful benefit of infrastructure as code?",
+      "sourceReferences": {
+        "objective": "1.8",
+        "video_ids": [
+          "A6tPNGEfOzc",
+          "eBhqN6d6lRU",
+          "jlMwWL4yalM",
+          "n6jIaKWixF4",
+          "CpLznUxkzg8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0022"
+        ]
+      },
+      "videoIds": [
+        "n6jIaKWixF4"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0022",
+          "sourceMember": "OEBPS/ch04.xhtml",
+          "anchor": "ch04lev2sec19",
+          "heading": "Infrastructure as Code (IaC)"
+        }
+      ]
+    },
+    "net-n10-009-1-8/q2": {
+      "prompt": "Why is VXLAN useful in large virtualized networks?",
+      "sourceReferences": {
+        "objective": "1.8",
+        "video_ids": [
+          "A6tPNGEfOzc",
+          "eBhqN6d6lRU",
+          "jlMwWL4yalM",
+          "n6jIaKWixF4",
+          "CpLznUxkzg8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0022"
+        ]
+      },
+      "videoIds": [
+        "eBhqN6d6lRU"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0022",
+          "sourceMember": "OEBPS/ch04.xhtml",
+          "anchor": "ch04lev2sec16",
+          "heading": "Virtual Extensible Local-Area Network (VXLAN)"
+        }
+      ]
+    },
+    "net-n10-009-2-1/q1": {
+      "prompt": "A destination matches both a /16 and a /24 route. Which prefix normally wins before comparing other route attributes?",
+      "sourceReferences": {
+        "objective": "2.1",
+        "video_ids": [
+          "23a6_qexTvs",
+          "YRZxshxI1xs",
+          "hU9bbmFhKxk",
+          "UILwCNOC5EI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      },
+      "videoIds": [
+        "hU9bbmFhKxk"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0018",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev2sec16",
+          "heading": "Route Selection"
+        }
+      ]
+    },
+    "net-n10-009-2-1/q2": {
+      "prompt": "How can many internal clients share one public IPv4 address for simultaneous connections?",
+      "sourceReferences": {
+        "objective": "2.1",
+        "video_ids": [
+          "23a6_qexTvs",
+          "YRZxshxI1xs",
+          "hU9bbmFhKxk",
+          "UILwCNOC5EI"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      },
+      "videoIds": [
+        "UILwCNOC5EI"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0018",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev3sec9",
+          "heading": "PAT"
+        }
+      ]
+    },
+    "net-n10-009-2-2/q1": {
+      "prompt": "What does creating separate VLANs on a switch primarily separate?",
+      "sourceReferences": {
+        "objective": "2.2",
+        "video_ids": [
+          "ATbzbST_OIw",
+          "dno_MRp57UQ",
+          "Jm0BOz1Ur28"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      },
+      "videoIds": [
+        "ATbzbST_OIw"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0018",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev3sec11",
+          "heading": "VLAN Segmentation"
+        }
+      ]
+    },
+    "net-n10-009-2-2/q2": {
+      "prompt": "Why is spanning tree used with redundant Layer 2 links?",
+      "sourceReferences": {
+        "objective": "2.2",
+        "video_ids": [
+          "ATbzbST_OIw",
+          "dno_MRp57UQ",
+          "Jm0BOz1Ur28"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0018"
+        ]
+      },
+      "videoIds": [
+        "Jm0BOz1Ur28"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0018",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev2sec25",
+          "heading": "The Spanning Tree Protocol (STP)"
+        }
+      ]
+    },
+    "net-n10-009-2-3/q1": {
+      "prompt": "Which item identifies a particular access-point radio interface rather than just the network name?",
+      "sourceReferences": {
+        "objective": "2.3",
+        "video_ids": [
+          "_VwpcLiBkAQ",
+          "YEDutqG4C4U",
+          "8ExS_LYAe-M",
+          "YNcobcHXnnY"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0025"
+        ]
+      },
+      "videoIds": [
+        "YEDutqG4C4U"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0025",
+          "sourceMember": "OEBPS/ch06.xhtml",
+          "anchor": "ch06lev2sec6",
+          "heading": "Establishing Communications Between Wireless Devices"
+        }
+      ]
+    },
+    "net-n10-009-2-3/q2": {
+      "prompt": "In a US 2.4 GHz deployment using 20 MHz channels, which common channel set minimizes overlap?",
+      "sourceReferences": {
+        "objective": "2.3",
+        "video_ids": [
+          "_VwpcLiBkAQ",
+          "YEDutqG4C4U",
+          "8ExS_LYAe-M",
+          "YNcobcHXnnY"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0025"
+        ]
+      },
+      "videoIds": [
+        "_VwpcLiBkAQ"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0025",
+          "sourceMember": "OEBPS/ch06.xhtml",
+          "anchor": "ch06lev2sec1",
+          "heading": "Wireless Channels and Frequencies"
+        }
+      ]
+    },
+    "net-n10-009-2-4/q1": {
+      "prompt": "What is the main purpose of a UPS during a short utility interruption?",
+      "sourceReferences": {
+        "objective": "2.4",
+        "video_ids": [
+          "7NLsuBIvVVA",
+          "Ok0XpAzwCVQ",
+          "v7AIXZi7pyA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ]
+      },
+      "videoIds": [
+        "Ok0XpAzwCVQ"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0028",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev2sec2",
+          "heading": "Using Uninterruptible Power Supplies"
+        }
+      ]
+    },
+    "net-n10-009-2-4/q2": {
+      "prompt": "In a hot-aisle/cold-aisle layout, which equipment faces should normally meet in the cold aisle?",
+      "sourceReferences": {
+        "objective": "2.4",
+        "video_ids": [
+          "7NLsuBIvVVA",
+          "Ok0XpAzwCVQ",
+          "v7AIXZi7pyA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ]
+      },
+      "videoIds": [
+        "v7AIXZi7pyA"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0028",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev2sec4",
+          "heading": "Environmental Factors"
+        }
+      ]
+    },
+    "net-n10-009-3-1/q1": {
+      "prompt": "Before a risky configuration change, which action best supports recovery?",
+      "sourceReferences": {
+        "objective": "3.1",
+        "video_ids": [
+          "CEZyq-fBn3w",
+          "E8423-hdsHg",
+          "cbHcjzlLjuc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ]
+      },
+      "videoIds": [
+        "cbHcjzlLjuc"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0028",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev2sec7",
+          "heading": "Baseline/Golden Configurations"
+        },
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0028",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev3sec17",
+          "heading": "Change Management Documentation"
+        }
+      ]
+    },
+    "net-n10-009-3-1/q2": {
+      "prompt": "Which document is most useful for finding which rack and switch port a patch cable reaches?",
+      "sourceReferences": {
+        "objective": "3.1",
+        "video_ids": [
+          "CEZyq-fBn3w",
+          "E8423-hdsHg",
+          "cbHcjzlLjuc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ]
+      },
+      "videoIds": [
+        "CEZyq-fBn3w"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0028",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev2sec5",
+          "heading": "Wiring and Port Locations"
+        },
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0028",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev2sec6",
+          "heading": "Physical and Logical Network Diagrams"
+        }
+      ]
+    },
+    "net-n10-009-3-2/q1": {
+      "prompt": "Which SNMP version supports authentication and privacy mechanisms absent from basic community-string designs?",
+      "sourceReferences": {
+        "objective": "3.2",
+        "video_ids": [
+          "We5MkaEJOs0",
+          "ieqSi5Aicxc",
+          "zIX_SzezCi0"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0029"
+        ]
+      },
+      "videoIds": [
+        "We5MkaEJOs0"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0029",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev3sec22",
+          "heading": "Versions"
+        }
+      ]
+    },
+    "net-n10-009-3-2/q2": {
+      "prompt": "You need the contents of individual packets to investigate an application exchange. Which evidence is most appropriate?",
+      "sourceReferences": {
+        "objective": "3.2",
+        "video_ids": [
+          "We5MkaEJOs0",
+          "ieqSi5Aicxc",
+          "zIX_SzezCi0"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0029"
+        ]
+      },
+      "videoIds": [
+        "ieqSi5Aicxc"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0035",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev2sec21",
+          "heading": "Protocol Analyzer"
+        }
+      ]
+    },
+    "net-n10-009-3-3/q1": {
+      "prompt": "A business can tolerate losing at most fifteen minutes of data. Which objective describes that tolerance?",
+      "sourceReferences": {
+        "objective": "3.3",
+        "video_ids": [
+          "NaXMohP4-vU",
+          "dsvNPjK0ihM"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0030"
+        ]
+      },
+      "videoIds": [
+        "NaXMohP4-vU"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0030",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev2sec17",
+          "heading": "High-Availability Approaches and Recovery Concepts"
+        }
+      ]
+    },
+    "net-n10-009-3-3/q2": {
+      "prompt": "A service must be restored within four hours. Which objective expresses that goal?",
+      "sourceReferences": {
+        "objective": "3.3",
+        "video_ids": [
+          "NaXMohP4-vU",
+          "dsvNPjK0ihM"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0030"
+        ]
+      },
+      "videoIds": [
+        "NaXMohP4-vU"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0030",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev2sec17",
+          "heading": "High-Availability Approaches and Recovery Concepts"
+        }
+      ]
+    },
+    "net-n10-009-3-4/q1": {
+      "prompt": "Which sequence describes a typical initial IPv4 DHCP exchange?",
+      "sourceReferences": {
+        "objective": "3.4",
+        "video_ids": [
+          "b7fiXM3vO18",
+          "Zu70w3YTtpg",
+          "A6WVj82by3Y",
+          "S4s3vgm4h84",
+          "qAyVND44jaE",
+          "9MwHexC3Fkc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0019"
+        ]
+      },
+      "videoIds": [
+        "b7fiXM3vO18"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0019",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev2sec28",
+          "heading": "The DHCP Process"
+        }
+      ]
+    },
+    "net-n10-009-3-4/q2": {
+      "prompt": "Which DNS record type identifies mail exchangers for a domain?",
+      "sourceReferences": {
+        "objective": "3.4",
+        "video_ids": [
+          "b7fiXM3vO18",
+          "Zu70w3YTtpg",
+          "A6WVj82by3Y",
+          "S4s3vgm4h84",
+          "qAyVND44jaE",
+          "9MwHexC3Fkc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0019"
+        ]
+      },
+      "videoIds": [
+        "qAyVND44jaE"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0019",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev2sec34",
+          "heading": "DNS Records"
+        }
+      ]
+    },
+    "net-n10-009-3-5/q1": {
+      "prompt": "With a split-tunnel VPN, what typically happens to traffic outside the configured private-network routes?",
+      "sourceReferences": {
+        "objective": "3.5",
+        "video_ids": [
+          "tm7i0zEitPQ",
+          "QbEDRTjcom4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0031"
+        ]
+      },
+      "videoIds": [
+        "tm7i0zEitPQ"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0031",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev2sec21",
+          "heading": "Client-to-Site VPN"
+        }
+      ]
+    },
+    "net-n10-009-3-5/q2": {
+      "prompt": "The production management network has failed. Which option provides an independent recovery path?",
+      "sourceReferences": {
+        "objective": "3.5",
+        "video_ids": [
+          "tm7i0zEitPQ",
+          "QbEDRTjcom4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0031"
+        ]
+      },
+      "videoIds": [
+        "QbEDRTjcom4"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0031",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev2sec24",
+          "heading": "In-Band Versus Out-of-Band Management"
+        }
+      ]
+    },
+    "net-n10-009-4-1/q1": {
+      "prompt": "After verifying a user identity, checking whether that user may change firewall rules is what?",
+      "sourceReferences": {
+        "objective": "4.1",
+        "video_ids": [
+          "51W4Fhds7DQ",
+          "enyRd-8m8SI",
+          "qIQQKCv6P_s",
+          "5KjXu7SvU6E",
+          "DsOzQLX5cg4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ]
+      },
+      "videoIds": [
+        "51W4Fhds7DQ"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0032",
+          "sourceMember": "OEBPS/ch09.xhtml",
+          "anchor": "ch09lev2sec15",
+          "heading": "Identity and Access Management (IAM)"
+        }
+      ]
+    },
+    "net-n10-009-4-1/q2": {
+      "prompt": "A support account receives only the permissions needed for its assigned task. Which principle is being applied?",
+      "sourceReferences": {
+        "objective": "4.1",
+        "video_ids": [
+          "51W4Fhds7DQ",
+          "enyRd-8m8SI",
+          "qIQQKCv6P_s",
+          "5KjXu7SvU6E",
+          "DsOzQLX5cg4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ]
+      },
+      "videoIds": [
+        "51W4Fhds7DQ"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0032",
+          "sourceMember": "OEBPS/ch09.xhtml",
+          "anchor": "ch09lev2sec6",
+          "heading": "Role-Based Access Control"
+        }
+      ]
+    },
+    "net-n10-009-4-2/q1": {
+      "prompt": "What can a forged ARP association change on a local IPv4 network?",
+      "sourceReferences": {
+        "objective": "4.2",
+        "video_ids": [
+          "x8dIr6JYkjA",
+          "hcaGiWteVTM",
+          "ttLNYwt-aq0",
+          "2QijB5GtNE4",
+          "6AcRzyPuOL8",
+          "sF0uBtavItI",
+          "rnfViZdGfmA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0033"
+        ]
+      },
+      "videoIds": [
+        "2QijB5GtNE4"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0033",
+          "sourceMember": "OEBPS/ch09.xhtml",
+          "anchor": "ch09lev3sec20",
+          "heading": "ARP Poisoning"
+        }
+      ]
+    },
+    "net-n10-009-4-2/q2": {
+      "prompt": "What is a characteristic aim of a denial-of-service attack?",
+      "sourceReferences": {
+        "objective": "4.2",
+        "video_ids": [
+          "x8dIr6JYkjA",
+          "hcaGiWteVTM",
+          "ttLNYwt-aq0",
+          "2QijB5GtNE4",
+          "6AcRzyPuOL8",
+          "sF0uBtavItI",
+          "rnfViZdGfmA"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0033"
+        ]
+      },
+      "videoIds": [
+        "x8dIr6JYkjA"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0033",
+          "sourceMember": "OEBPS/ch09.xhtml",
+          "anchor": "ch09lev2sec23",
+          "heading": "Denial-of-Service and Distributed Denial-of-Service Attacks"
+        }
+      ]
+    },
+    "net-n10-009-4-3/q1": {
+      "prompt": "An allowlist policy permits only approved services. What should happen to other unmatched traffic?",
+      "sourceReferences": {
+        "objective": "4.3",
+        "video_ids": [
+          "TZUh1qF6ypI",
+          "ORRcLSS9_Ps"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0033"
+        ]
+      },
+      "videoIds": [
+        "ORRcLSS9_Ps"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0021",
+          "sourceMember": "OEBPS/ch04.xhtml",
+          "anchor": "ch04lev2sec3",
+          "heading": "Firewall"
+        }
+      ]
+    },
+    "net-n10-009-4-3/q2": {
+      "prompt": "What problem does 802.1X address in an access network?",
+      "sourceReferences": {
+        "objective": "4.3",
+        "video_ids": [
+          "TZUh1qF6ypI",
+          "ORRcLSS9_Ps"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0033"
+        ]
+      },
+      "videoIds": [
+        "TZUh1qF6ypI"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0033",
+          "sourceMember": "OEBPS/ch09.xhtml",
+          "anchor": "ch09lev3sec3",
+          "heading": "802.1X"
+        }
+      ]
+    },
+    "net-n10-009-5-1/q1": {
+      "prompt": "After forming a likely cause, what should normally come before implementing a disruptive fix?",
+      "sourceReferences": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      },
+      "videoIds": [
+        "dovuPm3dGhc"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0035",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev2sec3",
+          "heading": "Test the Theory to Determine the Cause"
+        }
+      ]
+    },
+    "net-n10-009-5-1/q2": {
+      "prompt": "After implementing a fix, what should the technician do?",
+      "sourceReferences": {
+        "objective": "5.1",
+        "video_ids": [
+          "dovuPm3dGhc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      },
+      "videoIds": [
+        "dovuPm3dGhc"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0035",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev2sec6",
+          "heading": "Verify Full System Functionality"
+        },
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0035",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev2sec7",
+          "heading": "Document Findings, Actions, Outcomes, and Lessons Learned Throughout the Process"
+        }
+      ]
+    },
+    "net-n10-009-5-2/q1": {
+      "prompt": "A copper link has rising CRC errors. Which area is a sensible early investigation?",
+      "sourceReferences": {
+        "objective": "5.2",
+        "video_ids": [
+          "L6P6ovTEPvU",
+          "7b4RkdITO4Q",
+          "_IeIUxDe1fo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0024"
+        ]
+      },
+      "videoIds": [
+        "7b4RkdITO4Q"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0024",
+          "sourceMember": "OEBPS/ch05.xhtml",
+          "anchor": "ch05lev2sec27",
+          "heading": "Interface Issues"
+        }
+      ]
+    },
+    "net-n10-009-5-2/q2": {
+      "prompt": "A switch has free data ports, but adding another PoE device fails. What should be checked?",
+      "sourceReferences": {
+        "objective": "5.2",
+        "video_ids": [
+          "L6P6ovTEPvU",
+          "7b4RkdITO4Q",
+          "_IeIUxDe1fo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0024"
+        ]
+      },
+      "videoIds": [
+        "_IeIUxDe1fo"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0024",
+          "sourceMember": "OEBPS/ch05.xhtml",
+          "anchor": "ch05lev2sec28",
+          "heading": "Power over Ethernet Issues"
+        }
+      ]
+    },
+    "net-n10-009-5-3/q1": {
+      "prompt": "A client unexpectedly has a 169.254.x.x address. What is a likely starting point?",
+      "sourceReferences": {
+        "objective": "5.3",
+        "video_ids": [
+          "rUONzfO11m8",
+          "pbOi48USeVw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      },
+      "videoIds": [
+        "pbOi48USeVw"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0018",
+          "sourceMember": "OEBPS/ch03.xhtml",
+          "anchor": "ch03lev3sec4",
+          "heading": "Automatic Private IP Addressing"
+        }
+      ]
+    },
+    "net-n10-009-5-3/q2": {
+      "prompt": "A host has the expected IP configuration but is connected to the wrong access VLAN. What should you verify first?",
+      "sourceReferences": {
+        "objective": "5.3",
+        "video_ids": [
+          "rUONzfO11m8",
+          "pbOi48USeVw"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      },
+      "videoIds": [
+        "rUONzfO11m8"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0035",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev3sec19",
+          "heading": "Incorrect VLAN Assignment"
+        }
+      ]
+    },
+    "net-n10-009-5-4/q1": {
+      "prompt": "A voice call has inconsistent packet arrival timing. Which metric best describes that variation?",
+      "sourceReferences": {
+        "objective": "5.4",
+        "video_ids": [
+          "FVxENIjdAJk",
+          "UO3G_OJhBS4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      },
+      "videoIds": [
+        "FVxENIjdAJk"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0035",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev3sec10",
+          "heading": "Jitter"
+        }
+      ]
+    },
+    "net-n10-009-5-4/q2": {
+      "prompt": "An uplink remains saturated while multiple transfers compete for capacity. Which explanation best fits?",
+      "sourceReferences": {
+        "objective": "5.4",
+        "video_ids": [
+          "FVxENIjdAJk",
+          "UO3G_OJhBS4"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0035"
+        ]
+      },
+      "videoIds": [
+        "FVxENIjdAJk"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0035",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev3sec5",
+          "heading": "Congestion/Contention"
+        }
+      ]
+    },
+    "net-n10-009-5-5/q1": {
+      "prompt": "Which command is designed to query DNS records?",
+      "sourceReferences": {
+        "objective": "5.5",
+        "video_ids": [
+          "b81_GeoN12I",
+          "iYojIK1173k",
+          "ytcAqNxkI9I",
+          "3-KakmVmEpo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0036"
+        ]
+      },
+      "videoIds": [
+        "iYojIK1173k"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0036",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev2sec37",
+          "heading": "dig"
+        }
+      ]
+    },
+    "net-n10-009-5-5/q2": {
+      "prompt": "How can you inspect traffic crossing a switched link without treating every switch port as a shared hub?",
+      "sourceReferences": {
+        "objective": "5.5",
+        "video_ids": [
+          "b81_GeoN12I",
+          "iYojIK1173k",
+          "ytcAqNxkI9I",
+          "3-KakmVmEpo"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0036"
+        ]
+      },
+      "videoIds": [
+        "b81_GeoN12I",
+        "ytcAqNxkI9I"
+      ],
+      "readings": [
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0028",
+          "sourceMember": "OEBPS/ch08.xhtml",
+          "anchor": "ch08lev3sec34",
+          "heading": "Port Mirroring"
+        },
+        {
+          "stableId": "network-n10-009-exam-cram-8e:0036",
+          "sourceMember": "OEBPS/ch10.xhtml",
+          "anchor": "ch10lev2sec21",
+          "heading": "Protocol Analyzer"
+        }
+      ]
+    }
+  }
+}

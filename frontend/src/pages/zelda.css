@@ -1,0 +1,178 @@
+.zelda-app { --z-forest: #173e32; --z-deep: #102f29; --z-ink: #243d31; --z-muted: #52604f; --z-paper: #f3efdf; --z-line: #d0d4bc; --z-gold: #b29a53; background: var(--z-paper); color: var(--z-ink); min-height: 100vh; font-family: "Archivo", sans-serif; }
+.zelda-app * { box-sizing: border-box; }
+.zelda-app a, .zelda-app button { -webkit-tap-highlight-color: transparent; }
+.zelda-app button { cursor: pointer; }
+.zelda-app button:disabled { cursor: not-allowed; opacity: .5; }
+.zelda-app :focus-visible { outline: 3px solid #957328; outline-offset: 4px; }
+.zelda-app .z-width { width: min(1240px, calc(100% - 64px)); margin-inline: auto; }
+.zelda-app .z-topbar { background: var(--z-deep); color: #eee8cc; border-bottom: 1px solid #8a986d66; }
+.zelda-app .z-topbar .z-width { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 86px; }
+.zelda-app .z-waypoint { font-size: 12px; text-decoration: none; opacity: .85; padding: 12px 0; }
+.zelda-app .z-brand { display: flex; align-items: center; gap: 13px; text-decoration: none; font: 22px/1.2 Georgia, serif; }
+.zelda-app .z-brand svg { color: #dcc784; width: 24px; }
+.zelda-app .z-top-note { text-transform: uppercase; letter-spacing: .14em; font-size: 9px; }
+.zelda-app .z-main { padding-top: 34px; padding-bottom: 40px; }
+.zelda-app .z-kicker { display: block; font-size: 10px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 12px; color: var(--z-muted); }
+.zelda-app h1, .zelda-app h2, .zelda-app h3 { font-family: Georgia, "Times New Roman", serif; letter-spacing: -.035em; font-weight: 400; }
+.zelda-app h1 { font-size: clamp(36px, 4.5vw, 62px); line-height: 1.08; }
+.zelda-app h2 { font-size: 34px; line-height: 1.12; }
+.zelda-app p { line-height: 1.75; }
+.zelda-app .z-hero { display: grid; grid-template-columns: 1fr 1fr; background: var(--z-deep); color: #f2edd7; overflow: hidden; min-height: 420px; }
+.zelda-app .z-hero-copy { padding: 50px 30px 45px 44px; position: relative; z-index: 1; }
+.zelda-app .z-hero .z-kicker { color: #d3c694; }
+.zelda-app .z-hero h1 { font-size: clamp(35px, 4.2vw, 58px); line-height: 1.04; margin-bottom: 24px; }
+.zelda-app .z-hero h1 em { color: #ded0a0; }
+.zelda-app .z-hero p { font-size: 14px; max-width: 340px; color: #d8e1ce; }
+.zelda-app .z-hero-badges { display: flex; gap: 16px; margin-top: 30px; font-size: 10px; letter-spacing: .06em; color: #d7dbbf; flex-wrap: wrap; }
+.zelda-app .z-hero-badges span::before { content: "✧"; color: #dfcc89; margin-right: 7px; }
+.zelda-app .z-landscape { width: 100%; height: 100%; object-fit: cover; min-height: 420px; }
+.zelda-app .z-continue { display: flex; gap: 23px; align-items: center; border: 1px solid #b6bca0; padding: 26px 30px; margin: 24px 0 52px; background: #fbf8ed; box-shadow: 0 7px 15px #233c2e06; }
+.zelda-app .z-continue-symbol { color: #8c7131; border: 1px solid #cfc39a; height: 64px; width: 64px; flex: 0 0 64px; display: grid; place-items: center; transform: rotate(45deg); }
+.zelda-app .z-continue-symbol svg { transform: rotate(-45deg); width: 26px; }
+.zelda-app .z-continue h2 { font-size: 28px; margin-bottom: 6px; }
+.zelda-app .z-continue p { color: var(--z-muted); margin-bottom: 0; font-size: 12px; }
+.zelda-app .z-continue .z-kicker { margin-bottom: 6px; }
+.zelda-app .z-continue > .z-button { margin-left: auto; flex-shrink: 0; }
+.zelda-app .z-button { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 46px; padding: 13px 20px; background: var(--z-forest); color: #f7f2df; border: 1px solid var(--z-forest); border-radius: 3px; font: 600 12px/1.4 "Archivo", sans-serif; text-decoration: none; }
+.zelda-app .z-button:hover:not(:disabled) { background: #29533f; }
+.zelda-app .z-secondary { background: transparent; color: var(--z-forest); border-color: #9ca88e; }
+.zelda-app .z-secondary:hover:not(:disabled) { background: #e6ead7; }
+.zelda-app .z-section-heading { display: flex; justify-content: space-between; gap: 20px; align-items: center; margin-bottom: 25px; }
+.zelda-app .z-section-heading h2 { font-size: 40px; margin-bottom: 9px; }
+.zelda-app .z-section-heading p { color: var(--z-muted); font-size: 13px; margin: 0; }
+.zelda-app .z-progress-summary { text-align: right; display: grid; gap: 5px; }
+.zelda-app .z-progress-summary strong { font: 38px/1 Georgia, serif; }
+.zelda-app .z-progress-summary strong span { font-size: 22px; color: #6a755e; }
+.zelda-app .z-progress-summary > span { font-size: 10px; text-transform: uppercase; letter-spacing: .08em; }
+.zelda-app .z-progress-summary small { font-size: 10px; color: var(--z-muted); }
+.zelda-app .z-map-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.zelda-app .z-quest { display: flex; gap: 15px; position: relative; min-width: 0; text-align: left; padding: 23px 18px; border: 1px solid var(--z-line); background: #f8f5e9; color: var(--z-ink); text-decoration: none; min-height: 142px; transition: border-color .15s, transform .15s; }
+.zelda-app .z-quest:hover { border-color: #687e56; transform: translateY(-2px); }
+.zelda-app .z-quest-ready { border-color: #809776; background: #e8eddc; }
+.zelda-app .z-quest-ready .z-quest-number { background: var(--z-forest); color: #eee4bc; border-color: var(--z-forest); }
+.zelda-app .z-quest-number { border: 1px solid #bac2a6; color: #617354; width: 37px; height: 37px; display: grid; place-items: center; flex: 0 0 37px; font: 18px Georgia, serif; border-radius: 50%; }
+.zelda-app .z-quest-copy { min-width: 0; display: flex; flex-direction: column; gap: 9px; padding-right: 3px; }
+.zelda-app .z-quest-copy small { font-size: 8px; text-transform: uppercase; letter-spacing: .12em; color: #53684a; }
+.zelda-app .z-quest-copy strong { font: 21px/1.12 Georgia, serif; }
+.zelda-app .z-quest-copy > span { font-size: 11px; line-height: 1.5; color: var(--z-muted); }
+.zelda-app .z-quest-arrow { margin-left: auto; color: #667950; font-size: 18px; align-self: center; }
+.zelda-app .z-quest-done { box-shadow: inset 0 -3px #4b7047; }
+.zelda-app .z-preview { padding: 28px; border: 1px solid #b9c3a3; margin-top: 20px; background: #e8eddc; }
+.zelda-app .z-preview h3 { font-size: 30px; }
+.zelda-app .z-preview p { font-size: 14px; }
+.zelda-app .z-link { border: none; padding: 10px 0; background: transparent; color: var(--z-forest); text-decoration: underline; text-underline-offset: 5px; font-size: 12px; }
+.zelda-app .z-camp { text-align: center; padding: 60px 20px 50px; margin-top: 20px; border-bottom: 1px solid var(--z-line); }
+.zelda-app .z-camp h2 { font-size: 36px; }
+.zelda-app .z-camp p { max-width: 540px; color: var(--z-muted); margin-inline: auto; font-size: 14px; }
+.zelda-app .z-sources { padding: 24px 0; font-size: 10px; color: var(--z-muted); }
+.zelda-app .z-sources p { max-width: 760px; }
+.zelda-app .z-sources > div { display: flex; gap: 20px; flex-wrap: wrap; }
+.zelda-app .z-sources a { text-underline-offset: 4px; }
+.zelda-app .z-lesson-grid { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 58px; align-items: start; }
+.zelda-app .z-step-rail { padding-top: 8px; position: sticky; top: 25px; }
+.zelda-app .z-step-rail h2 { font-size: 27px; margin-bottom: 28px; }
+.zelda-app .z-step-rail nav { display: grid; }
+.zelda-app .z-step-rail nav button { display: flex; align-items: start; gap: 12px; padding: 14px 9px; border: 0; border-top: 1px solid var(--z-line); background: transparent; text-align: left; font-size: 12px; line-height: 1.5; color: var(--z-muted); }
+.zelda-app .z-step-rail nav button span { min-width: 23px; color: #627551; font: 15px Georgia, serif; }
+.zelda-app .z-step-rail nav button[aria-current] { background: #e3e9d6; color: var(--z-forest); font-weight: 700; }
+.zelda-app .z-step-rail > p { font: italic 17px/1.6 Georgia, serif; color: #5a7150; margin-top: 25px; }
+.zelda-app .z-lesson { min-width: 0; max-width: 820px; padding-bottom: 30px; }
+.zelda-app .z-lesson h1 { margin: 22px 0 12px; font-size: clamp(36px, 4vw, 56px); }
+.zelda-app .z-lesson-meta { display: flex; justify-content: space-between; gap: 15px; padding-bottom: 15px; border-bottom: 1px solid #bcc8aa; font-size: 10px; text-transform: uppercase; letter-spacing: .09em; color: var(--z-muted); }
+.zelda-app .z-setting { font-size: 12px; color: #627153; margin-bottom: 33px; }
+.zelda-app .z-reading { font-size: 16px; }
+.zelda-app .z-reading p { margin-bottom: 22px; }
+.zelda-app .z-code { padding: 26px; border-left: 3px solid #b29a53; background: #e6e8d7; margin: 32px 0; }
+.zelda-app pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.8 ui-monospace, monospace; margin: 0; color: #163e31; }
+.zelda-app .z-workspace { padding: 30px; background: #faf8ee; border: 1px solid #c4cdb3; margin-top: 36px; }
+.zelda-app .z-workspace h2 { font-size: 30px; }
+.zelda-app .z-workspace > p { font-size: 14px; }
+.zelda-app .z-workspace > label { display: block; font-size: 12px; margin-bottom: 10px; font-weight: 600; }
+.zelda-app textarea { width: 100%; padding: 17px; border: 1px solid #a7b498; background: #fffdf5; color: #243d31; font: 14px/1.7 ui-monospace, monospace; resize: vertical; min-height: 190px; }
+.zelda-app .z-draft-meta { display: flex; gap: 15px; justify-content: space-between; font-size: 9px; color: var(--z-muted); padding-top: 9px; }
+.zelda-app .z-small { font-size: 11px!important; color: var(--z-muted); margin-top: 14px; }
+.zelda-app .z-hints { padding: 32px 0; border-bottom: 1px solid var(--z-line); }
+.zelda-app .z-hints h2 { font-size: 28px; }
+.zelda-app .z-hints p { font-size: 13px; }
+.zelda-app .z-hint { padding: 18px 21px; margin-bottom: 15px; background: #e5ead6; border-left: 2px solid #99a77d; }
+.zelda-app .z-hint strong { font-size: 10px; text-transform: uppercase; letter-spacing: .1em; }
+.zelda-app .z-hint p { margin: 8px 0 0; }
+.zelda-app .z-checklist { border: none; padding: 0; margin: 32px 0 0; }
+.zelda-app .z-checklist legend { font: 25px Georgia, serif; margin-bottom: 20px; }
+.zelda-app .z-checklist label { display: flex; gap: 12px; align-items: start; margin-bottom: 15px; font-size: 13px; line-height: 1.6; cursor: pointer; }
+.zelda-app input[type="checkbox"], .zelda-app input[type="radio"] { accent-color: #27593b; height: 18px; width: 18px; flex: 0 0 18px; margin: 1px 0; }
+.zelda-app .z-savebar { position: sticky; bottom: 0; padding: 17px 0; background: #f3efdfed; backdrop-filter: blur(12px); border-top: 1px solid #b9c5a6; margin-top: 28px; z-index: 5; }
+.zelda-app .z-savebar > div:first-child { font-size: 11px; margin-bottom: 13px; min-height: 16px; }
+.zelda-app .z-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.zelda-app .z-lesson-bottom { display: flex; gap: 15px; justify-content: space-between; flex-wrap: wrap; margin-top: 10px; }
+.zelda-app .z-demo, .zelda-app .z-quiz { padding: 28px; border: 1px solid #afbd98; background: #e6ecd8; margin: 32px 0; min-width: 0; }
+.zelda-app .z-quiz legend { padding: 0 9px; font: 23px Georgia, serif; }
+.zelda-app .z-quiz label { display: flex; align-items: center; gap: 12px; font-size: 13px; margin-bottom: 14px; cursor: pointer; }
+.zelda-app .z-feedback { font-size: 13px; border-top: 1px solid #b5c3a0; padding-top: 18px; margin-bottom: 0; }
+.zelda-app .z-bits { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.zelda-app .z-bits button { display: grid; gap: 9px; padding: 12px; border: 1px solid #a7b597; background: #f3f3e6; color: #31523a; }
+.zelda-app .z-bits button[aria-pressed="true"] { background: #244d37; color: #f3ebcb; }
+.zelda-app .z-bits strong { font: 35px Georgia, serif; }
+.zelda-app .z-bits small, .zelda-app .z-bits span { font-size: 10px; }
+.zelda-app .z-demo-result { font-size: 14px; margin: 20px 0 0; }
+.zelda-app .z-demo-controls { display: flex; align-items: center; gap: 25px; flex-wrap: wrap; margin-bottom: 22px; }
+.zelda-app .z-demo-controls label { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+.zelda-app .z-demo-controls input[type="number"] { width: 65px; padding: 10px; border: 1px solid #a8b797; background: #f9f7ed; color: #233c2e; }
+.zelda-app .z-error { border: 1px solid #a86449; background: #fbecdb; padding: 24px; margin: 20px 0; color: #683e27; }
+.zelda-app .z-loading { min-height: 55vh; display: grid; place-items: center; font: 24px Georgia, serif; }
+.zelda-entry { margin-left: auto; font-size: 11px; font-weight: 700; text-decoration: none; padding: 12px 16px; border: 1px solid var(--rule); white-space: nowrap; }
+@media (max-width: 950px) {
+  .zelda-app .z-hero { grid-template-columns: 1.1fr .9fr; }
+  .zelda-app .z-hero-copy { padding: 35px 25px; }
+  .zelda-app .z-map-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .zelda-app .z-lesson-grid { grid-template-columns: 205px minmax(0, 1fr); gap: 28px; }
+  .zelda-app .z-top-note { display: none; }
+  .zelda-app .z-continue-symbol { display: none; }
+  .zelda-app .z-continue { gap: 15px; }
+}
+@media (max-width: 680px) {
+  .zelda-app .z-width { width: calc(100% - 32px); }
+  .zelda-app .z-topbar .z-width { min-height: 70px; gap: 12px; }
+  .zelda-app .z-brand { font-size: 19px; gap: 8px; }
+  .zelda-app .z-brand svg { width: 19px; }
+  .zelda-app .z-main { padding-top: 16px; }
+  .zelda-app .z-hero { display: flex; flex-direction: column; }
+  .zelda-app .z-hero-copy { padding: 30px 25px 20px; }
+  .zelda-app .z-hero h1 { font-size: 40px; }
+  .zelda-app .z-hero p { max-width: 300px; }
+  .zelda-app .z-hero-badges { margin-top: 17px; }
+  .zelda-app .z-landscape { min-height: 0; height: 180px; object-fit: cover; }
+  .zelda-app .z-continue { padding: 23px; flex-wrap: wrap; margin: 16px 0 37px; }
+  .zelda-app .z-continue > .z-button { width: 100%; margin: 5px 0 0; }
+  .zelda-app .z-continue h2 { font-size: 26px; }
+  .zelda-app .z-section-heading { align-items: flex-start; }
+  .zelda-app .z-section-heading h2 { font-size: 33px; }
+  .zelda-app .z-section-heading p { max-width: 180px; font-size: 12px; }
+  .zelda-app .z-progress-summary { min-width: 95px; padding-top: 27px; }
+  .zelda-app .z-progress-summary strong { font-size: 30px; }
+  .zelda-app .z-progress-summary > span, .zelda-app .z-progress-summary small { font-size: 8px; max-width: 100px; }
+  .zelda-app .z-map-grid { grid-template-columns: 1fr; gap: 10px; }
+  .zelda-app .z-quest { min-height: 110px; padding: 20px; }
+  .zelda-app .z-quest-copy strong { font-size: 23px; }
+  .zelda-app .z-camp { padding: 40px 10px 30px; }
+  .zelda-app .z-camp h2 { font-size: 29px; }
+  .zelda-app .z-lesson-grid { display: block; }
+  .zelda-app .z-step-rail { position: static; margin-bottom: 30px; }
+  .zelda-app .z-step-rail h2 { font-size: 23px; margin-bottom: 13px; }
+  .zelda-app .z-step-rail nav { display: flex; overflow-x: auto; gap: 7px; padding-bottom: 9px; }
+  .zelda-app .z-step-rail nav button { flex: 0 0 155px; border: 1px solid var(--z-line); font-size: 10px; padding: 10px; min-height: 65px; }
+  .zelda-app .z-step-rail > p { display: none; }
+  .zelda-app .z-lesson h1 { font-size: 39px; }
+  .zelda-app .z-reading { font-size: 15px; }
+  .zelda-app .z-workspace { padding: 22px 17px; }
+  .zelda-app .z-demo, .zelda-app .z-quiz { padding: 22px 17px; }
+  .zelda-app .z-savebar .z-actions { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; }
+  .zelda-app .z-savebar .z-button { padding: 12px 11px; font-size: 10px; }
+  .zelda-app .z-draft-meta { font-size: 8px; }
+  .zelda-entry { padding: 11px 10px; font-size: 9px; }
+  .brand-row:has(.zelda-entry) { flex-wrap: wrap; gap: 12px; padding-block: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .zelda-app *, .zelda-app *::before { transition: none!important; scroll-behavior: auto!important; } }
+
+.zelda-app .z-link, .zelda-app .z-waypoint { min-height: 44px; display: inline-flex; align-items: center; }
+.zelda-app .z-checklist label, .zelda-app .z-quiz label { min-height: 44px; padding-block: 8px; }

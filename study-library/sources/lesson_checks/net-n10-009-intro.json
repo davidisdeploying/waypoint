@@ -1,0 +1,169 @@
+{
+  "id": "net-n10-009-intro-v2",
+  "lesson_id": "net-n10-009-intro",
+  "title": "Start your Network+ course — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "0.1 Set up a repeatable study loop",
+      "prompt": "Which source defines the exam scope for this course?",
+      "options": [
+        "The official CompTIA N10-009 objectives",
+        "Whichever video has the most views",
+        "The order of a textbook index",
+        "Your latest two-question score"
+      ],
+      "correct": 0,
+      "explanation": "Official exam objectives define the scope; the videos and book explain it.",
+      "source_references": {
+        "objective": "0.1",
+        "video_ids": [
+          "k7IOn3TiUc8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0005"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "0.1 Set up a repeatable study loop",
+      "prompt": "What does finishing a topic checklist establish?",
+      "options": [
+        "A certification pass",
+        "Self-reported completion of that study activity",
+        "An official WGU transfer award",
+        "Guaranteed exam readiness"
+      ],
+      "correct": 1,
+      "explanation": "A completion checklist records activity. Practice results and the certification exam are separate evidence.",
+      "source_references": {
+        "objective": "0.1",
+        "video_ids": [
+          "k7IOn3TiUc8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0005"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "0.1 Set up a repeatable study loop",
+      "prompt": "David finds a Network+ lesson from a different exam generation. What should he compare before using it as his main study path?",
+      "options": [
+        "The exam code and the official objectives",
+        "Only the objective number shown in one old video",
+        "Only the date on the book cover",
+        "Only whether the instructor recommends it"
+      ],
+      "correct": 0,
+      "explanation": "The exam code and objectives identify the intended scope. Popularity and presentation do not establish that a resource covers N10-009.",
+      "source_references": {
+        "objective": "0.1",
+        "video_ids": [
+          "k7IOn3TiUc8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0013"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/pref07.xhtml",
+            "anchor": "pref07lev1sec1",
+            "heading": "About Network+ Exam Cram"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "0.1 Set up a repeatable study loop",
+      "prompt": "A topic feels familiar after watching it, but a closed-book check exposes confusion. What is the most useful next step?",
+      "options": [
+        "Treat the watch completion as equivalent to passing the check",
+        "Return to the relevant objective and explanation, then check it again",
+        "Repeat only the answer letters without reviewing the concept",
+        "Drop the difficult objective from the course plan"
+      ],
+      "correct": 1,
+      "explanation": "A check can identify a specific review need. Familiarity from watching and demonstrated recall are different evidence, and neither replaces the official scope.",
+      "source_references": {
+        "objective": "0.1",
+        "video_ids": [
+          "k7IOn3TiUc8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0013"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/pref07.xhtml",
+            "anchor": "pref07lev1sec5",
+            "heading": "Assessing Exam Readiness"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "0.1 Set up a repeatable study loop",
+      "prompt": "Why is pairing the video with an objective-matched book passage useful?",
+      "options": [
+        "It guarantees that the exam will use the same examples",
+        "It makes watching equivalent to independent recall",
+        "It explains the same scoped concept in a second format",
+        "It replaces the official objective list with the book’s chapter order"
+      ],
+      "correct": 2,
+      "explanation": "The book and video provide complementary explanations of the objective. They do not redefine the exam or guarantee its exact questions.",
+      "source_references": {
+        "objective": "0.1",
+        "video_ids": [
+          "k7IOn3TiUc8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0013"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/pref07.xhtml",
+            "anchor": "pref07lev1sec1",
+            "heading": "About Network+ Exam Cram"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "0.1 Set up a repeatable study loop",
+      "prompt": "A learner can answer a topic only while looking up each term. How should that influence preparation?",
+      "options": [
+        "Treat recognition while reading as independent recall",
+        "Review only the terms already answered correctly",
+        "Assume the book’s practice result is an official exam pass",
+        "Treat the topic as needing more review rather than established independent recall"
+      ],
+      "correct": 3,
+      "explanation": "The readiness discussion distinguishes recognizing material from answering without researching it. Looking up terms is useful learning but does not establish independent recall.",
+      "source_references": {
+        "objective": "0.1",
+        "video_ids": [
+          "k7IOn3TiUc8"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0013"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/pref07.xhtml",
+            "anchor": "pref07lev1sec5",
+            "heading": "Assessing Exam Readiness"
+          }
+        ]
+      }
+    }
+  ]
+}

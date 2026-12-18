@@ -1,0 +1,289 @@
+{
+  "id": "net-n10-009-3-1-v2",
+  "lesson_id": "net-n10-009-3-1",
+  "title": "Keep network changes understandable and recoverable — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "3.1 Keep network changes understandable and recoverable",
+      "prompt": "Before a risky configuration change, which action best supports recovery?",
+      "options": [
+        "Erase the running configuration",
+        "Save a known-good configuration and prepare a rollback plan",
+        "Disable all logging",
+        "Change several unrelated systems together"
+      ],
+      "correct": 1,
+      "explanation": "A verified baseline and rollback plan make the change recoverable.",
+      "source_references": {
+        "objective": "3.1",
+        "video_ids": [
+          "CEZyq-fBn3w",
+          "E8423-hdsHg",
+          "cbHcjzlLjuc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "3.1 Keep network changes understandable and recoverable",
+      "prompt": "Which document is most useful for finding which rack and switch port a patch cable reaches?",
+      "options": [
+        "An asset and physical connection record",
+        "A browser history export",
+        "An unrelated application screenshot",
+        "A list of favorite websites"
+      ],
+      "correct": 0,
+      "explanation": "Asset inventories, rack diagrams and port/cable documentation describe physical placement and connections.",
+      "source_references": {
+        "objective": "3.1",
+        "video_ids": [
+          "CEZyq-fBn3w",
+          "E8423-hdsHg",
+          "cbHcjzlLjuc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "3.1 Keep network changes understandable and recoverable",
+      "prompt": "A planner wants to compare connections between three branch sites without listing individual patch leads. Which record best fits?",
+      "options": [
+        "A logical network diagram",
+        "A rack elevation showing equipment unit positions",
+        "A cable map showing individual wall drops",
+        "An asset register listing purchase dates"
+      ],
+      "correct": 0,
+      "explanation": "A logical diagram emphasizes relationships between networks and sites. Rack elevations and pinouts answer more detailed physical questions.",
+      "source_references": {
+        "objective": "3.1",
+        "video_ids": [
+          "CEZyq-fBn3w"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec6",
+            "heading": "Physical and Logical Network Diagrams"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "3.1 Keep network changes understandable and recoverable",
+      "prompt": "A laptop moves to a different employee, but its hardware remains unchanged. Which record should link the device to its new custodian?",
+      "options": [
+        "The IP address allocation plan only",
+        "The asset inventory assignment",
+        "The rack elevation only",
+        "The current patch deployment schedule only"
+      ],
+      "correct": 1,
+      "explanation": "An asset inventory connects an identified device with ownership, assignment and location. Changing routing or lease timers does not record the custodian.",
+      "source_references": {
+        "objective": "3.1",
+        "video_ids": [
+          "CEZyq-fBn3w"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec9",
+            "heading": "Labeling"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "3.1 Keep network changes understandable and recoverable",
+      "prompt": "A wall outlet is labeled D-27. What additional documentation most directly helps a technician locate its termination in the wiring closet?",
+      "options": [
+        "A logical WAN diagram with only site names",
+        "A firmware compatibility matrix",
+        "A cable-to-patch-panel port record",
+        "An application dependency inventory"
+      ],
+      "correct": 2,
+      "explanation": "A wiring and port record ties a physical drop to its patch-panel termination. The other records do not trace that cable.",
+      "source_references": {
+        "objective": "3.1",
+        "video_ids": [
+          "CEZyq-fBn3w"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec5",
+            "heading": "Wiring and Port Locations"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "3.1 Keep network changes understandable and recoverable",
+      "prompt": "A vendor announces that a firewall will receive no further security updates. What is the strongest lifecycle concern?",
+      "options": [
+        "The firewall immediately stops forwarding existing sessions",
+        "The existing configuration becomes a new golden baseline automatically",
+        "The vendor guarantees no new vulnerabilities will be found",
+        "Newly discovered flaws may remain unpatched on that platform"
+      ],
+      "correct": 3,
+      "explanation": "Lack of vendor security fixes creates a continuing exposure and supports replacement planning. End of support does not itself erase rules or invalidate every certificate.",
+      "source_references": {
+        "objective": "3.1",
+        "video_ids": [
+          "E8423-hdsHg"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec35",
+            "heading": "Patch Management"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "3.1 Keep network changes understandable and recoverable",
+      "prompt": "Before transferring a retired storage appliance to another organization, which issue needs explicit handling?",
+      "options": [
+        "Sanitization and any applicable retention obligations",
+        "Preserving the previous hostname as the only retirement control",
+        "Removing the device from monitoring but leaving its data intact",
+        "Keeping the old DHCP reservation as proof that the data was erased"
+      ],
+      "correct": 0,
+      "explanation": "Retired devices may retain sensitive data. Disposal should address sanitization and retention rather than assuming that powering a device off removes its information.",
+      "source_references": {
+        "objective": "3.1",
+        "video_ids": [
+          "E8423-hdsHg"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0032"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch09.xhtml",
+            "anchor": "ch09lev2sec26",
+            "heading": "Disposing of Assets"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "3.1 Keep network changes understandable and recoverable",
+      "prompt": "A switch still works, but its settings differ from the approved deployment template. What does a golden-configuration comparison reveal?",
+      "options": [
+        "A complete packet capture of all application data",
+        "Configuration drift that needs review",
+        "Proof that every difference is an unauthorized attack",
+        "A measurement of the cables attached to the switch"
+      ],
+      "correct": 1,
+      "explanation": "The baseline reveals differences from expected settings. The differences require evaluation; comparison alone does not prove an attack or reveal unrelated physical and payload data.",
+      "source_references": {
+        "objective": "3.1",
+        "video_ids": [
+          "cbHcjzlLjuc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev2sec7",
+            "heading": "Baseline/Golden Configurations"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "3.1 Keep network changes understandable and recoverable",
+      "prompt": "A scheduled upgrade has been tested, but a production dependency could still behave differently. Which change-plan item addresses that uncertainty?",
+      "options": [
+        "Approval to delete the previous configuration before installation",
+        "A maintenance announcement without a restoration procedure",
+        "A documented rollback path and preserved known-good state",
+        "A dependency list with no preserved working version"
+      ],
+      "correct": 2,
+      "explanation": "A rollback path allows recovery if production behavior differs from the test. Combining unrelated changes or deleting the prior state makes recovery and diagnosis harder.",
+      "source_references": {
+        "objective": "3.1",
+        "video_ids": [
+          "cbHcjzlLjuc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec17",
+            "heading": "Change Management Documentation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "3.1 Keep network changes understandable and recoverable",
+      "prompt": "An application rebuild fails because its database connection settings were never recorded. What was missing from configuration documentation?",
+      "options": [
+        "Only the application binary filename",
+        "Only the server’s asset tag and warranty date",
+        "Only the network rack and switch-port location",
+        "The application dependencies and associated configuration"
+      ],
+      "correct": 3,
+      "explanation": "Configuration management needs the components and dependencies that make the service operate. A list of executables or physical labels alone cannot reconstruct the application.",
+      "source_references": {
+        "objective": "3.1",
+        "video_ids": [
+          "cbHcjzlLjuc"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0028"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch08.xhtml",
+            "anchor": "ch08lev3sec18",
+            "heading": "Configuration Management/Documentation"
+          }
+        ]
+      }
+    }
+  ]
+}

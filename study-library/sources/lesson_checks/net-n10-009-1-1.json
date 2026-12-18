@@ -1,0 +1,285 @@
+{
+  "id": "net-n10-009-1-1-v2",
+  "lesson_id": "net-n10-009-1-1",
+  "title": "Follow data through the OSI layers — knowledge check",
+  "version": 2,
+  "scope": "Original personal-course review based on N10-009 topics; not an official exam or certification-readiness score",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "1.1 Follow data through the OSI layers",
+      "prompt": "A switch forwards a frame using a destination MAC address. Which OSI layer describes that decision?",
+      "options": [
+        "Physical",
+        "Data link",
+        "Transport",
+        "Application"
+      ],
+      "correct": 1,
+      "explanation": "MAC-based frame forwarding is a data-link, Layer 2, function.",
+      "source_references": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "topic": "1.1 Follow data through the OSI layers",
+      "prompt": "A router selects a next hop using a destination IP address. Which layer is involved?",
+      "options": [
+        "Data link",
+        "Session",
+        "Network",
+        "Presentation"
+      ],
+      "correct": 2,
+      "explanation": "IP addressing and routing are network-layer, Layer 3, functions.",
+      "source_references": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "topic": "1.1 Follow data through the OSI layers",
+      "prompt": "A technician replaces a damaged patch cable before checking addressing. Which OSI layer is the immediate focus?",
+      "options": [
+        "Physical, Layer 1",
+        "Network, Layer 3",
+        "Presentation, Layer 6",
+        "Transport, Layer 4"
+      ],
+      "correct": 0,
+      "explanation": "A damaged cable affects the medium and signal at Layer 1. Addressing and transport behavior are higher-layer concerns.",
+      "source_references": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev3sec1",
+            "heading": "Physical Layer (Layer 1)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "topic": "1.1 Follow data through the OSI layers",
+      "prompt": "A trace shows source TCP port 51820 and destination TCP port 443. Which layer explains these two fields?",
+      "options": [
+        "Data link",
+        "Transport",
+        "Physical",
+        "Session"
+      ],
+      "correct": 1,
+      "explanation": "TCP ports distinguish transport endpoints at Layer 4. MAC fields belong to data link, and electrical signaling belongs to physical.",
+      "source_references": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev3sec4",
+            "heading": "Transport Layer (Layer 4)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "topic": "1.1 Follow data through the OSI layers",
+      "prompt": "A colleague says the OSI reference model means the network must run the OSI protocol suite. What is the best correction?",
+      "options": [
+        "TCP/IP must be replaced before the OSI model is useful",
+        "Every protocol must occupy exactly one layer in every implementation",
+        "The model can describe TCP/IP communication without requiring that protocol suite",
+        "OSI layer names describe only the vendor’s hardware models"
+      ],
+      "correct": 2,
+      "explanation": "OSI provides a conceptual language for functions. The video explicitly applies that model to the TCP/IP protocols used on real networks.",
+      "source_references": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev2sec2",
+            "heading": "Comparing OSI to the Four-Layer TCP/IP Model"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "topic": "1.1 Follow data through the OSI layers",
+      "prompt": "On the sending host, application data receives transport, IP and Ethernet information. What is this process called?",
+      "options": [
+        "Fragmentation of a large IP packet",
+        "ARP resolution of a local next-hop address",
+        "TCP retransmission of missing application data",
+        "Encapsulation"
+      ],
+      "correct": 3,
+      "explanation": "Encapsulation wraps higher-layer data in the information needed by lower layers. The receiving stack decapsulates it; it is not a routing or radio process.",
+      "source_references": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev2sec4",
+            "heading": "Data Encapsulation/Decapsulation and OSI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "topic": "1.1 Follow data through the OSI layers",
+      "prompt": "In an OSI discussion, which function is most closely associated with the presentation layer?",
+      "options": [
+        "Transforming the representation of application data, such as encoding",
+        "Selecting the next IP hop",
+        "Learning destination MAC addresses",
+        "Generating electrical pulses on copper"
+      ],
+      "correct": 0,
+      "explanation": "The presentation layer concerns how application data is represented, including encoding and encryption concepts. Routing, switching and signals have different layer roles.",
+      "source_references": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev3sec6",
+            "heading": "Presentation Layer (Layer 6)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "topic": "1.1 Follow data through the OSI layers",
+      "prompt": "A troubleshooting handoff says session establishment and termination are failing. Which named OSI layer matches that description?",
+      "options": [
+        "Physical, Layer 1",
+        "Session, Layer 5",
+        "Network, Layer 3",
+        "Data link, Layer 2"
+      ],
+      "correct": 1,
+      "explanation": "The session layer describes establishing, managing and ending communication sessions. The other choices describe signals or packet/frame forwarding.",
+      "source_references": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev3sec5",
+            "heading": "Session Layer (Layer 5)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "topic": "1.1 Follow data through the OSI layers",
+      "prompt": "A packet analyzer lists Ethernet, IPv4 and TCP inside one captured communication. What does this illustrate?",
+      "options": [
+        "The capture must represent three unrelated connections",
+        "Each new header makes the earlier headers unnecessary",
+        "Several layers contribute different information to the same communication",
+        "The transport header replaces all network addressing"
+      ],
+      "correct": 2,
+      "explanation": "The nested headers perform complementary functions: local framing, IP delivery and transport. Encapsulation lets them appear together rather than replacing one another.",
+      "source_references": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev2sec4",
+            "heading": "Data Encapsulation/Decapsulation and OSI"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "1.1 Follow data through the OSI layers",
+      "prompt": "A support ticket describes an HTTP application error after the connection is established. Which OSI layer is the closest conceptual starting point?",
+      "options": [
+        "Physical, Layer 1",
+        "Data link, Layer 2",
+        "Network, Layer 3",
+        "Application, Layer 7"
+      ],
+      "correct": 3,
+      "explanation": "HTTP is an application-layer protocol. An application error can be discussed at Layer 7 even though the communication also depends on the lower layers.",
+      "source_references": {
+        "objective": "1.1",
+        "video_ids": [
+          "AYgXr1dynKU"
+        ],
+        "book_sections": [
+          "network-n10-009-exam-cram-8e:0015"
+        ],
+        "book_anchors": [
+          {
+            "sourceMember": "OEBPS/ch01.xhtml",
+            "anchor": "ch01lev3sec7",
+            "heading": "Application Layer (Layer 7)"
+          }
+        ]
+      }
+    }
+  ]
+}
